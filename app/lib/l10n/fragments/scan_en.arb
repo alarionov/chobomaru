@@ -1,0 +1,155 @@
+{
+  "@@locale": "en",
+  "scanTitle": "Scan receipts",
+  "scanChoosePhotos": "Choose photos",
+  "scanTakePhoto": "Take photo",
+  "scanTakeAnotherTitle": "Take another?",
+  "scanTakeAnotherBody": "{count, plural, =1{1 photo taken.} other{{count} photos taken.}} Take another photo, or read the receipts now.",
+  "@scanTakeAnotherBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanTakeAnotherYes": "Take another",
+  "scanTakeAnotherNo": "Read them now",
+  "scanStageQueued": "Waiting",
+  "scanStagePreparing": "Getting ready",
+  "scanStageReading": "OCR (1/3)",
+  "scanStageUnderstanding": "Reading (2/3)",
+  "scanStageChecking": "Checking (3/3)",
+  "scanStageAccept": "Looks right",
+  "scanStageAsk": "Please check",
+  "scanStageError": "Could not read",
+  "scanStageCancelled": "Cancelled",
+  "scanElapsed": "{seconds} s",
+  "@scanElapsed": {
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "scanCancel": "Cancel",
+  "scanProgress": "{done} of {total}",
+  "@scanProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "scanNotReadyOcr": "Text reading is not available.",
+  "scanNotReadyCore": "The receipt reader is not available.",
+  "scanModelMissing": "The model file is missing. See Settings.",
+  "scanModelFailed": "The model could not be loaded: {detail}",
+  "@scanModelFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "scanPickFailed": "Could not open the photos: {detail}",
+  "@scanPickFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "scanEmpty": "No receipts yet. Take a photo of a receipt, or choose photos you already have.",
+  "scanResults": "Receipts",
+  "scanUnknownShop": "Unknown shop",
+  "scanOpen": "Open",
+  "scanModelLoading": "Loading model…",
+  "scanOpenSettings": "Open Settings",
+  "scanInterruptedTitle": "Not finished — process again?",
+  "scanInterruptedBody": "{app} was closed while reading this receipt ({name}).",
+  "@scanInterruptedBody": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "scanProcessAgain": "Process",
+  "scanDismiss": "Dismiss",
+  "scanPausedNote": "Paused while the screen was off: slower",
+  "scanHistory": "Earlier receipts",
+  "scanHistoryProcessed": "Processed {date}",
+  "@scanHistoryProcessed": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "scanStageNotReceipt": "Not a receipt",
+  "scanRetry": "Process again",
+  "scanDiscardItem": "Discard",
+  "scanProcessing": "Processing ({count})",
+  "@scanProcessing": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanToReview": "To review ({count})",
+  "@scanToReview": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanQueuedNote": "You can keep taking photos; they are read one after another.",
+  "scanWaitingForChat": "Waiting for chat to finish…",
+  "scanApproveGreen": "Approve green ({count})",
+  "@scanApproveGreen": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanApproveAll": "Approve all ({count})",
+  "@scanApproveAll": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanApproveAllTitle": "Approve all?",
+  "scanApproveAllBody": "{count, plural, =1{1 of these has unchecked amounts.} other{{count} of these have unchecked amounts.}} They are saved as read.",
+  "@scanApproveAllBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanApproveConfirm": "Approve",
+  "scanApproveCancel": "Cancel",
+  "scanApprovedSaved": "{count} saved",
+  "@scanApprovedSaved": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanApproveUndo": "Undo",
+  "scanApproveUndone": "Not saved any more",
+  "scanCategory": "Category",
+  "scanApproveNoBook": "The household book is not open."
+}

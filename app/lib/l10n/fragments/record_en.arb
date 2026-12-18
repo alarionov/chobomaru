@@ -1,0 +1,234 @@
+{
+  "recordTapToChange": "Tap a line to change it",
+  "recordNothingToCheck": "nothing to check",
+  "recordBannerDate": "Please check the date",
+  "recordBannerTotal": "Please check the total",
+  "recordBannerShop": "Please check the shop",
+  "recordBannerItems": "{count, plural, =1{Please check 1 item} other{Please check {count} items}}",
+  "@recordBannerItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "recordBannerItemsAll": "Please check the items",
+  "recordBannerRegistration": "Please check the registration no.",
+  "recordCheckDate": "Check the date",
+  "recordCheckTotal": "Check the total",
+  "recordCheckShop": "Check the shop",
+  "recordCheckItem": "Check {name}",
+  "@recordCheckItem": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "recordCheckItems": "Check the items",
+  "recordCheckRegistration": "Check the registration no.",
+  "recordFillIn": "The date and registration number are filled in where they were found. Please fill in the shop and the total.",
+  "recordFillShop": "Fill in the shop",
+  "recordChecked": "Checked",
+  "checkOkSchemaValid": "The receipt was read in the expected form.",
+  "checkOkItemsSumToSubtotals": "The items add up to the subtotal or total.",
+  "checkOkTaxConsistent": "The tax amounts match the 8% / 10% rates.",
+  "checkOkPartsSumToTotal": "The subtotals, tax and discounts add up to the total.",
+  "checkOkDatePlausible": "The date is not in the future and not too old.",
+  "checkOkRegistrationFormat": "The registration number is T + 13 digits, or not printed.",
+  "checkOkItemsPlausible": "The items look like items.",
+  "checkOkValuesPrinted": "The total, subtotals, tax and discounts are printed on the receipt.",
+  "checkOkAdjustmentsValid": "The discounts and adjustments look right.",
+  "checkOkTaxNullAllowed": "Every tax amount printed on the receipt was read.",
+  "checkOkNoReviewReason": "The tax layout is a usual one.",
+  "checkOkValuesOnLines": "The total and tax amounts were found on their lines.",
+  "checkOkOther": "A check passed ({name}).",
+  "@checkOkOther": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "recordSumHolds": "The items add up to {sum}, as printed.",
+  "@recordSumHolds": {
+    "placeholders": {
+      "sum": {
+        "type": "String"
+      }
+    }
+  },
+  "recordSumOff": "The items add up to {sum}; the receipt says {target}.",
+  "@recordSumOff": {
+    "placeholders": {
+      "sum": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "recordNotFoundMark": "Not found on the receipt",
+  "recordTotal": "Total",
+  "recordShopEnter": "Shop: tap to enter",
+  "recordTotalEnter": "Total: tap to enter",
+  "recordDateEnter": "Date: tap to enter",
+  "recordSplitChip": "{count, plural, other{Split: {count} categories}}",
+  "@recordSplitChip": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "recordSplitSaved": "{count, plural, other{Saved as {count} entries, one per category}}",
+  "@recordSplitSaved": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "recordUnmatched": "Not matched to an item",
+  "recordUnmatchedNote": "Counted under {category}",
+  "@recordUnmatchedNote": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "recordMore": "More",
+  "recordClose": "Close",
+  "recordDiscardScan": "Discard this scan",
+  "recordRetakePhoto": "Retake photo",
+  "recordRegistration": "Registration no.",
+  "recordTaxNone": "No tax lines were read.",
+  "recordWholeReceipt": "Whole receipt",
+  "recordDate": "Date",
+  "recordItemOf": "Item {n} of {count}",
+  "@recordItemOf": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "recordPrevious": "Previous check",
+  "recordNext": "Next check",
+  "recordPrice": "Price (¥)",
+  "recordCalendar": "Calendar",
+  "recordOtherDate": "Another date",
+  "recordDateQuestion": "Which is the purchase date?",
+  "recordDatePrinted": "printed as “{text}”",
+  "@recordDatePrinted": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "recordDateOtherReading": "as the other reading sees it",
+  "recordDateNow": "as filled in now",
+  "recordChoiceFixes": "{amount}: then the {count} items add up to {target}",
+  "@recordChoiceFixes": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "recordChoiceOver": "{amount}: as read; the items would be {diff} over",
+  "@recordChoiceOver": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "diff": {
+        "type": "String"
+      }
+    }
+  },
+  "recordChoiceUnder": "{amount}: as read; the items would be {diff} under",
+  "@recordChoiceUnder": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "diff": {
+        "type": "String"
+      }
+    }
+  },
+  "recordChoiceRemove": "Remove this item: then the items add up to {target}",
+  "@recordChoiceRemove": {
+    "placeholders": {
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "recordOrTypeIt": "Or type it:",
+  "recordEntryActions": "Entry",
+  "recordRateNone": "None",
+  "@recordRateNone": {
+    "description": "An item's tax rate choice: no consumption tax."
+  },
+  "recordCheckedOthers": "{count, plural, =1{1 other check passed ✓} other{{count} other checks passed ✓}}",
+  "checkLineItems": "Items add up",
+  "checkLineItemsNo": "Items do not add up",
+  "checkLineTax": "Tax is right",
+  "checkLineTaxNo": "Tax does not fit the rates",
+  "checkLineTotal": "Total is right",
+  "checkLineTotalNo": "Total does not add up",
+  "checkLineDate": "Date was read",
+  "checkLineDateNo": "Date needs a look",
+  "checkLineRegistration": "Registration number was read",
+  "checkLineRegistrationNo": "Registration number looks wrong",
+  "@recordCheckedOthers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "checkLinePricesOnLines": "Every price is on its item's line",
+  "checkLinePricesSome": "{n} of {total} prices are on their item's line",
+  "@checkLinePricesSome": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "checkLineReaderAgrees": "A second reading agrees",
+  "checkLineReaderDiffers": "{n, plural, =1{A second reading differs on 1 value} other{A second reading differs on {n} values}}",
+  "@checkLineReaderDiffers": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "checkLineDates": "{n} dates are printed; the purchase date was taken",
+  "@checkLineDates": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  }
+}

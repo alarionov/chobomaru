@@ -1,0 +1,4 @@
+PP-OCR models (PaddleOCR): text detection, text recognition and orientation models
+(PP-OCRv6_small_det, PP-OCRv6_small_rec, PP-LCNet_x1_0_doc_ori, PP-LCNet_x0_25_textline_ori),
+converted to ONNX for on-device use.
+Copyright (c) PaddlePaddle Authors. Licensed under the Apache License, Version 2.0 (see the licence text in this entry).

@@ -1,0 +1,14 @@
+{
+  "_comment": "Test-image provenance (coordinator ruling 2026-12-13). Every image a test, journey or tool uses gets an entry sha256 -> origin. 'photo-backed' entries are a DENYLIST: imgsynth arms L/Lcam/G/Gcam (a real JaWildText photo with invented text, or an AI image edit of it). They must never be referenced by tests, pushed to the Mac, shipped, or shown in screenshots. Code-drawn entries are added with the p3 replacement set; test/policy/image_provenance_test.dart enforces it.",
+  "denylist": {
+    "9fe47eb62e2e386e4219374a9dfd7fd0921ce3f2624e9f86c6b8863dbf55fad1": {"origin": "photo-backed", "was": "poc-assets/synth1.jpg (imgsynth Lcam L__1003-5183d1bf8b6a__8450__persp)"},
+    "ee93cc8588ea5f7713eb81d176f462e2ccd22d3f6c379e54141608e8e1097727": {"origin": "photo-backed", "was": "poc-assets/synth3.jpg (imgsynth L 1003..8456)"},
+    "760febd572932691e0610571eb50f8d8a6a0f406ad0426d4cb808083ad2672ec": {"origin": "photo-backed", "was": "poc-assets/synth2.jpg (imgsynth Gcam 1003..8454__persp)"},
+    "5f3aa68e57b6f00b9c9710dce8b6324e88fee720e3d7471dcd36da09e19542d2": {"origin": "photo-backed", "was": "poc-assets/synth4.jpg (imgsynth G 1003..8458)"},
+    "bfc5b3e3d2266c241a074ac270239b8d1670e34e2311cd9d231dc4c23d92e399": {"origin": "photo-backed", "was": "trial-assets/receipt_synth.jpg (imgsynth Lcam 3054..8771__rot)"},
+    "cadd610b515b1e6af9b4694d1ae39562d444039f0f6c6d97ff17c79582417573": {"origin": "photo-backed", "was": "Mac fixtures/synth-images/L__1003-5183d1bf8b6a__8450.jpg"},
+    "a431b9d1b7939273151f6abc81493f29e5d141e7d7385ff9342eb739b14306c3": {"origin": "photo-backed", "was": "Mac fixtures/synth-images/L__12612-4afec61548b1__8407.jpg"},
+    "07f3a1fa77a104430ae3f1904dda157582c1e5c003371f9069a0bde3ad27e69b": {"origin": "photo-backed", "was": "Mac fixtures/synth-images/G__1003-5183d1bf8b6a__8450.jpg"}
+  },
+  "images": {}
+}

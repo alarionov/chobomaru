@@ -1,0 +1,7 @@
+Gemma 4 (google/gemma-4-E2B-it)
+Copyright Google LLC. Licensed under the Apache License, Version 2.0 (see the licence text in this entry).
+
+Modified files. The model files in Chobomaru Kakeibo (ちょうぼまる家計簿) are modified from the original Gemma 4 release:
+- the weights are converted to GGUF and quantised (Q4_K_M), which changes them;
+- a LoRA add-on (adapter) trained for reading receipts is applied on top of the base model.
+These changes were made for Chobomaru Kakeibo. The model runs only on this iPhone.

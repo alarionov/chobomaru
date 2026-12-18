@@ -1,0 +1,608 @@
+{
+ "plain_refuse_dry_run": {
+  "rc": 0,
+  "answer": {
+   "dry_run": true,
+   "will_refuse": true,
+   "refusal": {
+    "status": 2,
+    "code": "invalid_input",
+    "message": "import: 1 line(s) cannot be read (line 4: no such date: 2026-13-45); nothing was imported. Fix them, or pass options.on_reject = \"skip\""
+   },
+   "not_imported": [
+    {
+     "location": {
+      "file": "csv",
+      "line": 4
+     },
+     "code": "bad_date",
+     "reason": "no such date: 2026-13-45"
+    }
+   ],
+   "preview": {
+    "same_file_as": null,
+    "header_line": 1,
+    "columns": {
+     "date": "日付",
+     "category": "カテゴリ",
+     "amount": "金額",
+     "payment_method": "支払方法",
+     "claim": "請求",
+     "store": "店舗",
+     "note": "メモ"
+    },
+    "rows": [
+     {
+      "line": 2,
+      "status": "ok",
+      "reasons": [],
+      "values": {
+       "date": "2026-12-06",
+       "category": "食費",
+       "amount": 640,
+       "payment_method": "現金",
+       "claim": false,
+       "store": "八百屋",
+       "note": ""
+      },
+      "category_id": "food",
+      "payment_method_id": "cash",
+      "unmapped": {}
+     },
+     {
+      "line": 3,
+      "status": "ok",
+      "reasons": [],
+      "values": {
+       "date": "2026-12-07",
+       "category": "食費",
+       "amount": 380,
+       "payment_method": "現金",
+       "claim": false,
+       "store": "パン屋 こむぎ",
+       "note": ""
+      },
+      "category_id": "food",
+      "payment_method_id": "cash",
+      "unmapped": {}
+     },
+     {
+      "line": 4,
+      "status": "rejected",
+      "reasons": [
+       "no such date: 2026-13-45"
+      ],
+      "values": {
+       "date": null,
+       "category": "食費",
+       "amount": 380,
+       "payment_method": "現金",
+       "claim": false,
+       "store": "パン屋 こむぎ",
+       "note": ""
+      },
+      "category_id": "food",
+      "payment_method_id": "cash",
+      "unmapped": {}
+     }
+    ]
+   }
+  }
+ },
+ "plain_refuse_import": {
+  "rc": 2,
+  "error": {
+   "code": "invalid_input",
+   "message": "import: 1 line(s) cannot be read (line 4: no such date: 2026-13-45); nothing was imported. Fix them, or pass options.on_reject = \"skip\"",
+   "status": 2
+  }
+ },
+ "plain_refuse_rows_after": 0,
+ "own_dry_run": {
+  "event_id": "e15-own",
+  "details": {
+   "restored": 2,
+   "restored_without_details": 1,
+   "pending": 1
+  },
+  "outcome": "added",
+  "duplicate_of": null,
+  "lines": [
+   {
+    "line": 2,
+    "key": "e15-own/2",
+    "outcome": "added",
+    "duplicate_of": null,
+    "details": false
+   },
+   {
+    "line": 3,
+    "key": "e15-own/3",
+    "outcome": "added",
+    "duplicate_of": null,
+    "details": true
+   },
+   {
+    "line": 4,
+    "key": "e15-own/4",
+    "outcome": "added",
+    "duplicate_of": null,
+    "details": true
+   }
+  ],
+  "decisions_needed": [],
+  "not_imported": [
+   {
+    "location": {
+     "file": "rows_json",
+     "section": "pending",
+     "index": 1
+    },
+    "code": "duplicate_entry",
+    "reason": "the same entry appears twice in rows.json: the first is used"
+   },
+   {
+    "location": {
+     "file": "rows_json",
+     "section": "lines",
+     "index": 1
+    },
+    "code": "missing_csv_line",
+    "reason": "CSV line 3 is not in the file (cut short or edited): its row was not imported"
+   },
+   {
+    "location": {
+     "file": "csv",
+     "line": 5
+    },
+    "code": "bad_date",
+    "reason": "no such date: 2026-13-45"
+   },
+   {
+    "location": {
+     "file": "csv",
+     "line": 6
+    },
+    "code": "bad_amount",
+    "reason": "amount is not a number: abc"
+   },
+   {
+    "location": {
+     "file": "csv",
+     "line": 7
+    },
+    "code": "bad_claim",
+    "reason": "請求 must be 1/0, TRUE/FALSE, ○/× or empty: maybe"
+   },
+   {
+    "location": {
+     "file": "csv",
+     "line": 8
+    },
+    "code": "bad_payment",
+    "reason": "payment parts do not add up to the amount: 現金:100+クレジットカード:100"
+   },
+   {
+    "location": {
+     "file": "rows_json",
+     "section": "pending",
+     "index": 2
+    },
+    "code": "unknown_currency",
+    "reason": "rows_json.pending[2]: unknown currency XXX"
+   },
+   {
+    "location": {
+     "file": "rows_json",
+     "section": "pending",
+     "index": 3
+    },
+    "code": "malformed_entry",
+    "reason": "rows_json.pending[3] must be an object"
+   },
+   {
+    "location": {
+     "file": "rows_json",
+     "section": "pending",
+     "index": 4
+    },
+    "code": "does_not_fit",
+    "reason": "row e15-own-p5: category 'nope' is not in the active category set"
+   },
+   {
+    "location": {
+     "file": "rows_json",
+     "section": "held",
+     "index": null
+    },
+    "code": "malformed_section",
+    "reason": "rows_json.held must be an array"
+   },
+   {
+    "location": {
+     "file": "rows_json",
+     "section": "artifacts",
+     "index": 0
+    },
+    "code": "artifact_details_invalid",
+    "reason": "the purchase's details do not fit (the items add up to 99999 on a printed total of 640): its rows were imported without them"
+   }
+  ],
+  "dry_run": true,
+  "preview": {
+   "same_file_as": null,
+   "header_line": 1,
+   "columns": {
+    "date": "日付",
+    "category": "カテゴリ",
+    "amount": "金額",
+    "payment_method": "支払方法",
+    "claim": "請求",
+    "store": "店舗",
+    "note": "メモ"
+   },
+   "rows": [
+    {
+     "line": 2,
+     "status": "ok",
+     "reasons": [],
+     "values": {
+      "date": "2026-12-01",
+      "category": "食費",
+      "amount": 640,
+      "payment_method": "現金",
+      "claim": false,
+      "store": "八百屋",
+      "note": ""
+     },
+     "category_id": "food",
+     "payment_method_id": "cash",
+     "unmapped": {}
+    },
+    {
+     "line": 3,
+     "status": "ok",
+     "reasons": [],
+     "values": {
+      "date": "2026-12-03",
+      "category": "食費",
+      "amount": 920,
+      "payment_method": "現金",
+      "claim": false,
+      "store": "魚屋 しお",
+      "note": ""
+     },
+     "category_id": "food",
+     "payment_method_id": "cash",
+     "unmapped": {}
+    },
+    {
+     "line": 4,
+     "status": "ok",
+     "reasons": [],
+     "values": {
+      "date": "2026-12-04",
+      "category": "食費",
+      "amount": 1080,
+      "payment_method": "現金",
+      "claim": false,
+      "store": "テスト商店 本町店",
+      "note": ""
+     },
+     "category_id": "food",
+     "payment_method_id": "cash",
+     "unmapped": {}
+    },
+    {
+     "line": 5,
+     "status": "rejected",
+     "reasons": [
+      "no such date: 2026-13-45"
+     ],
+     "values": {
+      "date": null,
+      "category": "食費",
+      "amount": 640,
+      "payment_method": "現金",
+      "claim": false,
+      "store": "八百屋",
+      "note": ""
+     },
+     "category_id": "food",
+     "payment_method_id": "cash",
+     "unmapped": {}
+    },
+    {
+     "line": 6,
+     "status": "rejected",
+     "reasons": [
+      "amount is not a number: abc"
+     ],
+     "values": {
+      "date": "2026-12-01",
+      "category": "食費",
+      "amount": 0,
+      "payment_method": "現金",
+      "claim": false,
+      "store": "八百屋",
+      "note": ""
+     },
+     "category_id": "food",
+     "payment_method_id": "cash",
+     "unmapped": {}
+    },
+    {
+     "line": 7,
+     "status": "rejected",
+     "reasons": [
+      "請求 must be 1/0, TRUE/FALSE, ○/× or empty: maybe"
+     ],
+     "values": {
+      "date": "2026-12-01",
+      "category": "食費",
+      "amount": 640,
+      "payment_method": "現金",
+      "claim": false,
+      "store": "八百屋",
+      "note": ""
+     },
+     "category_id": "food",
+     "payment_method_id": "cash",
+     "unmapped": {}
+    },
+    {
+     "line": 8,
+     "status": "rejected",
+     "reasons": [
+      "payment parts do not add up to the amount: 現金:100+クレジットカード:100"
+     ],
+     "values": {
+      "date": "2026-12-01",
+      "category": "食費",
+      "amount": 640,
+      "payment_method": "現金:100+クレジットカード:100",
+      "claim": false,
+      "store": "八百屋",
+      "note": ""
+     },
+     "category_id": "food",
+     "payment_method_id": "mixed",
+     "unmapped": {}
+    }
+   ]
+  }
+ },
+ "own_import": {
+  "event_id": "e15-own",
+  "details": {
+   "restored": 2,
+   "restored_without_details": 1,
+   "pending": 1
+  },
+  "outcome": "added",
+  "duplicate_of": null,
+  "lines": [
+   {
+    "line": 2,
+    "key": "e15-own/2",
+    "outcome": "added",
+    "duplicate_of": null,
+    "details": false
+   },
+   {
+    "line": 3,
+    "key": "e15-own/3",
+    "outcome": "added",
+    "duplicate_of": null,
+    "details": true
+   },
+   {
+    "line": 4,
+    "key": "e15-own/4",
+    "outcome": "added",
+    "duplicate_of": null,
+    "details": true
+   }
+  ],
+  "decisions_needed": [],
+  "not_imported": [
+   {
+    "location": {
+     "file": "rows_json",
+     "section": "pending",
+     "index": 1
+    },
+    "code": "duplicate_entry",
+    "reason": "the same entry appears twice in rows.json: the first is used"
+   },
+   {
+    "location": {
+     "file": "rows_json",
+     "section": "lines",
+     "index": 1
+    },
+    "code": "missing_csv_line",
+    "reason": "CSV line 3 is not in the file (cut short or edited): its row was not imported"
+   },
+   {
+    "location": {
+     "file": "csv",
+     "line": 5
+    },
+    "code": "bad_date",
+    "reason": "no such date: 2026-13-45"
+   },
+   {
+    "location": {
+     "file": "csv",
+     "line": 6
+    },
+    "code": "bad_amount",
+    "reason": "amount is not a number: abc"
+   },
+   {
+    "location": {
+     "file": "csv",
+     "line": 7
+    },
+    "code": "bad_claim",
+    "reason": "請求 must be 1/0, TRUE/FALSE, ○/× or empty: maybe"
+   },
+   {
+    "location": {
+     "file": "csv",
+     "line": 8
+    },
+    "code": "bad_payment",
+    "reason": "payment parts do not add up to the amount: 現金:100+クレジットカード:100"
+   },
+   {
+    "location": {
+     "file": "rows_json",
+     "section": "pending",
+     "index": 2
+    },
+    "code": "unknown_currency",
+    "reason": "rows_json.pending[2]: unknown currency XXX"
+   },
+   {
+    "location": {
+     "file": "rows_json",
+     "section": "pending",
+     "index": 3
+    },
+    "code": "malformed_entry",
+    "reason": "rows_json.pending[3] must be an object"
+   },
+   {
+    "location": {
+     "file": "rows_json",
+     "section": "pending",
+     "index": 4
+    },
+    "code": "does_not_fit",
+    "reason": "row e15-own-p5: category 'nope' is not in the active category set"
+   },
+   {
+    "location": {
+     "file": "rows_json",
+     "section": "held",
+     "index": null
+    },
+    "code": "malformed_section",
+    "reason": "rows_json.held must be an array"
+   },
+   {
+    "location": {
+     "file": "rows_json",
+     "section": "artifacts",
+     "index": 0
+    },
+    "code": "artifact_details_invalid",
+    "reason": "the purchase's details do not fit (the items add up to 99999 on a printed total of 640): its rows were imported without them"
+   }
+  ]
+ },
+ "dry_equals_real": true,
+ "split_rows": [
+  {
+   "row_id": "rcpt-20261210T100000000-e15s0000-c1",
+   "category": "food",
+   "amount_jpy": 300
+  },
+  {
+   "row_id": "rcpt-20261210T100000000-e15s0000-c2",
+   "category": "treats",
+   "amount_jpy": 280
+  },
+  {
+   "row_id": "rcpt-20261210T100000000-e15s0000-c3",
+   "category": "daily_goods",
+   "amount_jpy": 500
+  },
+  {
+   "row_id": "rcpt-20261211T100000000-e15s0001-c1",
+   "category": "food",
+   "amount_jpy": 300
+  },
+  {
+   "row_id": "rcpt-20261211T100000000-e15s0001-c2",
+   "category": "treats",
+   "amount_jpy": 280
+  },
+  {
+   "row_id": "rcpt-20261211T100000000-e15s0001-c3",
+   "category": "daily_goods",
+   "amount_jpy": 500
+  },
+  {
+   "row_id": "e15-m1",
+   "category": "food",
+   "amount_jpy": 200
+  }
+ ],
+ "split_propose": {
+  "op": "add",
+  "valid": true,
+  "problems": [],
+  "rule": {
+   "rule_id": "u1",
+   "classifier": "household",
+   "conditions": {
+    "shop": "商店さくら"
+   },
+   "scope": null,
+   "action": {
+    "category": "other"
+   },
+   "origin": "chat",
+   "created": "2026-12-13",
+   "explanation": ""
+  },
+  "explanation": "店「商店 さくら」 → その他（今後）",
+  "needs_category": null,
+  "would_change": [],
+  "would_skip": {
+   "user": 1,
+   "import": 0,
+   "migrated": 0,
+   "split_receipts": 6
+  },
+  "would_skip_purchases": {
+   "user": 1,
+   "import": 0,
+   "migrated": 0,
+   "split_receipts": 2
+  },
+  "split_purchases": 2
+ },
+ "split_apply_to_past": {
+  "event_id": "e15-rule-2",
+  "outcome": "applied",
+  "would_change": [],
+  "would_skip": {
+   "user": 1,
+   "import": 0,
+   "migrated": 0,
+   "split_receipts": 6
+  },
+  "would_skip_purchases": {
+   "user": 1,
+   "import": 0,
+   "migrated": 0,
+   "split_receipts": 2
+  },
+  "split_purchases": 2,
+  "skipped": {
+   "user": 1,
+   "migrated": 0,
+   "import": 0
+  },
+  "skipped_user": 1,
+  "decisions_needed": []
+ },
+ "_build_id": {
+  "name": "pass15g",
+  "source_hash": "d41fa45e9b4a7af7"
+ }
+}

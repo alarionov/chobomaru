@@ -1,0 +1,34 @@
+{
+  "@@locale": "en",
+  "receiptDrawnLabel": "Drawn from the read text, not the photo",
+  "receiptViewText": "Read text",
+  "receiptViewPhoto": "Photo",
+  "receiptLegendPrice": "Price",
+  "receiptLegendName": "Name",
+  "receiptLegendMarked": "Questionable",
+  "receiptLegendRemoved": "Removed",
+  "receiptLabelTotal": "Total",
+  "receiptLabelDate": "Date",
+  "receiptLabelShop": "Shop",
+  "receiptTappedLine": "Line {n}: {text}",
+  "@receiptTappedLine": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "receiptTapHint": "Tap a line to see its full text and go to its item.",
+  "receiptNoLines": "No text was read on this receipt.",
+  "receiptDeletePhoto": "Delete photo",
+  "receiptDeletePhotoTitle": "Delete this photo?",
+  "receiptDeletePhotoBody": "The photo is removed from this phone. The read text, the answer and the book entry stay; the receipt is then shown as a drawing of the read text. This cannot be undone.",
+  "receiptPhotoDeleted": "Photo deleted. The receipt is shown from the read text.",
+  "receiptTitle": "Receipt",
+  "receiptPanelShow": "Show the receipt",
+  "receiptPanelHide": "Hide the receipt",
+  "errReasonPhotoGone": "the photo is no longer on this phone, so it cannot be read again. Take or choose it again."
+}

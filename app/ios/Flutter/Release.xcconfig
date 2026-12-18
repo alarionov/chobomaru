@@ -1,0 +1,15 @@
+#include "Generated.xcconfig"
+#include "chobo_native.xcconfig"
+#include? "team.xcconfig"
+
+// Bundle id, chosen AFTER team.xcconfig so a local team.xcconfig cannot override the store id.
+// CHOBO_STORE_BUILD=YES comes from the environment of the store build (tools/ios/build-store.sh and
+// tools/ios/install-device.sh STORE=1 export it, together with --dart-define=CHOBO_STORE=true). No xcconfig
+// defines CHOBO_STORE_BUILD, so the environment value is the one Xcode sees; unset -> the dev/test id
+// (CHOBO_BUNDLE_ID: chobo_native.xcconfig default, team.xcconfig per team). The Runner phase "Check store
+// bundle id" fails the build when the Dart define and the id disagree.
+CHOBO_STORE_BUNDLE_ID = ai.kmgn.chobomaru
+CHOBO_APP_BUNDLE_ID_ = $(CHOBO_BUNDLE_ID)
+CHOBO_APP_BUNDLE_ID_NO = $(CHOBO_BUNDLE_ID)
+CHOBO_APP_BUNDLE_ID_YES = $(CHOBO_STORE_BUNDLE_ID)
+CHOBO_APP_BUNDLE_ID = $(CHOBO_APP_BUNDLE_ID_$(CHOBO_STORE_BUILD))

@@ -1,0 +1,246 @@
+{
+  "bookPrevMonth": "Previous month",
+  "bookNextMonth": "Next month",
+  "bookPickMonth": "Choose month",
+  "bookPrevYear": "Previous year",
+  "bookNextYear": "Next year",
+  "bookTotal": "Total",
+  "bookRefunds": "Refunds",
+  "bookColDate": "Date",
+  "bookColShop": "Shop",
+  "bookColCategory": "Category",
+  "bookColPayment": "Payment",
+  "bookColAmount": "Amount",
+  "bookSourceReceipt": "Receipt",
+  "bookSourceManual": "Manual",
+  "bookSourceImport": "Import",
+  "bookSourceFixed": "Fixed",
+  "bookEmptyMonth": "No entries this month.",
+  "bookNoBook": "No book yet",
+  "bookNoBookHint": "The household book could not be opened. Check Settings or restart the app.",
+  "bookRetry": "Retry",
+  "bookPossibleDuplicate": "Possible duplicate",
+  "bookKeep": "Keep",
+  "bookDrop": "Drop",
+  "bookKeptSnack": "Kept.",
+  "bookDroppedSnack": "Dropped.",
+  "bookDetailTitle": "Entry",
+  "bookFieldStatus": "Status",
+  "bookStatusPosted": "Posted",
+  "bookStatusPending": "Pending",
+  "bookFieldSource": "Source",
+  "bookFieldClaim": "Claim",
+  "bookYes": "Yes",
+  "bookFieldNote": "Note",
+  "bookReceiptImage": "Receipt photo",
+  "bookNoReceiptImage": "No receipt photo for this entry.",
+  "bookEdit": "Edit",
+  "bookEditUnavailable": "Editing is not available yet. Delete the entry and add it again.",
+  "bookDelete": "Delete",
+  "bookDeleted": "Entry deleted.",
+  "bookUndo": "Undo",
+  "bookUndone": "Restored.",
+  "bookAddEntry": "Add entry",
+  "bookAmountHelp": "Whole yen. Use a minus sign for refunds.",
+  "bookAmountRequired": "Enter an amount.",
+  "bookAmountInvalid": "Enter a whole number of yen, not zero.",
+  "bookCategoryRequired": "Choose a category.",
+  "bookPaymentRequired": "Choose a payment method.",
+  "bookSave": "Save",
+  "bookSaved": "Saved.",
+  "bookNotSavedTitle": "Not saved",
+  "bookMonthShort": "{month, select, 1{Jan} 2{Feb} 3{Mar} 4{Apr} 5{May} 6{Jun} 7{Jul} 8{Aug} 9{Sep} 10{Oct} 11{Nov} 12{Dec} other{{month}}}",
+  "@bookMonthShort": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "bookPendingRows": "Pending ({count})",
+  "@bookPendingRows": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bookLoadFailed": "Could not load the book: {error}",
+  "@bookLoadFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "bookActionFailed": "Failed: {error}",
+  "@bookActionFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "bookUndoFailed": "Could not undo: {error}",
+  "@bookUndoFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "bookSaveFailed": "Could not save: {error}",
+  "@bookSaveFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "bookRejectedBody": "The entry was not added (reason: {outcome}).",
+  "@bookRejectedBody": {
+    "placeholders": {
+      "outcome": {
+        "type": "String"
+      }
+    }
+  },
+  "bookEditTitle": "Edit entry",
+  "bookEdited": "Changes saved.",
+  "bookEditUnsupportedTitle": "Cannot edit this entry",
+  "bookEditUnsupportedMixed": "This entry was paid with more than one payment method. Editing such entries is not supported yet: delete it and add it again.",
+  "bookEditUnsupportedForeign": "This entry is in a foreign currency. Editing such entries is not supported yet: delete it and add it again.",
+  "bookPaymentMixed": "Mixed",
+  "bookNotConverted": "plus {amounts}, not converted",
+  "@bookNotConverted": {
+    "placeholders": {
+      "amounts": {
+        "type": "String"
+      }
+    }
+  },
+  "dupMenuItem": "Find duplicates",
+  "dupTitle": "Find duplicates",
+  "dupUnavailable": "Finding duplicates works once your book has been updated. Nothing was changed.",
+  "dupLoadFailed": "Could not look for duplicates: {error}",
+  "@dupLoadFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "dupNone": "No duplicates found.",
+  "dupExactTitle": "Exact copies",
+  "dupExactHint": "The same receipt saved more than once.",
+  "dupSavedTimes": "{n, plural, =1{saved once} other{saved {n} times}}",
+  "@dupSavedTimes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dupRemoveExtra": "{n, plural, =1{Remove 1 extra copy (keep the earliest)…} other{Remove {n} extra copies (keep the earliest)…}}",
+  "@dupRemoveExtra": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dupExactSheetTitle": "Remove the extra copies?",
+  "dupKeepsEarliest": "The earliest saved copy of each receipt stays in the book. These are removed:",
+  "dupSameSheetTitle": "Same receipt: remove the others?",
+  "dupKeeps": "Stays in the book: {entry}. These are removed:",
+  "@dupKeeps": {
+    "placeholders": {
+      "entry": {
+        "type": "String"
+      }
+    }
+  },
+  "dupLeaving": "−{amount} from your totals",
+  "@dupLeaving": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "dupRemoveN": "{n, plural, =1{Remove 1} other{Remove {n}}}",
+  "@dupRemoveN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dupRemoved": "{n, plural, =1{Removed 1 copy.} other{Removed {n} copies.}}",
+  "@dupRemoved": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dupContentTitle": "Same content",
+  "dupContentHint": "Receipts with the same shop, date, total and items, from different photos.",
+  "dupReceiptN": "Receipt {n}",
+  "@dupReceiptN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dupMatch": "Match",
+  "dupSame": "Same",
+  "dupDiffers": "Differs",
+  "dupFieldItems": "Items",
+  "dupFieldPhoto": "Photo",
+  "dupActionSame": "Same receipt",
+  "dupActionSeparate": "Separate purchases",
+  "dupActionLater": "Later",
+  "dupSameLeaves": "Same receipt: −{amount} from your totals",
+  "@dupSameLeaves": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "dupSeparateDone": "Marked as separate purchases. They won't be shown again.",
+  "dupLaterDone": "Hidden until next time.",
+  "bookItemsTitle": "Items",
+  "bookItemsHint": "Tap an item to move it to another category. Only this receipt changes.",
+  "bookItemMoveTitle": "Move {name} ({amount}) to:",
+  "@bookItemMoveTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "bookItemMoved": "{amount}: {from} → {to}",
+  "@bookItemMoved": {
+    "description": "The amount an item edit moved between categories, e.g. ¥680: 食費 → 嗜好品",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "bookItemUnchanged": "Nothing changed.",
+  "bookItemMoveUndone": "The item is back where it was.",
+  "bookChangedInBook": "Changed in the book"
+}

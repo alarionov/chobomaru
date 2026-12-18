@@ -1,0 +1,198 @@
+{
+  "@@locale": "en",
+  "modelSwitchTitle": "AI model on this phone",
+  "modelSizeFree": "Model {size} · {free} free on this phone",
+  "@modelSizeFree": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      },
+      "free": {
+        "type": "String"
+      }
+    }
+  },
+  "modelSizeFreeUnknown": "Model {size} · free space unknown",
+  "@modelSizeFreeUnknown": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "modelStateOn": "On · loaded",
+  "modelStateLoading": "On · loading… {secs} s",
+  "@modelStateLoading": {
+    "placeholders": {
+      "secs": {
+        "type": "String"
+      }
+    }
+  },
+  "modelStateOnNotLoaded": "On · not loaded yet",
+  "modelStateOff": "Off · the file stays on the phone",
+  "modelStateMissing": "Not on this phone yet",
+  "modelOffNote": "AI is off. Scans still read the photo; you type what is missing. Chat needs the model.",
+  "modelMissingNote": "Without the model, scans still read the photo; you type what is missing. Chat needs the model.",
+  "modelGet": "Get the model",
+  "modelCheckAgain": "Check again",
+  "modelCheckAgainHint": "“Check again” looks for the model file on this phone again, for example after you copied it.",
+  "modelDeleteButton": "Delete model file (frees {size})",
+  "@modelDeleteButton": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "modelDeleteTitle": "Delete the model file?",
+  "modelDeleteBody": "This deletes from this phone:\n• the AI model ({model}, {size})\n• its checksum file\n• the student add-on, if it is there\n• the saved prompt states\n\nYour receipts, their photos and the book stay.\n\nTo use AI again, the model must be copied back ({size}): by cable from the Mac, or with “Import model from Files”.",
+  "@modelDeleteBody": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "modelDeleteConfirm": "Delete model file",
+  "modelDeleted": "Model file deleted. {size} freed.",
+  "@modelDeleted": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "modelAdapterButton": "Remove student add-on ({size})",
+  "@modelAdapterButton": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "modelAdapterTitle": "Remove the student add-on?",
+  "modelAdapterBody": "This deletes adapter.gguf ({size}) from this phone. The base model stays and reads receipts on its own. The next load checks the model file again (this takes a little longer once).\n\nTo get the add-on back, copy it by cable from the Mac.",
+  "@modelAdapterBody": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "modelAdapterConfirm": "Remove",
+  "modelAdapterRemoved": "Student add-on removed.",
+  "modelGetTitle": "Get the model",
+  "modelGetIntro": "The AI model is one file: {file} ({size}). It stays on this phone; nothing is sent anywhere.",
+  "@modelGetIntro": {
+    "placeholders": {
+      "file": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "modelCableTitle": "By cable from the Mac (for now)",
+  "modelCableBody": "For now the model is copied by cable from the Mac: connect this iPhone, open the app once, and on the Mac run tools/push-model.sh. Then tap “Check again”.",
+  "modelFilesTitle": "Import from Files",
+  "modelFilesBody": "If the model file is in the Files app on this iPhone, you can import it. While it is copied it is on the phone twice for a moment.",
+  "modelImport": "Import model from Files",
+  "modelImportProgress": "Copying… {done} of {total}",
+  "@modelImportProgress": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "modelImportCancel": "Stop",
+  "modelImportDone": "Model imported and checked. It is loading now.",
+  "modelImportNotGguf": "This is not a model file (GGUF). Nothing was copied.",
+  "modelImportWrong": "This is not the model this app expects (its checksum differs). The copy was removed.",
+  "modelImportNoSpace": "The phone ran out of space during the copy. The partial copy was removed; nothing else changed.",
+  "modelImportFailed": "The import failed: {detail}",
+  "@modelImportFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "modelImportCancelled": "Import stopped. The partial copy was removed.",
+  "spaceTightTitle": "Space is tight",
+  "spaceTightBody": "{free} free. The model needs {need}, so about {left} would be left. The phone may get slow when it is almost full.",
+  "@spaceTightBody": {
+    "placeholders": {
+      "free": {
+        "type": "String"
+      },
+      "need": {
+        "type": "String"
+      },
+      "left": {
+        "type": "String"
+      }
+    }
+  },
+  "spaceContinue": "Continue",
+  "spaceNotNow": "Not now",
+  "spaceShortTitle": "Not enough space",
+  "spaceShortBody": "{free} free, the model needs {need}. Free at least {toFree} (Settings › General › iPhone Storage), then try again.",
+  "@spaceShortBody": {
+    "placeholders": {
+      "free": {
+        "type": "String"
+      },
+      "need": {
+        "type": "String"
+      },
+      "toFree": {
+        "type": "String"
+      }
+    }
+  },
+  "modelDeviceTooSmall": "AI reading needs an iPhone with 6 GB of memory or more. You can still make entries by hand.",
+  "modelLoadFailed": "The AI model could not start on this phone. You can still make entries by hand.",
+  "modelTryAgain": "Try again",
+  "scanNoAiOff": "AI is off. Photos are still read; you fill in what is missing.",
+  "scanNoAiMissing": "Model not on this phone yet. Photos are still read; you fill in what is missing.",
+  "scanStageNoAi": "Fill in",
+  "reviewNoAi": "The date and the registration number are filled in where the app found them. Please type the rest.",
+  "chatNeedsModel": "Chat needs the AI model. It is off or not on this phone yet.",
+  "chatOpenModelSettings": "AI model settings",
+  "scanDelete": "Delete",
+  "scanDeleteTitle": "Delete this scan?",
+  "scanDeleteBody": "The photo, the text read from it and the result are deleted from this phone. Deleting the photo cannot be undone.",
+  "scanDeleteLinked": "It was saved to the book: {store} {amount} ({date}).",
+  "@scanDeleteLinked": {
+    "placeholders": {
+      "store": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "scanDeleteAlsoRow": "Also remove it from the book",
+  "scanDeleteAlsoRowNote": "The book entry can be undone right after.",
+  "scanDeleted": "Scan deleted.",
+  "scanDeletedWithRow": "Scan deleted and removed from the book.",
+  "scanDeleteBusy": "This receipt is still being processed.",
+  "scanUndoneRow": "The book entry is back. The photo stays deleted.",
+  "bookEditDeleteTitle": "Delete this entry?",
+  "bookEditDeleteBody": "It is removed from the book. You can undo it right after.",
+  "scanStageTooLong": "Too long: please check",
+  "reviewTooLong": "This receipt is too long to read fully. Please check and complete it."
+}

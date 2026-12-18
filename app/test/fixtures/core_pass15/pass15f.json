@@ -1,0 +1,1619 @@
+{
+ "budgets_null": {
+  "budgets": [
+   {
+    "category": "food",
+    "monthly": 30000,
+    "from": "2026-10"
+   },
+   {
+    "category": "food",
+    "monthly": null,
+    "from": "2026-12"
+   },
+   {
+    "category": "dining_out",
+    "monthly": 8000,
+    "from": "2026-10"
+   }
+  ]
+ },
+ "period_null_budget": {
+  "kind": "month",
+  "start": "2026-12-01",
+  "end": "2026-12-31",
+  "total": 0,
+  "refunds": 0,
+  "claim_total": 0,
+  "pending": {
+   "rows": 0,
+   "amount": 0
+  },
+  "by_category": {
+   "dining_out": {
+    "actual": 0,
+    "budget": 8000,
+    "remaining": 8000,
+    "over": false
+   }
+  },
+  "budget_total": 8000,
+  "budgeted_actual": 0,
+  "over": false,
+  "over_categories": [],
+  "by_payment_method": {},
+  "by_source": {
+   "receipt": 0,
+   "manual": 0,
+   "import": 0,
+   "fixed": 0
+  },
+  "top_shops": [],
+  "rows": 0,
+  "flagged": 0,
+  "deleted_duplicates": 0,
+  "rejected": 0,
+  "by_group": {},
+  "other_currencies": [],
+  "fixed": {
+   "items": [
+    {
+     "id": "fixed-1",
+     "label": "ペット保険",
+     "currency": "JPY",
+     "budget": 1500,
+     "actual": 0,
+     "payment_method": "card",
+     "account": "クレジットカード"
+    }
+   ],
+   "total_budget": 1500,
+   "total_actual": 0
+  },
+  "foreign": [],
+  "budget_all": 9500,
+  "actual_all": 0,
+  "variable_budget": 8000,
+  "variable_actual": 0,
+  "variable_remaining": 8000,
+  "variable_by_category": {
+   "dining_out": {
+    "actual": 0,
+    "budget": 8000,
+    "remaining": 8000,
+    "over": false
+   }
+  },
+  "yoy": null
+ },
+ "settings": {
+  "book_start": "2026-01-01",
+  "classifier": "household",
+  "category_set": {
+   "id": "household-v1",
+   "categories": [
+    {
+     "id": "food",
+     "label": "食費",
+     "parent": null
+    },
+    {
+     "id": "pets",
+     "label": "ペット",
+     "parent": null
+    },
+    {
+     "id": "dining_out",
+     "label": "外食費",
+     "parent": null
+    },
+    {
+     "id": "daily_goods",
+     "label": "日用雑貨",
+     "parent": null
+    },
+    {
+     "id": "other",
+     "label": "その他",
+     "parent": null
+    }
+   ]
+  },
+  "deleted_categories": [
+   {
+    "id": "treats",
+    "label": "嗜好品",
+    "reassigned_to": "food"
+   }
+  ],
+  "payment_methods": [
+   {
+    "id": "cash",
+    "label": "現金",
+    "class": "cash"
+   },
+   {
+    "id": "card",
+    "label": "クレジットカード",
+    "class": "credit_card"
+   }
+  ],
+  "rules": [
+   {
+    "rule_id": "u1",
+    "classifier": "household",
+    "conditions": {
+     "shop": "ペットショップわん"
+    },
+    "scope": null,
+    "action": {
+     "category": "pets"
+    },
+    "origin": "chat",
+    "created": "2026-12-13",
+    "explanation": "",
+    "active": true
+   }
+  ],
+  "budgets": [
+   {
+    "category": "food",
+    "monthly": 30000,
+    "from": "2026-10"
+   },
+   {
+    "category": "food",
+    "monthly": null,
+    "from": "2026-12"
+   },
+   {
+    "category": "dining_out",
+    "monthly": 8000,
+    "from": "2026-10"
+   }
+  ],
+  "fixed_items": [
+   {
+    "id": "fixed-1",
+    "label": "ペット保険",
+    "category": "pets",
+    "payment_method": "card",
+    "account": "クレジットカード",
+    "day": 5,
+    "currency": "JPY",
+    "amount": 1500,
+    "from": "2026-11",
+    "to": null
+   }
+  ],
+  "fx_rates": {}
+ },
+ "dry_run": {
+  "event_id": "f15-import",
+  "details": {
+   "restored": 3,
+   "restored_without_details": 0,
+   "pending": 0
+  },
+  "outcome": "added",
+  "duplicate_of": null,
+  "lines": [
+   {
+    "line": 2,
+    "key": "f15-import/2",
+    "outcome": "added",
+    "duplicate_of": null,
+    "details": true
+   },
+   {
+    "line": 3,
+    "key": "f15-import/3",
+    "outcome": "added",
+    "duplicate_of": null,
+    "details": true
+   },
+   {
+    "line": 4,
+    "key": "f15-import/4",
+    "outcome": "added",
+    "duplicate_of": null,
+    "details": true
+   }
+  ],
+  "decisions_needed": [],
+  "settings": {
+   "categories_added": [
+    "pets"
+   ],
+   "categories_deleted": [
+    {
+     "id": "treats",
+     "reassigned_to": "food"
+    }
+   ],
+   "deletes_skipped": [],
+   "rows_refiled": 0,
+   "budgets_added": 3,
+   "budgets_replaced": 0,
+   "budgets_removed": 0,
+   "payment_methods_added": 0,
+   "fixed_items_added": 1,
+   "rules_added": 1
+  },
+  "dry_run": true,
+  "preview": {
+   "same_file_as": null,
+   "header_line": 1,
+   "columns": {
+    "date": "日付",
+    "category": "カテゴリ",
+    "amount": "金額",
+    "payment_method": "支払方法",
+    "claim": "請求",
+    "store": "店舗",
+    "note": "メモ"
+   },
+   "rows": [
+    {
+     "line": 2,
+     "status": "ok",
+     "reasons": [],
+     "values": {
+      "date": "2026-12-05",
+      "category": "ペット",
+      "amount": 1500,
+      "payment_method": "クレジットカード",
+      "claim": false,
+      "store": "ペット保険",
+      "note": ""
+     },
+     "category_id": "pets",
+     "payment_method_id": "card",
+     "unmapped": {}
+    },
+    {
+     "line": 3,
+     "status": "ok",
+     "reasons": [],
+     "values": {
+      "date": "2026-12-06",
+      "category": "ペット",
+      "amount": 980,
+      "payment_method": "現金",
+      "claim": false,
+      "store": "ペットショップ わん",
+      "note": ""
+     },
+     "category_id": "pets",
+     "payment_method_id": "cash",
+     "unmapped": {}
+    },
+    {
+     "line": 4,
+     "status": "ok",
+     "reasons": [],
+     "values": {
+      "date": "2026-12-07",
+      "category": "食費",
+      "amount": 640,
+      "payment_method": "現金",
+      "claim": false,
+      "store": "八百屋",
+      "note": ""
+     },
+     "category_id": "food",
+     "payment_method_id": "cash",
+     "unmapped": {}
+    }
+   ]
+  }
+ },
+ "rows_before": 0,
+ "categories_before": [
+  "food",
+  "treats",
+  "dining_out",
+  "daily_goods",
+  "other"
+ ],
+ "import": {
+  "event_id": "f15-import",
+  "details": {
+   "restored": 3,
+   "restored_without_details": 0,
+   "pending": 0
+  },
+  "outcome": "added",
+  "duplicate_of": null,
+  "lines": [
+   {
+    "line": 2,
+    "key": "f15-import/2",
+    "outcome": "added",
+    "duplicate_of": null,
+    "details": true
+   },
+   {
+    "line": 3,
+    "key": "f15-import/3",
+    "outcome": "added",
+    "duplicate_of": null,
+    "details": true
+   },
+   {
+    "line": 4,
+    "key": "f15-import/4",
+    "outcome": "added",
+    "duplicate_of": null,
+    "details": true
+   }
+  ],
+  "decisions_needed": [],
+  "settings": {
+   "categories_added": [
+    "pets"
+   ],
+   "categories_deleted": [
+    {
+     "id": "treats",
+     "reassigned_to": "food"
+    }
+   ],
+   "deletes_skipped": [],
+   "rows_refiled": 0,
+   "budgets_added": 3,
+   "budgets_replaced": 0,
+   "budgets_removed": 0,
+   "payment_methods_added": 0,
+   "fixed_items_added": 1,
+   "rules_added": 1
+  }
+ },
+ "dry_equals_real": true,
+ "categories_after": {
+  "category_set": "household-v1",
+  "classifier": "household",
+  "categories": [
+   {
+    "id": "food",
+    "label": "食費",
+    "parent": null
+   },
+   {
+    "id": "pets",
+    "label": "ペット",
+    "parent": null
+   },
+   {
+    "id": "dining_out",
+    "label": "外食費",
+    "parent": null
+   },
+   {
+    "id": "daily_goods",
+    "label": "日用雑貨",
+    "parent": null
+   },
+   {
+    "id": "other",
+    "label": "その他",
+    "parent": null
+   }
+  ],
+  "groups": [],
+  "deleted": [
+   {
+    "id": "treats",
+    "label": "嗜好品",
+    "reassigned_to": "food"
+   }
+  ]
+ },
+ "budgets_after": {
+  "budgets": [
+   {
+    "category": "food",
+    "monthly": 30000,
+    "from": "2026-10"
+   },
+   {
+    "category": "food",
+    "monthly": null,
+    "from": "2026-12"
+   },
+   {
+    "category": "dining_out",
+    "monthly": 8000,
+    "from": "2026-10"
+   }
+  ]
+ },
+ "rules_after": [
+  {
+   "rule_id": "u1",
+   "classifier": "household",
+   "conditions": {
+    "shop": "ペットショップわん"
+   },
+   "scope": null,
+   "action": {
+    "category": "pets"
+   },
+   "origin": "chat",
+   "created": "2026-12-13",
+   "explanation": "",
+   "active": true
+  }
+ ],
+ "fixed_items_after": [
+  {
+   "id": "fixed-1",
+   "label": "ペット保険",
+   "category": "pets",
+   "payment_method": "card",
+   "account": "クレジットカード",
+   "day": 5,
+   "currency": "JPY",
+   "amount": 1500,
+   "from": "2026-11",
+   "to": null
+  }
+ ],
+ "undo_list_after": [
+  {
+   "id": 2,
+   "label": "apply import f15-import",
+   "at": "2026-12-13T13:00:00+09:00"
+  },
+  {
+   "id": 1,
+   "label": "setup",
+   "at": "2026-12-13T09:00:00+09:00"
+  }
+ ],
+ "undo": {
+  "undone": "apply import f15-import",
+  "statements": 44
+ },
+ "categories_after_undo": [
+  "food",
+  "treats",
+  "dining_out",
+  "daily_goods",
+  "other"
+ ],
+ "rows_after_undo": 0,
+ "dry_run_without_settings": {
+  "event_id": "f15-import",
+  "details": {
+   "restored": 2,
+   "restored_without_details": 1,
+   "pending": 0
+  },
+  "outcome": "added",
+  "duplicate_of": null,
+  "lines": [
+   {
+    "line": 4,
+    "key": "f15-import/4",
+    "outcome": "added",
+    "duplicate_of": null,
+    "details": true
+   }
+  ],
+  "decisions_needed": [],
+  "held": [
+   {
+    "line": 2,
+    "key": "f15-import/2",
+    "unmapped": {
+     "category": [
+      "ペット"
+     ]
+    },
+    "details": false
+   },
+   {
+    "line": 3,
+    "key": "f15-import/3",
+    "unmapped": {
+     "category": [
+      "ペット"
+     ]
+    },
+    "details": true
+   }
+  ],
+  "unmapped": {
+   "category": {
+    "ペット": 2
+   }
+  },
+  "dry_run": true,
+  "preview": {
+   "same_file_as": null,
+   "header_line": 1,
+   "columns": {
+    "date": "日付",
+    "category": "カテゴリ",
+    "amount": "金額",
+    "payment_method": "支払方法",
+    "claim": "請求",
+    "store": "店舗",
+    "note": "メモ"
+   },
+   "rows": [
+    {
+     "line": 2,
+     "status": "held",
+     "reasons": [],
+     "values": {
+      "date": "2026-12-05",
+      "category": "ペット",
+      "amount": 1500,
+      "payment_method": "クレジットカード",
+      "claim": false,
+      "store": "ペット保険",
+      "note": ""
+     },
+     "category_id": null,
+     "payment_method_id": "card",
+     "unmapped": {
+      "category": [
+       "ペット"
+      ]
+     }
+    },
+    {
+     "line": 3,
+     "status": "held",
+     "reasons": [],
+     "values": {
+      "date": "2026-12-06",
+      "category": "ペット",
+      "amount": 980,
+      "payment_method": "現金",
+      "claim": false,
+      "store": "ペットショップ わん",
+      "note": ""
+     },
+     "category_id": null,
+     "payment_method_id": "cash",
+     "unmapped": {
+      "category": [
+       "ペット"
+      ]
+     }
+    },
+    {
+     "line": 4,
+     "status": "ok",
+     "reasons": [],
+     "values": {
+      "date": "2026-12-07",
+      "category": "食費",
+      "amount": 640,
+      "payment_method": "現金",
+      "claim": false,
+      "store": "八百屋",
+      "note": ""
+     },
+     "category_id": "food",
+     "payment_method_id": "cash",
+     "unmapped": {}
+    }
+   ]
+  }
+ },
+ "refuse_dry_run": {
+  "rc": 0,
+  "answer": {
+   "dry_run": true,
+   "will_refuse": true,
+   "refusal": {
+    "status": 2,
+    "code": "invalid_input",
+    "message": "import: 1 line(s) cannot be read (line 4: no such date: 2026-13-45); nothing was imported. Fix them, or pass options.on_reject = \"skip\""
+   },
+   "not_imported": [
+    {
+     "location": {
+      "file": "csv",
+      "line": 4
+     },
+     "code": "bad_date",
+     "reason": "no such date: 2026-13-45"
+    }
+   ],
+   "preview": {
+    "same_file_as": null,
+    "header_line": 1,
+    "columns": {
+     "date": "日付",
+     "category": "カテゴリ",
+     "amount": "金額",
+     "payment_method": "支払方法",
+     "claim": "請求",
+     "store": "店舗",
+     "note": "メモ"
+    },
+    "rows": [
+     {
+      "line": 2,
+      "status": "ok",
+      "reasons": [],
+      "values": {
+       "date": "2026-12-06",
+       "category": "食費",
+       "amount": 640,
+       "payment_method": "現金",
+       "claim": false,
+       "store": "八百屋",
+       "note": ""
+      },
+      "category_id": "food",
+      "payment_method_id": "cash",
+      "unmapped": {}
+     },
+     {
+      "line": 3,
+      "status": "ok",
+      "reasons": [],
+      "values": {
+       "date": "2026-12-07",
+       "category": "食費",
+       "amount": 380,
+       "payment_method": "現金",
+       "claim": false,
+       "store": "パン屋 こむぎ",
+       "note": ""
+      },
+      "category_id": "food",
+      "payment_method_id": "cash",
+      "unmapped": {}
+     },
+     {
+      "line": 4,
+      "status": "rejected",
+      "reasons": [
+       "no such date: 2026-13-45"
+      ],
+      "values": {
+       "date": null,
+       "category": "食費",
+       "amount": 380,
+       "payment_method": "現金",
+       "claim": false,
+       "store": "パン屋 こむぎ",
+       "note": ""
+      },
+      "category_id": "food",
+      "payment_method_id": "cash",
+      "unmapped": {}
+     }
+    ]
+   }
+  }
+ },
+ "refuse_import": {
+  "rc": 2,
+  "error": {
+   "code": "invalid_input",
+   "message": "import: 1 line(s) cannot be read (line 4: no such date: 2026-13-45); nothing was imported. Fix them, or pass options.on_reject = \"skip\"",
+   "status": 2
+  }
+ },
+ "refuse_categories_after": [
+  "food",
+  "treats",
+  "dining_out",
+  "daily_goods",
+  "other"
+ ],
+ "apply_settings_without_settings": {
+  "rc": 0,
+  "answer": {
+   "dry_run": true,
+   "will_refuse": true,
+   "refusal": {
+    "status": 2,
+    "code": "invalid_input",
+    "message": "options.apply_settings needs file.settings (the export's book-settings.json)"
+   },
+   "not_imported": []
+  }
+ },
+ "suspects_alt_agree": {
+  "sum": 1080,
+  "targets": [
+   {
+    "check": "total",
+    "amount": 1080
+   }
+  ],
+  "sum_holds": true,
+  "items": [
+   {
+    "index": 0,
+    "amount": 300,
+    "source": {
+     "amount": [
+      2
+     ],
+     "name": [
+      2
+     ]
+    },
+    "suspect": false,
+    "reasons": [],
+    "reader": "agree",
+    "confirmed": true
+   },
+   {
+    "index": 1,
+    "amount": 280,
+    "source": {
+     "amount": [
+      3
+     ],
+     "name": [
+      3
+     ]
+    },
+    "suspect": false,
+    "reasons": [],
+    "reader": "agree",
+    "confirmed": true
+   },
+   {
+    "index": 2,
+    "amount": 500,
+    "source": {
+     "amount": [
+      4
+     ],
+     "name": [
+      4
+     ]
+    },
+    "suspect": false,
+    "reasons": [],
+    "reader": "agree",
+    "confirmed": true
+   }
+  ],
+  "proposals": [],
+  "remove_marked": null,
+  "checked": {
+   "second_reader": true,
+   "dates": [
+    {
+     "date": "2026-12-05",
+     "lines": [
+      1
+     ]
+    },
+    {
+     "date": "2027-01-31",
+     "lines": [
+      6
+     ]
+    }
+   ],
+   "date_count": 2,
+   "date": {
+    "value": "2026-12-05",
+    "lines": [
+     1
+    ],
+    "reader": "agree"
+   },
+   "total": {
+    "value": 1080,
+    "lines": [
+     5
+    ],
+    "reader": "agree"
+   },
+   "shop": {
+    "value": "テスト商店 本町店",
+    "lines": [
+     0
+    ]
+   },
+   "items": {
+    "agree": 3,
+    "differ": 0,
+    "not_checked": 0
+   },
+   "confirmed": 3
+  }
+ },
+ "suspects_alt_differ": {
+  "sum": 1080,
+  "targets": [
+   {
+    "check": "total",
+    "amount": 1080
+   }
+  ],
+  "sum_holds": true,
+  "items": [
+   {
+    "index": 0,
+    "amount": 300,
+    "source": {
+     "amount": [
+      2
+     ],
+     "name": [
+      2
+     ]
+    },
+    "suspect": false,
+    "reasons": [],
+    "reader": "agree",
+    "confirmed": true
+   },
+   {
+    "index": 1,
+    "amount": 280,
+    "source": {
+     "amount": [
+      3
+     ],
+     "name": [
+      3
+     ]
+    },
+    "suspect": true,
+    "reasons": [
+     "alt_reads_differently"
+    ],
+    "reader": "differ",
+    "confirmed": false
+   },
+   {
+    "index": 2,
+    "amount": 500,
+    "source": {
+     "amount": [
+      4
+     ],
+     "name": [
+      4
+     ]
+    },
+    "suspect": false,
+    "reasons": [],
+    "reader": "agree",
+    "confirmed": true
+   }
+  ],
+  "proposals": [],
+  "remove_marked": null,
+  "checked": {
+   "second_reader": true,
+   "dates": [
+    {
+     "date": "2026-12-05",
+     "lines": [
+      1
+     ]
+    },
+    {
+     "date": "2027-01-31",
+     "lines": [
+      6
+     ]
+    }
+   ],
+   "date_count": 2,
+   "date": {
+    "value": "2026-12-05",
+    "lines": [
+     1
+    ],
+    "reader": "agree"
+   },
+   "total": {
+    "value": 1080,
+    "lines": [
+     5
+    ],
+    "reader": "agree"
+   },
+   "shop": {
+    "value": "テスト商店 本町店",
+    "lines": [
+     0
+    ]
+   },
+   "items": {
+    "agree": 2,
+    "differ": 1,
+    "not_checked": 0
+   },
+   "confirmed": 2
+  }
+ },
+ "suspects_no_alt": {
+  "sum": 1080,
+  "targets": [
+   {
+    "check": "total",
+    "amount": 1080
+   }
+  ],
+  "sum_holds": true,
+  "items": [
+   {
+    "index": 0,
+    "amount": 300,
+    "source": {
+     "amount": [
+      2
+     ],
+     "name": [
+      2
+     ]
+    },
+    "suspect": false,
+    "reasons": [],
+    "reader": "not_checked",
+    "confirmed": true
+   },
+   {
+    "index": 1,
+    "amount": 280,
+    "source": {
+     "amount": [
+      3
+     ],
+     "name": [
+      3
+     ]
+    },
+    "suspect": false,
+    "reasons": [],
+    "reader": "not_checked",
+    "confirmed": true
+   },
+   {
+    "index": 2,
+    "amount": 500,
+    "source": {
+     "amount": [
+      4
+     ],
+     "name": [
+      4
+     ]
+    },
+    "suspect": false,
+    "reasons": [],
+    "reader": "not_checked",
+    "confirmed": true
+   }
+  ],
+  "proposals": [],
+  "remove_marked": null,
+  "checked": {
+   "second_reader": false,
+   "dates": [
+    {
+     "date": "2026-12-05",
+     "lines": [
+      1
+     ]
+    },
+    {
+     "date": "2027-01-31",
+     "lines": [
+      6
+     ]
+    }
+   ],
+   "date_count": 2,
+   "date": {
+    "value": "2026-12-05",
+    "lines": [
+     1
+    ],
+    "reader": "not_checked"
+   },
+   "total": {
+    "value": 1080,
+    "lines": [
+     5
+    ],
+    "reader": "not_checked"
+   },
+   "shop": {
+    "value": "テスト商店 本町店",
+    "lines": [
+     0
+    ]
+   },
+   "items": {
+    "agree": 0,
+    "differ": 0,
+    "not_checked": 3
+   },
+   "confirmed": 3
+  }
+ },
+ "suspects_suspect": {
+  "sum": 1081,
+  "targets": [
+   {
+    "check": "total",
+    "amount": 1080
+   }
+  ],
+  "sum_holds": false,
+  "items": [
+   {
+    "index": 0,
+    "amount": 300,
+    "source": {
+     "amount": [
+      2
+     ],
+     "name": [
+      2
+     ]
+    },
+    "suspect": false,
+    "reasons": [],
+    "reader": "agree",
+    "confirmed": true
+   },
+   {
+    "index": 1,
+    "amount": 280,
+    "source": {
+     "amount": [
+      3
+     ],
+     "name": [
+      3
+     ]
+    },
+    "suspect": false,
+    "reasons": [],
+    "reader": "agree",
+    "confirmed": true
+   },
+   {
+    "index": 2,
+    "amount": 500,
+    "source": {
+     "amount": [
+      4
+     ],
+     "name": [
+      4
+     ]
+    },
+    "suspect": false,
+    "reasons": [],
+    "reader": "agree",
+    "confirmed": true
+   },
+   {
+    "index": 3,
+    "amount": 1,
+    "source": {
+     "amount": [
+      5,
+      7
+     ],
+     "name": [
+      4
+     ]
+    },
+    "suspect": true,
+    "reasons": [
+     "qty_token",
+     "no_price_format",
+     "removal_fixes_sum"
+    ],
+    "reader": "not_checked",
+    "confirmed": false
+   }
+  ],
+  "proposals": [
+   {
+    "remove": [
+     3
+    ],
+    "sum": 1080,
+    "holds": "total",
+    "all_suspect": true
+   }
+  ],
+  "remove_marked": {
+   "remove": [
+    3
+   ],
+   "sum": 1080,
+   "holds": "total"
+  },
+  "checked": {
+   "second_reader": true,
+   "dates": [
+    {
+     "date": "2026-12-05",
+     "lines": [
+      1
+     ]
+    },
+    {
+     "date": "2027-01-31",
+     "lines": [
+      7
+     ]
+    }
+   ],
+   "date_count": 2,
+   "date": {
+    "value": "2026-12-05",
+    "lines": [
+     1
+    ],
+    "reader": "agree"
+   },
+   "total": {
+    "value": 1080,
+    "lines": [
+     6
+    ],
+    "reader": "agree"
+   },
+   "shop": {
+    "value": "テスト商店 本町店",
+    "lines": [
+     0
+    ]
+   },
+   "items": {
+    "agree": 3,
+    "differ": 0,
+    "not_checked": 1
+   },
+   "confirmed": 3
+  }
+ },
+ "csvedit_src_rows": [
+  {
+   "row_id": "rcpt-20261208T100000000-f15e0001-c1",
+   "category": "food",
+   "amount_jpy": 580
+  },
+  {
+   "row_id": "rcpt-20261208T100000000-f15e0001-c2",
+   "category": "daily_goods",
+   "amount_jpy": 500
+  }
+ ],
+ "csvedit_import": {
+  "event_id": "f15-csvedit",
+  "details": {
+   "restored": 1,
+   "restored_without_details": 1,
+   "pending": 0
+  },
+  "outcome": "added",
+  "duplicate_of": null,
+  "lines": [
+   {
+    "line": 2,
+    "key": "f15-csvedit/2",
+    "outcome": "added",
+    "duplicate_of": null,
+    "details": true
+   },
+   {
+    "line": 3,
+    "key": "f15-csvedit/3",
+    "outcome": "added",
+    "duplicate_of": null,
+    "details": false
+   }
+  ],
+  "decisions_needed": []
+ },
+ "csvedit_rows": [
+  {
+   "row_id": "f15-csvedit-2",
+   "purchase_id": "f15-csvedit-2",
+   "date": "2026-12-08",
+   "category": "food",
+   "currency": "JPY",
+   "amount_original": 580,
+   "amount_jpy": 580,
+   "fx_rate": null,
+   "payment_method": "cash",
+   "payment_parts": null,
+   "store": "テスト商店 本町店",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [],
+   "source": "receipt",
+   "event_id": "f15-csvedit/2",
+   "flag": null,
+   "file_sha256": "cac9cb32a3be29a90a402c515a9142cedbb7269c000139a0aa06b19933a941ac",
+   "artifact_id": "f15-csvedit/2"
+  },
+  {
+   "row_id": "f15-csvedit-3",
+   "purchase_id": "f15-csvedit-3",
+   "date": "2026-12-08",
+   "category": "daily_goods",
+   "currency": "JPY",
+   "amount_original": 200,
+   "amount_jpy": 200,
+   "fx_rate": null,
+   "payment_method": "cash",
+   "payment_parts": null,
+   "store": "テスト商店 本町店",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [],
+   "source": "import",
+   "event_id": "f15-csvedit/3",
+   "flag": null,
+   "file_sha256": "60c1ebf01d0a811567025c7cfd5dff9edab052afddc6a99aecc728c9a386362c",
+   "artifact_id": "f15-csvedit/3"
+  }
+ ],
+ "csvedit_artifacts": [
+  {
+   "id": "f15-csvedit/2",
+   "kind": "receipt_photo",
+   "file_sha256": "cac9cb32a3be29a90a402c515a9142cedbb7269c000139a0aa06b19933a941ac",
+   "image": "present",
+   "image_w": 600,
+   "image_h": 1200,
+   "orientation": 0,
+   "added_at": "2026-12-13T13:00:00+09:00",
+   "scan_date": "2026-12-08",
+   "purchase_date": "2026-12-08",
+   "time": "14:32",
+   "shop": "テスト商店 本町店",
+   "currency": "JPY",
+   "printed_total": 1080,
+   "tax_8": null,
+   "tax_10": null,
+   "main_category": "food",
+   "itemised": true,
+   "lines": [
+    {
+     "text": "テスト商店 本町店",
+     "box": [
+      10,
+      20,
+      300,
+      44
+     ],
+     "row": 0
+    },
+    {
+     "text": "2026/12/08 14:32",
+     "box": [
+      10,
+      50,
+      300,
+      74
+     ],
+     "row": 1
+    },
+    {
+     "text": "牛乳 ¥300",
+     "box": [
+      10,
+      80,
+      300,
+      104
+     ],
+     "row": 2
+    },
+    {
+     "text": "食パン ¥280",
+     "box": [
+      10,
+      110,
+      300,
+      134
+     ],
+     "row": 3
+    },
+    {
+     "text": "洗剤 ¥500",
+     "box": [
+      10,
+      140,
+      300,
+      164
+     ],
+     "row": 4
+    },
+    {
+     "text": "合計 ¥1080",
+     "box": [
+      10,
+      170,
+      300,
+      194
+     ],
+     "row": 5
+    },
+    {
+     "text": "カード番号 ****-****-****-****",
+     "box": [
+      10,
+      200,
+      300,
+      224
+     ],
+     "row": 6
+    },
+    {
+     "text": "電話 **-****-****",
+     "box": [
+      10,
+      230,
+      300,
+      254
+     ],
+     "row": 7
+    }
+   ],
+   "sources": {
+    "total": [
+     5
+    ],
+    "shop": [
+     0
+    ],
+    "date": []
+   },
+   "items": [
+    {
+     "idx": 0,
+     "name": "牛乳",
+     "amount": 300,
+     "qty": null,
+     "tax_rate": null,
+     "category": "food",
+     "origin": "user",
+     "removed": null,
+     "price_lines": [
+      2
+     ],
+     "name_lines": [
+      2
+     ]
+    },
+    {
+     "idx": 1,
+     "name": "食パン",
+     "amount": 280,
+     "qty": null,
+     "tax_rate": null,
+     "category": "food",
+     "origin": "user",
+     "removed": null,
+     "price_lines": [
+      3
+     ],
+     "name_lines": [
+      3
+     ]
+    },
+    {
+     "idx": 2,
+     "name": "洗剤",
+     "amount": 500,
+     "qty": null,
+     "tax_rate": null,
+     "category": "daily_goods",
+     "origin": "user",
+     "removed": null,
+     "price_lines": [
+      4
+     ],
+     "name_lines": [
+      4
+     ]
+    }
+   ],
+   "adjustments": [
+    {
+     "idx": 0,
+     "label": "row_edit",
+     "amount": -500,
+     "tax_rate": null,
+     "item_idx": null,
+     "category": "daily_goods",
+     "kind": "row_edit"
+    }
+   ],
+   "rows": [
+    "f15-csvedit-2"
+   ],
+   "derived": [
+    {
+     "category": "food",
+     "amount": 580
+    }
+   ],
+   "allocation": "rule"
+  },
+  {
+   "id": "f15-csvedit/3",
+   "kind": "import",
+   "file_sha256": "60c1ebf01d0a811567025c7cfd5dff9edab052afddc6a99aecc728c9a386362c",
+   "image": "unknown",
+   "image_w": null,
+   "image_h": null,
+   "orientation": null,
+   "added_at": "2026-12-13T13:00:00+09:00",
+   "scan_date": null,
+   "purchase_date": "2026-12-08",
+   "time": null,
+   "shop": "テスト商店 本町店",
+   "currency": "JPY",
+   "printed_total": 200,
+   "tax_8": null,
+   "tax_10": null,
+   "main_category": "daily_goods",
+   "itemised": false,
+   "lines": [],
+   "sources": {},
+   "items": [
+    {
+     "idx": 0,
+     "name": "テスト商店 本町店",
+     "amount": 200,
+     "qty": null,
+     "tax_rate": null,
+     "category": "daily_goods",
+     "origin": "import",
+     "removed": null,
+     "price_lines": null,
+     "name_lines": null
+    }
+   ],
+   "adjustments": [],
+   "rows": [
+    "f15-csvedit-3"
+   ],
+   "derived": [
+    {
+     "category": "daily_goods",
+     "amount": 200
+    }
+   ],
+   "allocation": "rule"
+  }
+ ],
+ "csvedit_entries_row": {
+  "level": "row",
+  "entries": [
+   {
+    "row_id": "f15-csvedit-3",
+    "artifact_id": "f15-csvedit/3",
+    "date": "2026-12-08",
+    "shop": "テスト商店 本町店",
+    "amount": 200,
+    "category": "daily_goods",
+    "payment_method": "cash",
+    "source": "import",
+    "state": "counted",
+    "origin": "import",
+    "items_n": 1,
+    "split": false,
+    "note": "",
+    "status": "posted",
+    "currency": "JPY"
+   },
+   {
+    "row_id": "f15-csvedit-2",
+    "artifact_id": "f15-csvedit/2",
+    "date": "2026-12-08",
+    "shop": "テスト商店 本町店",
+    "amount": 580,
+    "category": "food",
+    "payment_method": "cash",
+    "source": "receipt_photo",
+    "state": "counted",
+    "origin": "user",
+    "items_n": 2,
+    "split": false,
+    "note": "",
+    "status": "posted",
+    "currency": "JPY"
+   }
+  ],
+  "totals": {
+   "count": 2,
+   "amount": 780,
+   "pending": {
+    "count": 0,
+    "amount": 0
+   },
+   "other_currencies": []
+  },
+  "next": null
+ },
+ "csvedit_entries_item": {
+  "level": "item",
+  "entries": [
+   {
+    "artifact_id": "f15-csvedit/3",
+    "idx": 0,
+    "name": "テスト商店 本町店",
+    "amount": 200,
+    "category": "daily_goods",
+    "origin": "import",
+    "date": "2026-12-08",
+    "shop": "テスト商店 本町店",
+    "row_id": "f15-csvedit-3",
+    "state": "counted",
+    "status": "posted",
+    "currency": "JPY"
+   },
+   {
+    "artifact_id": "f15-csvedit/2",
+    "idx": 1,
+    "name": "食パン",
+    "amount": 280,
+    "category": "food",
+    "origin": "user",
+    "date": "2026-12-08",
+    "shop": "テスト商店 本町店",
+    "row_id": "f15-csvedit-2",
+    "state": "counted",
+    "status": "posted",
+    "currency": "JPY"
+   },
+   {
+    "artifact_id": "f15-csvedit/2",
+    "idx": 0,
+    "name": "牛乳",
+    "amount": 300,
+    "category": "food",
+    "origin": "user",
+    "date": "2026-12-08",
+    "shop": "テスト商店 本町店",
+    "row_id": "f15-csvedit-2",
+    "state": "counted",
+    "status": "posted",
+    "currency": "JPY"
+   }
+  ],
+  "totals": {
+   "count": 3,
+   "amount": 780,
+   "adjustments": 0,
+   "unallocated": 0,
+   "pending": {
+    "count": 0,
+    "amount": 0,
+    "adjustments": 0,
+    "unallocated": 0
+   },
+   "other_currencies": []
+  },
+  "next": null
+ },
+ "csvedit_artifact_check": [],
+ "_build_id": {
+  "name": "pass15g",
+  "source_hash": "d41fa45e9b4a7af7"
+ }
+}

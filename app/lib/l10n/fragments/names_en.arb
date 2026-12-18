@@ -1,0 +1,136 @@
+{
+  "@@locale": "en",
+  "nameCategory": "{id, select, food{Groceries} treats{Treats & snacks} dining_out{Dining out} daily_goods{Household goods} hobbies{Hobbies & fun} beauty{Beauty & haircuts} clothing{Clothing} leisure{Leisure & outings} medical{Medical} social{Social & gifts} transport{Transport} children{Children} fixed_costs{Fixed costs} housing{Housing} utilities{Utilities} communication{Phone & internet} insurance{Insurance} taxes_pension{Taxes & pension} other{Other}}",
+  "@nameCategory": {
+    "description": "Display name of a DEFAULT category id (shown only while the book still has the default Japanese name). The id 'other' (the default Other category) uses the select's other branch.",
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "namePayment": "{id, select, cash{Cash} card{Credit card} qr{QR payment} emoney{E-money} other{Other}}",
+  "@namePayment": {
+    "description": "Display name of a DEFAULT payment method id.",
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "nameItemType": "{type, select, non_alcoholic{non-alcoholic drinks} cooking_alcohol{cooking alcohol} alcohol{alcohol} tobacco{tobacco} medicine{medicine} baby{baby goods} coffee{coffee} sweets_snacks{sweets & snacks} other{{type}}}",
+  "@nameItemType": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "nameShopType": "{type, select, children_shop{children's shop} convenience{convenience store} restaurant_cafe{restaurant or café} bakery{bakery} fuel_station{fuel station} parking{parking} taxi{taxi} rail_bus_air{train or bus} toll_road{toll road} post_office{post office} bookshop{bookshop} hundred_yen{100-yen shop} home_center{home centre} electronics{electronics store} stationery{stationery shop} clothing{clothing store} leisure{leisure facility} hobby_venue{entertainment venue} hotel{hotel} personal_care{clinic or pharmacy} beauty_salon{hair salon} government_fee{public office fee} drugstore{drugstore} supermarket{supermarket} department_store{department store} car_bicycle_shop{car or bicycle shop} liquor_shop{liquor shop} food_shop{food shop} sweets_gift{sweets & gift shop} other{{type}}}",
+  "@nameShopType": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "ruleCondItemWord": "item name contains “{word}”",
+  "@ruleCondItemWord": {
+    "placeholders": {
+      "word": {
+        "type": "String"
+      }
+    }
+  },
+  "ruleCondItemType": "item type: {type}",
+  "@ruleCondItemType": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "ruleCondShop": "shop “{shop}”",
+  "@ruleCondShop": {
+    "placeholders": {
+      "shop": {
+        "type": "String"
+      }
+    }
+  },
+  "ruleCondShopType": "shop type: {type}",
+  "@ruleCondShopType": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "ruleCondTaxRate": "{rate}% tax",
+  "@ruleCondTaxRate": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "ruleCondAmountRange": "total {min}–{max}",
+  "@ruleCondAmountRange": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "ruleCondAmountMin": "total {min} or more",
+  "@ruleCondAmountMin": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      }
+    }
+  },
+  "ruleCondAmountMax": "total up to {max}",
+  "@ruleCondAmountMax": {
+    "placeholders": {
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "ruleCondJoin": ", ",
+  "ruleScopeFromNow": "from now on",
+  "ruleScopeFrom": "from {date}",
+  "@ruleScopeFrom": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "ruleScopeWithPast": "{scope}, and past purchases",
+  "@ruleScopeWithPast": {
+    "placeholders": {
+      "scope": {
+        "type": "String"
+      }
+    }
+  },
+  "ruleSentence": "{conditions} → {category} ({scope})",
+  "@ruleSentence": {
+    "placeholders": {
+      "conditions": {
+        "type": "String"
+      },
+      "category": {
+        "type": "String"
+      },
+      "scope": {
+        "type": "String"
+      }
+    }
+  }
+}

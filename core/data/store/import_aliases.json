@@ -1,0 +1,12 @@
+{
+  "about": "Column names accepted by the tolerant expense-log import (src/store/sheet.cpp). Compared after NFKC and removing all whitespace. The first name of each field is the one the CSV export writes (do not change it: export is fixed).",
+  "columns": [
+    {"field": "date", "required": true, "names": ["日付"]},
+    {"field": "category", "required": true, "names": ["カテゴリ", "費目"]},
+    {"field": "amount", "required": true, "names": ["金額"]},
+    {"field": "payment_method", "required": true, "names": ["支払方法"]},
+    {"field": "claim", "required": false, "names": ["請求"]},
+    {"field": "store", "required": true, "names": ["店舗", "購入場所"]},
+    {"field": "note", "required": false, "names": ["メモ", "補足"]}
+  ]
+}

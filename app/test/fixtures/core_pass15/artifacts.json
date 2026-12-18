@@ -1,0 +1,180 @@
+{
+ "receipt": [
+  {
+   "id": "rcpt-20261205T143200000-aaaa0001",
+   "kind": "receipt_photo",
+   "file_sha256": "a70498911d67df92974825e590e65c377ef7e9cadeaae9cc9f1c20a8f42e27cf",
+   "image": "present",
+   "image_w": 600,
+   "image_h": 1200,
+   "orientation": 0,
+   "added_at": "2026-12-05T14:40:00+09:00",
+   "scan_date": "2026-12-05",
+   "purchase_date": "2026-12-05",
+   "time": "14:32",
+   "shop": "テスト商店 本町店",
+   "currency": "JPY",
+   "printed_total": 1080,
+   "tax_8": null,
+   "tax_10": null,
+   "main_category": "food",
+   "itemised": true,
+   "lines": [
+    {
+     "text": "テスト商店 本町店",
+     "box": [
+      10,
+      20,
+      300,
+      44
+     ],
+     "row": 0
+    },
+    {
+     "text": "2026/12/05 14:32",
+     "box": [
+      10,
+      50,
+      300,
+      74
+     ],
+     "row": 1
+    },
+    {
+     "text": "牛乳 ¥300",
+     "box": [
+      10,
+      80,
+      300,
+      104
+     ],
+     "row": 2
+    },
+    {
+     "text": "食パン ¥280",
+     "box": [
+      10,
+      110,
+      300,
+      134
+     ],
+     "row": 3
+    },
+    {
+     "text": "洗剤 ¥500",
+     "box": [
+      10,
+      140,
+      300,
+      164
+     ],
+     "row": 4
+    },
+    {
+     "text": "合計 ¥1080",
+     "box": [
+      10,
+      170,
+      300,
+      194
+     ],
+     "row": 5
+    },
+    {
+     "text": "カード番号 ****-****-****-4321",
+     "box": [
+      10,
+      200,
+      300,
+      224
+     ],
+     "row": 6
+    },
+    {
+     "text": "電話 03-1234-5678",
+     "box": [
+      10,
+      230,
+      300,
+      254
+     ],
+     "row": 7
+    }
+   ],
+   "sources": {
+    "total": [
+     5
+    ],
+    "shop": [
+     0
+    ],
+    "date": []
+   },
+   "items": [
+    {
+     "idx": 0,
+     "name": "牛乳",
+     "amount": 300,
+     "qty": null,
+     "tax_rate": null,
+     "category": "food",
+     "origin": "user",
+     "removed": null,
+     "price_lines": [
+      2
+     ],
+     "name_lines": [
+      2
+     ]
+    },
+    {
+     "idx": 1,
+     "name": "食パン",
+     "amount": 280,
+     "qty": null,
+     "tax_rate": null,
+     "category": "food",
+     "origin": "user",
+     "removed": null,
+     "price_lines": [
+      3
+     ],
+     "name_lines": [
+      3
+     ]
+    },
+    {
+     "idx": 2,
+     "name": "洗剤",
+     "amount": 500,
+     "qty": null,
+     "tax_rate": null,
+     "category": "food",
+     "origin": "user",
+     "removed": null,
+     "price_lines": [
+      4
+     ],
+     "name_lines": [
+      4
+     ]
+    }
+   ],
+   "adjustments": [],
+   "rows": [
+    "rcpt-20261205T143200000-aaaa0001"
+   ],
+   "derived": [
+    {
+     "category": "food",
+     "amount": 1080
+    }
+   ],
+   "allocation": "rule"
+  }
+ ],
+ "_build_id": {
+  "name": "pass15g",
+  "source_hash": "d41fa45e9b4a7af7"
+ }
+}

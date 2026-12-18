@@ -1,0 +1,167 @@
+{
+  "@@locale": "en",
+  "summaryTitle": "Summary",
+  "summaryKindMonth": "Month",
+  "summaryKindQuarter": "Quarter",
+  "summaryKindYtd": "YTD",
+  "summaryKindYear": "Year",
+  "summaryPeriodQuarter": "{year} Q{n}",
+  "@summaryPeriodQuarter": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "summaryPeriodYear": "{year}",
+  "@summaryPeriodYear": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "summaryPeriodYtd": "{year} year to date",
+  "@summaryPeriodYtd": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "summaryPrev": "Previous period",
+  "summaryNext": "Next period",
+  "summaryEmptyNoBook": "No book is open yet.",
+  "summaryNoData": "Nothing recorded in this period.",
+  "summaryLoadError": "Could not load the summary.",
+  "summaryRetry": "Try again",
+  "summaryLabelTotal": "Total",
+  "summaryLabelRefunds": "Refunds",
+  "summaryLabelPending": "Pending",
+  "summaryLabelRows": "Entries",
+  "summaryLabelShop": "Shop",
+  "summaryLabelAmount": "Amount",
+  "summaryLabelGroups": "Groups",
+  "summaryDonutOther": "Other",
+  "@summaryDonutOther": {
+    "description": "The donut slice and legend row that holds the smallest categories when there are more than the chart can colour apart."
+  },
+  "summaryBlockCategory": "By category",
+  "summaryBlockBudget": "Budget vs actual",
+  "summaryBlockPayment": "By payment method",
+  "summaryBlockSource": "By source",
+  "summaryBlockTrend": "Month by month",
+  "summaryBlockShops": "Top shops",
+  "summaryOverBy": "{amount} over",
+  "@summaryOverBy": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "summaryUnsupported": "This block is not supported: {type}",
+  "@summaryUnsupported": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "summaryMonthN": "{n}",
+  "@summaryMonthN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "summarySourceReceipt": "Receipt",
+  "summarySourceManual": "Manual",
+  "summarySourceImport": "Import",
+  "summarySourceFixed": "Fixed",
+  "summaryPagesLabel": "Summary pages",
+  "summaryPageBudget": "Budget",
+  "summaryPageFixed": "Fixed",
+  "summaryPagePayment": "Payment",
+  "summaryPageCharts": "Charts",
+  "summaryBlockVariable": "Variable costs",
+  "summaryLabelVariableTotal": "Total",
+  "summaryBlockSpending": "Spending total",
+  "summaryBlockFixed": "Fixed costs",
+  "summaryBlockForeign": "Fixed costs in other currencies",
+  "summaryLabelSubtotal": "Subtotal",
+  "summaryLabelCategory": "Category",
+  "summaryLabelBudget": "Budget",
+  "summaryLabelActual": "Actual",
+  "summaryLabelRemaining": "Remaining",
+  "summaryLabelItem": "Item",
+  "summaryLabelPaymentMethod": "Method",
+  "summaryNoFixed": "No fixed costs yet.",
+  "fixedAdd": "Add fixed cost",
+  "fixedManage": "Edit fixed costs",
+  "fixedListTitle": "Fixed costs",
+  "fixedNewTitle": "New fixed cost",
+  "fixedEditTitle": "Edit fixed cost",
+  "fixedLabel": "Name",
+  "fixedAmount": "Amount per month",
+  "fixedCurrency": "Currency",
+  "fixedDay": "Day of month",
+  "fixedCategory": "Category",
+  "fixedPayment": "Payment method",
+  "fixedFrom": "From",
+  "fixedTo": "Until",
+  "fixedHasEnd": "Ends in a set month",
+  "fixedSave": "Save",
+  "fixedCancel": "Cancel",
+  "fixedDelete": "Delete",
+  "fixedEdit": "Edit",
+  "fixedPrevMonth": "Previous month",
+  "fixedNextMonth": "Next month",
+  "fixedDeleteTitle": "Delete “{label}”?",
+  "@fixedDeleteTitle": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "fixedDeleteBody": "It is taken out of the budget of every month.",
+  "fixedInUse": "This fixed cost has entries in the book, so it cannot be deleted. Set an end month instead, or delete its entries first.",
+  "fixedOverlap": "This category also has a category budget, so this amount would be budgeted twice in the spending total. Use a category of its own for fixed costs.",
+  "fixedErrLabel": "Enter a name.",
+  "fixedErrAmount": "Enter an amount.",
+  "fixedErrDay": "Enter a day from 1 to 31.",
+  "fixedErrTo": "The end month cannot be before the start month.",
+  "fixedErrChoose": "Choose one.",
+  "fixedSaveError": "Could not save: {detail}",
+  "@fixedSaveError": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "fixedLoadError": "Could not load the fixed costs.",
+  "fixedRowSummary": "{amount} · day {day} · {from}–{to}",
+  "@fixedRowSummary": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "day": {
+        "type": "int"
+      },
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "fixedOpenEnded": "open-ended"
+}

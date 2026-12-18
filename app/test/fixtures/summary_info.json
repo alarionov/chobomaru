@@ -1,0 +1,104 @@
+{
+ "categories": [
+  {
+   "id": "treats",
+   "label": "嗜好品",
+   "parent": null
+  },
+  {
+   "id": "dining_out",
+   "label": "外食費",
+   "parent": null
+  },
+  {
+   "id": "hobbies",
+   "label": "趣味娯楽",
+   "parent": null
+  },
+  {
+   "id": "beauty",
+   "label": "美容理容",
+   "parent": null
+  },
+  {
+   "id": "clothing",
+   "label": "被服費",
+   "parent": null
+  },
+  {
+   "id": "leisure",
+   "label": "レジャー",
+   "parent": null
+  },
+  {
+   "id": "medical",
+   "label": "医療費",
+   "parent": null
+  },
+  {
+   "id": "social",
+   "label": "交際費",
+   "parent": null
+  },
+  {
+   "id": "transport",
+   "label": "交通費",
+   "parent": null
+  },
+  {
+   "id": "other",
+   "label": "雑費",
+   "parent": null
+  },
+  {
+   "id": "living",
+   "label": "生活費",
+   "parent": null
+  },
+  {
+   "id": "food",
+   "label": "食費",
+   "parent": "living"
+  },
+  {
+   "id": "daily_goods",
+   "label": "日用雑貨",
+   "parent": "living"
+  },
+  {
+   "id": "regular",
+   "label": "行きつけ",
+   "parent": "living"
+  }
+ ],
+ "payment_methods": [
+  {
+   "id": "cash",
+   "class": "cash",
+   "label": "現金"
+  },
+  {
+   "id": "suica",
+   "class": "transit_ic",
+   "name": "Suica",
+   "label": "Suica"
+  },
+  {
+   "id": "paypay",
+   "class": "qr",
+   "name": "PayPay",
+   "label": "PayPay"
+  },
+  {
+   "id": "card-jcb",
+   "class": "credit_card",
+   "brand": "JCB",
+   "label": "JCBカード"
+  },
+  {
+   "id": "voucher",
+   "class": "voucher",
+   "label": "商品券"
+  }
+ ]
+}

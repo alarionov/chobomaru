@@ -1,0 +1,20 @@
+{
+  "@@locale": "ja",
+  "nameCategory": "{id, select, food{食費} treats{嗜好品} dining_out{外食費} daily_goods{日用雑貨} hobbies{趣味娯楽} beauty{美容理容} clothing{被服費} leisure{レジャー} medical{医療費} social{交際費} transport{交通費} children{子供} fixed_costs{固定費} housing{住居費} utilities{光熱費} communication{通信費} insurance{保険} taxes_pension{税金・年金} other{その他}}",
+  "namePayment": "{id, select, cash{現金} card{クレジットカード} qr{QR決済} emoney{電子マネー} other{その他}}",
+  "nameItemType": "{type, select, non_alcoholic{ノンアルコール飲料} cooking_alcohol{料理用の酒類} alcohol{酒類} tobacco{たばこ} medicine{医薬品} baby{ベビー用品} coffee{コーヒー} sweets_snacks{菓子・スナック} other{{type}}}",
+  "nameShopType": "{type, select, children_shop{子供用品店} convenience{コンビニ} restaurant_cafe{飲食店・カフェ} bakery{パン屋・ドーナツ} fuel_station{ガソリンスタンド} parking{駐車場} taxi{タクシー} rail_bus_air{鉄道・バス} toll_road{有料道路} post_office{郵便局} bookshop{書店} hundred_yen{100円ショップ} home_center{ホームセンター} electronics{家電量販店} stationery{文具店} clothing{衣料品店} leisure{レジャー施設} hobby_venue{娯楽施設} hotel{ホテル・旅館} personal_care{病院・薬局・整体} beauty_salon{美容院・理容} government_fee{役所・手数料} drugstore{ドラッグストア} supermarket{スーパー} department_store{百貨店・量販店} car_bicycle_shop{車・自転車} liquor_shop{酒店} food_shop{食料品店} sweets_gift{菓子・土産} other{{type}}}",
+  "ruleCondItemWord": "品名に「{word}」",
+  "ruleCondItemType": "品目「{type}」",
+  "ruleCondShop": "店「{shop}」",
+  "ruleCondShopType": "店の種類「{type}」",
+  "ruleCondTaxRate": "税率{rate}%",
+  "ruleCondAmountRange": "合計{min}〜{max}",
+  "ruleCondAmountMin": "合計{min}以上",
+  "ruleCondAmountMax": "合計{max}以下",
+  "ruleCondJoin": "・",
+  "ruleScopeFromNow": "今後",
+  "ruleScopeFrom": "{date}以降",
+  "ruleScopeWithPast": "{scope}・過去の分も",
+  "ruleSentence": "{conditions} → {category}（{scope}）"
+}

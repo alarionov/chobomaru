@@ -1,0 +1,76 @@
+{
+  "identifier" : "C0B0C0B0-5707-4E00-9000-000000000001",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_applicationInternalID" : "",
+    "_developerTeamID" : "",
+    "_failTransactionsEnabled" : false,
+    "_locale" : "ja_JP",
+    "_storefront" : "JPN",
+    "_storeKitErrors" : [
+
+    ]
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "C0B0C0B0",
+      "localizations" : [
+        {
+          "description" : "Chobomaru",
+          "displayName" : "Chobomaru",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "ちょうぼまる",
+          "displayName" : "ちょうぼまる",
+          "locale" : "ja_JP"
+        }
+      ],
+      "name" : "Chobomaru",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "300",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "C0B0C0B1",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Read receipts on your iPhone and add them to your book.",
+              "displayName" : "Chobomaru monthly",
+              "locale" : "en_US"
+            },
+            {
+              "description" : "iPhoneの中でレシートを読み取り、家計簿に追加できます。",
+              "displayName" : "ちょうぼまる 月額",
+              "locale" : "ja_JP"
+            }
+          ],
+          "productID" : "ai.kmgn.chobomaru.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Chobomaru monthly",
+          "subscriptionGroupID" : "C0B0C0B0",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}

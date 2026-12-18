@@ -1,0 +1,86 @@
+{
+ "decision": "accept",
+ "reasons": [],
+ "date_iso": "2026-05-28",
+ "date_flagged": false,
+ "json_valid": true,
+ "receipt": {
+  "adjustments": [],
+  "items": [
+   {
+    "amount": 198,
+    "name": "歯ブラシ",
+    "tax_rate": 10
+   },
+   {
+    "amount": 165,
+    "name": "ボールペン",
+    "tax_rate": 10
+   },
+   {
+    "amount": 328,
+    "name": "絆創膏",
+    "tax_rate": 10
+   },
+   {
+    "amount": 198,
+    "name": "歯ブラシ",
+    "tax_rate": 10
+   },
+   {
+    "amount": 132,
+    "name": "ノートA5",
+    "tax_rate": 10
+   },
+   {
+    "amount": 548,
+    "name": "乾電池 単3 4本",
+    "tax_rate": 10
+   }
+  ],
+  "merchant": "フレッシュマートさくら",
+  "registration_number": "T8192373315738",
+  "subtotal_10": 1569,
+  "subtotal_8": 0,
+  "tax_10": 142,
+  "tax_8": 0,
+  "total": 1569
+ },
+ "adapter": null,
+ "adapter_applied": false,
+ "adapter_sha256": null,
+ "model_sha256": "740185b21d22ceb83a11c3aa62ad5842ef32c70f6096d756bbee85a1e4ec34b8",
+ "core_version": "0.1.0",
+ "spec_hash": "e786f4c91655e5a80de8d5ac3c794e4d3ddb91bf80d4fdf1e7beab84fdc62668",
+ "llama_build": "b13132",
+ "check": {
+  "checks": {
+   "adjustments_valid": true,
+   "date_plausible": true,
+   "items_plausible": true,
+   "items_sum_to_subtotals": true,
+   "no_review_reason": true,
+   "parts_sum_to_total": true,
+   "registration_format": true,
+   "schema_valid": true,
+   "tax_consistent": true,
+   "tax_null_allowed": true,
+   "values_on_lines": true,
+   "values_printed": true
+  },
+  "review_reason": null
+ },
+ "model": {
+  "usage": {
+   "cached_tokens": 0,
+   "completion_tokens": 381,
+   "prompt_tokens": 674
+  },
+  "timings": {
+   "gen_ms": 99495.3258,
+   "prompt_ms": 6054.605
+  },
+  "finish_reason": "stop",
+  "state_restored": false
+ }
+}

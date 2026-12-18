@@ -1,0 +1,3 @@
+# ld64 -exported_symbols_list: the Apple counterpart of chobo_exports.map. Only the C ABI is exported.
+_chobo_*
+_chobo_container

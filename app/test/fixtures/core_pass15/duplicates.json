@@ -1,0 +1,978 @@
+{
+ "groups": {
+  "stage": 1,
+  "exact_copies": [
+   {
+    "key": "x-6934eb03331aac4f",
+    "reason": "same_receipt",
+    "keep": {
+     "row_id": "rcpt-20261205T143200000-aaaa0001",
+     "event_id": "rcpt-20261205T143200000-aaaa0001",
+     "artifact_id": "rcpt-20261205T143200000-aaaa0001",
+     "date": "2026-12-05",
+     "shop": "テスト商店 本町店",
+     "amount": 1080,
+     "added_at": "2026-12-05T14:40:00+09:00",
+     "row_ids": [
+      "rcpt-20261205T143200000-aaaa0001"
+     ]
+    },
+    "remove": [
+     {
+      "row_id": "rcpt-20261205T150000000-aaaa0001",
+      "event_id": "rcpt-20261205T150000000-aaaa0001",
+      "artifact_id": "rcpt-20261205T150000000-aaaa0001",
+      "date": "2026-12-05",
+      "shop": "テスト商店 本町店",
+      "amount": 1080,
+      "added_at": "2026-12-05T15:00:00+09:00",
+      "row_ids": [
+       "rcpt-20261205T150000000-aaaa0001"
+      ]
+     },
+     {
+      "row_id": "rcpt-20261205T160000000-bbbb0002",
+      "event_id": "rcpt-20261205T160000000-bbbb0002",
+      "artifact_id": "rcpt-20261205T160000000-bbbb0002",
+      "date": "2026-12-05",
+      "shop": "テスト商店 本町店",
+      "amount": 1080,
+      "added_at": "2026-12-05T16:00:00+09:00",
+      "row_ids": [
+       "rcpt-20261205T160000000-bbbb0002"
+      ]
+     }
+    ],
+    "amount_leaving": 2160
+   }
+  ],
+  "exact_amount_leaving": 2160,
+  "same_content": [
+   {
+    "key": "c-d00353484525b7ae",
+    "entries": [
+     {
+      "row_id": "manual-1",
+      "event_id": "manual-1",
+      "artifact_id": "manual-1",
+      "date": "2026-12-06",
+      "shop": "八百屋",
+      "amount": 640,
+      "added_at": "2026-12-06T10:00:00+09:00",
+      "row_ids": [
+       "manual-1"
+      ]
+     },
+     {
+      "row_id": "manual-2",
+      "event_id": "manual-2",
+      "artifact_id": "manual-2",
+      "date": "2026-12-06",
+      "shop": "八百屋",
+      "amount": 640,
+      "added_at": "2026-12-06T10:05:00+09:00",
+      "row_ids": [
+       "manual-2"
+      ]
+     }
+    ],
+    "fields": [
+     {
+      "field": "shop",
+      "same": true,
+      "values": [
+       "八百屋",
+       "八百屋"
+      ]
+     },
+     {
+      "field": "date",
+      "same": true,
+      "values": [
+       "2026-12-06",
+       "2026-12-06"
+      ]
+     },
+     {
+      "field": "total",
+      "same": true,
+      "values": [
+       640,
+       640
+      ]
+     },
+     {
+      "field": "items",
+      "same": true,
+      "values": [
+       [
+        {
+         "name": "八百屋",
+         "amount": 640
+        }
+       ],
+       [
+        {
+         "name": "八百屋",
+         "amount": 640
+        }
+       ]
+      ]
+     },
+     {
+      "field": "photo",
+      "same": false,
+      "values": [
+       null,
+       null
+      ]
+     },
+     {
+      "field": "time",
+      "same": false,
+      "values": [
+       null,
+       null
+      ]
+     },
+     {
+      "field": "receipt_no",
+      "same": false,
+      "values": [
+       null,
+       null
+      ]
+     }
+    ],
+    "amount_leaving": 640,
+    "tier": "weak"
+   },
+   {
+    "key": "c-dd6124b847e41f08",
+    "entries": [
+     {
+      "row_id": "rcpt-20261207T090000000-cccc0003",
+      "event_id": "rcpt-20261207T090000000-cccc0003",
+      "artifact_id": "rcpt-20261207T090000000-cccc0003",
+      "date": "2026-12-07",
+      "shop": "喫茶 ひなた",
+      "amount": 450,
+      "added_at": "2026-12-07T09:10:00+09:00",
+      "row_ids": [
+       "rcpt-20261207T090000000-cccc0003"
+      ]
+     },
+     {
+      "row_id": "rcpt-20261207T120000000-dddd0004",
+      "event_id": "rcpt-20261207T120000000-dddd0004",
+      "artifact_id": "rcpt-20261207T120000000-dddd0004",
+      "date": "2026-12-07",
+      "shop": "喫茶 ひなた",
+      "amount": 450,
+      "added_at": "2026-12-07T12:10:00+09:00",
+      "row_ids": [
+       "rcpt-20261207T120000000-dddd0004"
+      ]
+     }
+    ],
+    "fields": [
+     {
+      "field": "shop",
+      "same": true,
+      "values": [
+       "喫茶 ひなた",
+       "喫茶 ひなた"
+      ]
+     },
+     {
+      "field": "date",
+      "same": true,
+      "values": [
+       "2026-12-07",
+       "2026-12-07"
+      ]
+     },
+     {
+      "field": "total",
+      "same": true,
+      "values": [
+       450,
+       450
+      ]
+     },
+     {
+      "field": "items",
+      "same": true,
+      "values": [
+       [
+        {
+         "name": "珈琲",
+         "amount": 450
+        }
+       ],
+       [
+        {
+         "name": "珈琲",
+         "amount": 450
+        }
+       ]
+      ]
+     },
+     {
+      "field": "photo",
+      "same": false,
+      "values": [
+       "bcd2692328aa328c9cc6b6a210d5fa0b2965f102e771ef9d4caafad7246fa2ad",
+       "229d99d10ee13a3a2251bbc5b25bb020771c1537654d4d07bec8bd961552d345"
+      ]
+     },
+     {
+      "field": "time",
+      "same": false,
+      "values": [
+       null,
+       null
+      ]
+     },
+     {
+      "field": "receipt_no",
+      "same": false,
+      "values": [
+       null,
+       null
+      ]
+     }
+    ],
+    "amount_leaving": 450,
+    "tier": "weak"
+   }
+  ]
+ },
+ "bad_stage": {
+  "rc": 2,
+  "error": {
+   "code": "invalid_input",
+   "message": "duplicate_groups: stage must be 1 (the only stage so far)",
+   "status": 2
+  }
+ },
+ "remove_exact": {
+  "groups": 1,
+  "removed": [
+   "rcpt-20261205T150000000-aaaa0001",
+   "rcpt-20261205T160000000-bbbb0002"
+  ],
+  "amount_leaving": 2160,
+  "undo": true
+ },
+ "groups_after_remove_exact": {
+  "stage": 1,
+  "exact_copies": [],
+  "exact_amount_leaving": 0,
+  "same_content": [
+   {
+    "key": "c-d00353484525b7ae",
+    "entries": [
+     {
+      "row_id": "manual-1",
+      "event_id": "manual-1",
+      "artifact_id": "manual-1",
+      "date": "2026-12-06",
+      "shop": "八百屋",
+      "amount": 640,
+      "added_at": "2026-12-06T10:00:00+09:00",
+      "row_ids": [
+       "manual-1"
+      ]
+     },
+     {
+      "row_id": "manual-2",
+      "event_id": "manual-2",
+      "artifact_id": "manual-2",
+      "date": "2026-12-06",
+      "shop": "八百屋",
+      "amount": 640,
+      "added_at": "2026-12-06T10:05:00+09:00",
+      "row_ids": [
+       "manual-2"
+      ]
+     }
+    ],
+    "fields": [
+     {
+      "field": "shop",
+      "same": true,
+      "values": [
+       "八百屋",
+       "八百屋"
+      ]
+     },
+     {
+      "field": "date",
+      "same": true,
+      "values": [
+       "2026-12-06",
+       "2026-12-06"
+      ]
+     },
+     {
+      "field": "total",
+      "same": true,
+      "values": [
+       640,
+       640
+      ]
+     },
+     {
+      "field": "items",
+      "same": true,
+      "values": [
+       [
+        {
+         "name": "八百屋",
+         "amount": 640
+        }
+       ],
+       [
+        {
+         "name": "八百屋",
+         "amount": 640
+        }
+       ]
+      ]
+     },
+     {
+      "field": "photo",
+      "same": false,
+      "values": [
+       null,
+       null
+      ]
+     },
+     {
+      "field": "time",
+      "same": false,
+      "values": [
+       null,
+       null
+      ]
+     },
+     {
+      "field": "receipt_no",
+      "same": false,
+      "values": [
+       null,
+       null
+      ]
+     }
+    ],
+    "amount_leaving": 640,
+    "tier": "weak"
+   },
+   {
+    "key": "c-dd6124b847e41f08",
+    "entries": [
+     {
+      "row_id": "rcpt-20261207T090000000-cccc0003",
+      "event_id": "rcpt-20261207T090000000-cccc0003",
+      "artifact_id": "rcpt-20261207T090000000-cccc0003",
+      "date": "2026-12-07",
+      "shop": "喫茶 ひなた",
+      "amount": 450,
+      "added_at": "2026-12-07T09:10:00+09:00",
+      "row_ids": [
+       "rcpt-20261207T090000000-cccc0003"
+      ]
+     },
+     {
+      "row_id": "rcpt-20261207T120000000-dddd0004",
+      "event_id": "rcpt-20261207T120000000-dddd0004",
+      "artifact_id": "rcpt-20261207T120000000-dddd0004",
+      "date": "2026-12-07",
+      "shop": "喫茶 ひなた",
+      "amount": 450,
+      "added_at": "2026-12-07T12:10:00+09:00",
+      "row_ids": [
+       "rcpt-20261207T120000000-dddd0004"
+      ]
+     }
+    ],
+    "fields": [
+     {
+      "field": "shop",
+      "same": true,
+      "values": [
+       "喫茶 ひなた",
+       "喫茶 ひなた"
+      ]
+     },
+     {
+      "field": "date",
+      "same": true,
+      "values": [
+       "2026-12-07",
+       "2026-12-07"
+      ]
+     },
+     {
+      "field": "total",
+      "same": true,
+      "values": [
+       450,
+       450
+      ]
+     },
+     {
+      "field": "items",
+      "same": true,
+      "values": [
+       [
+        {
+         "name": "珈琲",
+         "amount": 450
+        }
+       ],
+       [
+        {
+         "name": "珈琲",
+         "amount": 450
+        }
+       ]
+      ]
+     },
+     {
+      "field": "photo",
+      "same": false,
+      "values": [
+       "bcd2692328aa328c9cc6b6a210d5fa0b2965f102e771ef9d4caafad7246fa2ad",
+       "229d99d10ee13a3a2251bbc5b25bb020771c1537654d4d07bec8bd961552d345"
+      ]
+     },
+     {
+      "field": "time",
+      "same": false,
+      "values": [
+       null,
+       null
+      ]
+     },
+     {
+      "field": "receipt_no",
+      "same": false,
+      "values": [
+       null,
+       null
+      ]
+     }
+    ],
+    "amount_leaving": 450,
+    "tier": "weak"
+   }
+  ]
+ },
+ "undo_list_after_remove_exact": [
+  {
+   "id": 9,
+   "label": "duplicates_remove_exact 1",
+   "at": "2026-12-13T10:00:00+09:00"
+  },
+  {
+   "id": 8,
+   "label": "apply receipt rcpt-20261207T120000000-dddd0004",
+   "at": "2026-12-07T12:10:00+09:00"
+  },
+  {
+   "id": 7,
+   "label": "apply receipt rcpt-20261207T090000000-cccc0003",
+   "at": "2026-12-07T09:10:00+09:00"
+  },
+  {
+   "id": 6,
+   "label": "apply receipt rcpt-20261205T160000000-bbbb0002",
+   "at": "2026-12-05T16:00:00+09:00"
+  },
+  {
+   "id": 5,
+   "label": "apply manual manual-2",
+   "at": "2026-12-06T10:05:00+09:00"
+  },
+  {
+   "id": 4,
+   "label": "apply manual manual-1",
+   "at": "2026-12-06T10:00:00+09:00"
+  },
+  {
+   "id": 3,
+   "label": "apply receipt rcpt-20261205T150000000-aaaa0001",
+   "at": "2026-12-05T15:00:00+09:00"
+  },
+  {
+   "id": 2,
+   "label": "apply receipt rcpt-20261205T143200000-aaaa0001",
+   "at": "2026-12-05T14:40:00+09:00"
+  },
+  {
+   "id": 1,
+   "label": "setup",
+   "at": "2026-12-13T09:00:00+09:00"
+  }
+ ],
+ "undo": {
+  "undone": "duplicates_remove_exact 1",
+  "statements": 4
+ },
+ "groups_after_undo": {
+  "stage": 1,
+  "exact_copies": [
+   {
+    "key": "x-6934eb03331aac4f",
+    "reason": "same_receipt",
+    "keep": {
+     "row_id": "rcpt-20261205T143200000-aaaa0001",
+     "event_id": "rcpt-20261205T143200000-aaaa0001",
+     "artifact_id": "rcpt-20261205T143200000-aaaa0001",
+     "date": "2026-12-05",
+     "shop": "テスト商店 本町店",
+     "amount": 1080,
+     "added_at": "2026-12-05T14:40:00+09:00",
+     "row_ids": [
+      "rcpt-20261205T143200000-aaaa0001"
+     ]
+    },
+    "remove": [
+     {
+      "row_id": "rcpt-20261205T150000000-aaaa0001",
+      "event_id": "rcpt-20261205T150000000-aaaa0001",
+      "artifact_id": "rcpt-20261205T150000000-aaaa0001",
+      "date": "2026-12-05",
+      "shop": "テスト商店 本町店",
+      "amount": 1080,
+      "added_at": "2026-12-05T15:00:00+09:00",
+      "row_ids": [
+       "rcpt-20261205T150000000-aaaa0001"
+      ]
+     },
+     {
+      "row_id": "rcpt-20261205T160000000-bbbb0002",
+      "event_id": "rcpt-20261205T160000000-bbbb0002",
+      "artifact_id": "rcpt-20261205T160000000-bbbb0002",
+      "date": "2026-12-05",
+      "shop": "テスト商店 本町店",
+      "amount": 1080,
+      "added_at": "2026-12-05T16:00:00+09:00",
+      "row_ids": [
+       "rcpt-20261205T160000000-bbbb0002"
+      ]
+     }
+    ],
+    "amount_leaving": 2160
+   }
+  ],
+  "exact_amount_leaving": 2160,
+  "same_content": [
+   {
+    "key": "c-d00353484525b7ae",
+    "entries": [
+     {
+      "row_id": "manual-1",
+      "event_id": "manual-1",
+      "artifact_id": "manual-1",
+      "date": "2026-12-06",
+      "shop": "八百屋",
+      "amount": 640,
+      "added_at": "2026-12-06T10:00:00+09:00",
+      "row_ids": [
+       "manual-1"
+      ]
+     },
+     {
+      "row_id": "manual-2",
+      "event_id": "manual-2",
+      "artifact_id": "manual-2",
+      "date": "2026-12-06",
+      "shop": "八百屋",
+      "amount": 640,
+      "added_at": "2026-12-06T10:05:00+09:00",
+      "row_ids": [
+       "manual-2"
+      ]
+     }
+    ],
+    "fields": [
+     {
+      "field": "shop",
+      "same": true,
+      "values": [
+       "八百屋",
+       "八百屋"
+      ]
+     },
+     {
+      "field": "date",
+      "same": true,
+      "values": [
+       "2026-12-06",
+       "2026-12-06"
+      ]
+     },
+     {
+      "field": "total",
+      "same": true,
+      "values": [
+       640,
+       640
+      ]
+     },
+     {
+      "field": "items",
+      "same": true,
+      "values": [
+       [
+        {
+         "name": "八百屋",
+         "amount": 640
+        }
+       ],
+       [
+        {
+         "name": "八百屋",
+         "amount": 640
+        }
+       ]
+      ]
+     },
+     {
+      "field": "photo",
+      "same": false,
+      "values": [
+       null,
+       null
+      ]
+     },
+     {
+      "field": "time",
+      "same": false,
+      "values": [
+       null,
+       null
+      ]
+     },
+     {
+      "field": "receipt_no",
+      "same": false,
+      "values": [
+       null,
+       null
+      ]
+     }
+    ],
+    "amount_leaving": 640,
+    "tier": "weak"
+   },
+   {
+    "key": "c-dd6124b847e41f08",
+    "entries": [
+     {
+      "row_id": "rcpt-20261207T090000000-cccc0003",
+      "event_id": "rcpt-20261207T090000000-cccc0003",
+      "artifact_id": "rcpt-20261207T090000000-cccc0003",
+      "date": "2026-12-07",
+      "shop": "喫茶 ひなた",
+      "amount": 450,
+      "added_at": "2026-12-07T09:10:00+09:00",
+      "row_ids": [
+       "rcpt-20261207T090000000-cccc0003"
+      ]
+     },
+     {
+      "row_id": "rcpt-20261207T120000000-dddd0004",
+      "event_id": "rcpt-20261207T120000000-dddd0004",
+      "artifact_id": "rcpt-20261207T120000000-dddd0004",
+      "date": "2026-12-07",
+      "shop": "喫茶 ひなた",
+      "amount": 450,
+      "added_at": "2026-12-07T12:10:00+09:00",
+      "row_ids": [
+       "rcpt-20261207T120000000-dddd0004"
+      ]
+     }
+    ],
+    "fields": [
+     {
+      "field": "shop",
+      "same": true,
+      "values": [
+       "喫茶 ひなた",
+       "喫茶 ひなた"
+      ]
+     },
+     {
+      "field": "date",
+      "same": true,
+      "values": [
+       "2026-12-07",
+       "2026-12-07"
+      ]
+     },
+     {
+      "field": "total",
+      "same": true,
+      "values": [
+       450,
+       450
+      ]
+     },
+     {
+      "field": "items",
+      "same": true,
+      "values": [
+       [
+        {
+         "name": "珈琲",
+         "amount": 450
+        }
+       ],
+       [
+        {
+         "name": "珈琲",
+         "amount": 450
+        }
+       ]
+      ]
+     },
+     {
+      "field": "photo",
+      "same": false,
+      "values": [
+       "bcd2692328aa328c9cc6b6a210d5fa0b2965f102e771ef9d4caafad7246fa2ad",
+       "229d99d10ee13a3a2251bbc5b25bb020771c1537654d4d07bec8bd961552d345"
+      ]
+     },
+     {
+      "field": "time",
+      "same": false,
+      "values": [
+       null,
+       null
+      ]
+     },
+     {
+      "field": "receipt_no",
+      "same": false,
+      "values": [
+       null,
+       null
+      ]
+     }
+    ],
+    "amount_leaving": 450,
+    "tier": "weak"
+   }
+  ]
+ },
+ "resolve_separate": {
+  "key": "c-d00353484525b7ae",
+  "action": "separate",
+  "removed": [],
+  "amount_leaving": 0,
+  "undo": true
+ },
+ "resolve_later": {
+  "rc": 0,
+  "answer": {
+   "key": "x-6934eb03331aac4f",
+   "action": "later",
+   "removed": [],
+   "amount_leaving": 0,
+   "undo": false
+  }
+ },
+ "groups_after_separate": {
+  "stage": 1,
+  "exact_copies": [
+   {
+    "key": "x-6934eb03331aac4f",
+    "reason": "same_receipt",
+    "keep": {
+     "row_id": "rcpt-20261205T143200000-aaaa0001",
+     "event_id": "rcpt-20261205T143200000-aaaa0001",
+     "artifact_id": "rcpt-20261205T143200000-aaaa0001",
+     "date": "2026-12-05",
+     "shop": "テスト商店 本町店",
+     "amount": 1080,
+     "added_at": "2026-12-05T14:40:00+09:00",
+     "row_ids": [
+      "rcpt-20261205T143200000-aaaa0001"
+     ]
+    },
+    "remove": [
+     {
+      "row_id": "rcpt-20261205T150000000-aaaa0001",
+      "event_id": "rcpt-20261205T150000000-aaaa0001",
+      "artifact_id": "rcpt-20261205T150000000-aaaa0001",
+      "date": "2026-12-05",
+      "shop": "テスト商店 本町店",
+      "amount": 1080,
+      "added_at": "2026-12-05T15:00:00+09:00",
+      "row_ids": [
+       "rcpt-20261205T150000000-aaaa0001"
+      ]
+     },
+     {
+      "row_id": "rcpt-20261205T160000000-bbbb0002",
+      "event_id": "rcpt-20261205T160000000-bbbb0002",
+      "artifact_id": "rcpt-20261205T160000000-bbbb0002",
+      "date": "2026-12-05",
+      "shop": "テスト商店 本町店",
+      "amount": 1080,
+      "added_at": "2026-12-05T16:00:00+09:00",
+      "row_ids": [
+       "rcpt-20261205T160000000-bbbb0002"
+      ]
+     }
+    ],
+    "amount_leaving": 2160
+   }
+  ],
+  "exact_amount_leaving": 2160,
+  "same_content": [
+   {
+    "key": "c-dd6124b847e41f08",
+    "entries": [
+     {
+      "row_id": "rcpt-20261207T090000000-cccc0003",
+      "event_id": "rcpt-20261207T090000000-cccc0003",
+      "artifact_id": "rcpt-20261207T090000000-cccc0003",
+      "date": "2026-12-07",
+      "shop": "喫茶 ひなた",
+      "amount": 450,
+      "added_at": "2026-12-07T09:10:00+09:00",
+      "row_ids": [
+       "rcpt-20261207T090000000-cccc0003"
+      ]
+     },
+     {
+      "row_id": "rcpt-20261207T120000000-dddd0004",
+      "event_id": "rcpt-20261207T120000000-dddd0004",
+      "artifact_id": "rcpt-20261207T120000000-dddd0004",
+      "date": "2026-12-07",
+      "shop": "喫茶 ひなた",
+      "amount": 450,
+      "added_at": "2026-12-07T12:10:00+09:00",
+      "row_ids": [
+       "rcpt-20261207T120000000-dddd0004"
+      ]
+     }
+    ],
+    "fields": [
+     {
+      "field": "shop",
+      "same": true,
+      "values": [
+       "喫茶 ひなた",
+       "喫茶 ひなた"
+      ]
+     },
+     {
+      "field": "date",
+      "same": true,
+      "values": [
+       "2026-12-07",
+       "2026-12-07"
+      ]
+     },
+     {
+      "field": "total",
+      "same": true,
+      "values": [
+       450,
+       450
+      ]
+     },
+     {
+      "field": "items",
+      "same": true,
+      "values": [
+       [
+        {
+         "name": "珈琲",
+         "amount": 450
+        }
+       ],
+       [
+        {
+         "name": "珈琲",
+         "amount": 450
+        }
+       ]
+      ]
+     },
+     {
+      "field": "photo",
+      "same": false,
+      "values": [
+       "bcd2692328aa328c9cc6b6a210d5fa0b2965f102e771ef9d4caafad7246fa2ad",
+       "229d99d10ee13a3a2251bbc5b25bb020771c1537654d4d07bec8bd961552d345"
+      ]
+     },
+     {
+      "field": "time",
+      "same": false,
+      "values": [
+       null,
+       null
+      ]
+     },
+     {
+      "field": "receipt_no",
+      "same": false,
+      "values": [
+       null,
+       null
+      ]
+     }
+    ],
+    "amount_leaving": 450,
+    "tier": "weak"
+   }
+  ]
+ },
+ "resolve_unknown": {
+  "rc": 2,
+  "error": {
+   "code": "not_found",
+   "message": "no duplicate group x-0000000000000000 (the book changed, or it was resolved)",
+   "status": 2
+  }
+ },
+ "resolve_same": {
+  "key": "x-6934eb03331aac4f",
+  "action": "same",
+  "removed": [
+   "rcpt-20261205T150000000-aaaa0001",
+   "rcpt-20261205T160000000-bbbb0002"
+  ],
+  "amount_leaving": 2160,
+  "undo": true
+ },
+ "remove_rows": {
+  "removed": [
+   "rcpt-20261205T150000000-aaaa0001",
+   "rcpt-20261205T160000000-bbbb0002"
+  ],
+  "amount_leaving": 2160,
+  "undo": true
+ },
+ "remove_rows_again": {
+  "rc": 2,
+  "error": {
+   "code": "not_found",
+   "message": "no live row rcpt-20261205T150000000-aaaa0001",
+   "status": 2
+  }
+ },
+ "_build_id": {
+  "name": "pass15g",
+  "source_hash": "d41fa45e9b4a7af7"
+ }
+}

@@ -1,0 +1,3047 @@
+{
+  "@@locale": "en",
+  "bookPrevMonth": "Previous month",
+  "bookNextMonth": "Next month",
+  "bookPickMonth": "Choose month",
+  "bookPrevYear": "Previous year",
+  "bookNextYear": "Next year",
+  "bookTotal": "Total",
+  "bookRefunds": "Refunds",
+  "bookColDate": "Date",
+  "bookColShop": "Shop",
+  "bookColCategory": "Category",
+  "bookColPayment": "Payment",
+  "bookColAmount": "Amount",
+  "bookSourceReceipt": "Receipt",
+  "bookSourceManual": "Manual",
+  "bookSourceImport": "Import",
+  "bookSourceFixed": "Fixed",
+  "bookEmptyMonth": "No entries this month.",
+  "bookNoBook": "No book yet",
+  "bookNoBookHint": "The household book could not be opened. Check Settings or restart the app.",
+  "bookRetry": "Retry",
+  "bookPossibleDuplicate": "Possible duplicate",
+  "bookKeep": "Keep",
+  "bookDrop": "Drop",
+  "bookKeptSnack": "Kept.",
+  "bookDroppedSnack": "Dropped.",
+  "bookDetailTitle": "Entry",
+  "bookFieldStatus": "Status",
+  "bookStatusPosted": "Posted",
+  "bookStatusPending": "Pending",
+  "bookFieldSource": "Source",
+  "bookFieldClaim": "Claim",
+  "bookYes": "Yes",
+  "bookFieldNote": "Note",
+  "bookReceiptImage": "Receipt photo",
+  "bookNoReceiptImage": "No receipt photo for this entry.",
+  "bookEdit": "Edit",
+  "bookEditUnavailable": "Editing is not available yet. Delete the entry and add it again.",
+  "bookDelete": "Delete",
+  "bookDeleted": "Entry deleted.",
+  "bookUndo": "Undo",
+  "bookUndone": "Restored.",
+  "bookAddEntry": "Add entry",
+  "bookAmountHelp": "Whole yen. Use a minus sign for refunds.",
+  "bookAmountRequired": "Enter an amount.",
+  "bookAmountInvalid": "Enter a whole number of yen, not zero.",
+  "bookCategoryRequired": "Choose a category.",
+  "bookPaymentRequired": "Choose a payment method.",
+  "bookSave": "Save",
+  "bookSaved": "Saved.",
+  "bookNotSavedTitle": "Not saved",
+  "bookMonthShort": "{month, select, 1{Jan} 2{Feb} 3{Mar} 4{Apr} 5{May} 6{Jun} 7{Jul} 8{Aug} 9{Sep} 10{Oct} 11{Nov} 12{Dec} other{{month}}}",
+  "@bookMonthShort": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "bookPendingRows": "Pending ({count})",
+  "@bookPendingRows": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bookLoadFailed": "Could not load the book: {error}",
+  "@bookLoadFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "bookActionFailed": "Failed: {error}",
+  "@bookActionFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "bookUndoFailed": "Could not undo: {error}",
+  "@bookUndoFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "bookSaveFailed": "Could not save: {error}",
+  "@bookSaveFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "bookRejectedBody": "The entry was not added (reason: {outcome}).",
+  "@bookRejectedBody": {
+    "placeholders": {
+      "outcome": {
+        "type": "String"
+      }
+    }
+  },
+  "bookEditTitle": "Edit entry",
+  "bookEdited": "Changes saved.",
+  "bookEditUnsupportedTitle": "Cannot edit this entry",
+  "bookEditUnsupportedMixed": "This entry was paid with more than one payment method. Editing such entries is not supported yet: delete it and add it again.",
+  "bookEditUnsupportedForeign": "This entry is in a foreign currency. Editing such entries is not supported yet: delete it and add it again.",
+  "bookPaymentMixed": "Mixed",
+  "bookNotConverted": "plus {amounts}, not converted",
+  "@bookNotConverted": {
+    "placeholders": {
+      "amounts": {
+        "type": "String"
+      }
+    }
+  },
+  "dupMenuItem": "Find duplicates",
+  "dupTitle": "Find duplicates",
+  "dupUnavailable": "Finding duplicates works once your book has been updated. Nothing was changed.",
+  "dupLoadFailed": "Could not look for duplicates: {error}",
+  "@dupLoadFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "dupNone": "No duplicates found.",
+  "dupExactTitle": "Exact copies",
+  "dupExactHint": "The same receipt saved more than once.",
+  "dupSavedTimes": "{n, plural, =1{saved once} other{saved {n} times}}",
+  "@dupSavedTimes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dupRemoveExtra": "{n, plural, =1{Remove 1 extra copy (keep the earliest)…} other{Remove {n} extra copies (keep the earliest)…}}",
+  "@dupRemoveExtra": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dupExactSheetTitle": "Remove the extra copies?",
+  "dupKeepsEarliest": "The earliest saved copy of each receipt stays in the book. These are removed:",
+  "dupSameSheetTitle": "Same receipt: remove the others?",
+  "dupKeeps": "Stays in the book: {entry}. These are removed:",
+  "@dupKeeps": {
+    "placeholders": {
+      "entry": {
+        "type": "String"
+      }
+    }
+  },
+  "dupLeaving": "−{amount} from your totals",
+  "@dupLeaving": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "dupRemoveN": "{n, plural, =1{Remove 1} other{Remove {n}}}",
+  "@dupRemoveN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dupRemoved": "{n, plural, =1{Removed 1 copy.} other{Removed {n} copies.}}",
+  "@dupRemoved": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dupContentTitle": "Same content",
+  "dupContentHint": "Receipts with the same shop, date, total and items, from different photos.",
+  "dupReceiptN": "Receipt {n}",
+  "@dupReceiptN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dupMatch": "Match",
+  "dupSame": "Same",
+  "dupDiffers": "Differs",
+  "dupFieldItems": "Items",
+  "dupFieldPhoto": "Photo",
+  "dupActionSame": "Same receipt",
+  "dupActionSeparate": "Separate purchases",
+  "dupActionLater": "Later",
+  "dupSameLeaves": "Same receipt: −{amount} from your totals",
+  "@dupSameLeaves": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "dupSeparateDone": "Marked as separate purchases. They won't be shown again.",
+  "dupLaterDone": "Hidden until next time.",
+  "bookItemsTitle": "Items",
+  "bookItemsHint": "Tap an item to move it to another category. Only this receipt changes.",
+  "bookItemMoveTitle": "Move {name} ({amount}) to:",
+  "@bookItemMoveTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "bookItemMoved": "{amount}: {from} → {to}",
+  "@bookItemMoved": {
+    "description": "The amount an item edit moved between categories, e.g. ¥680: 食費 → 嗜好品",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "bookItemUnchanged": "Nothing changed.",
+  "bookItemMoveUndone": "The item is back where it was.",
+  "bookChangedInBook": "Changed in the book",
+  "budgetsTitle": "Budgets",
+  "budgetsEdit": "Edit budgets",
+  "budgetsSettingsSubtitle": "A monthly budget for each category",
+  "budgetsTotal": "Total monthly budget",
+  "budgetsFixedNote": "Fixed costs are not listed here. Set them under Summary → Fixed.",
+  "budgetsNone": "No budget",
+  "budgetsClearFor": "Clear the budget for {name}",
+  "@budgetsClearFor": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "budgetsSaved": "Budgets saved.",
+  "budgetsLoadFailed": "Could not read your budgets.",
+  "budgetsNoCategories": "There are no categories to budget yet.",
+  "budgetsDiscardTitle": "Discard your changes?",
+  "budgetsDiscardBody": "The budgets you typed have not been saved.",
+  "budgetsKeepEditing": "Keep editing",
+  "budgetsDiscard": "Discard",
+  "budgetsGroupOther": "{name} (other)",
+  "@budgetsGroupOther": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "catTitle": "Categories",
+  "catSettingsSubtitle": "Add, rename or delete categories",
+  "catIntro": "Tap a category to rename or delete it.",
+  "catYours": "Your categories",
+  "catFixedNote": "Fixed costs are set under Summary → Fixed. They have no budget here.",
+  "catLoadFailed": "Could not read your categories.",
+  "catAdd": "Add a category",
+  "catAddTitle": "New category",
+  "catName": "Name",
+  "catGroup": "Group",
+  "catGroupNone": "No group",
+  "catAddConfirm": "Add",
+  "catAdded": "Added {name}.",
+  "@catAdded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "catErrName": "Type a name.",
+  "catErrSameName": "There is already a category with this name.",
+  "catAddRefused": "This category could not be added. Please try again.",
+  "catRename": "Rename",
+  "catRenameTitle": "Rename {name}",
+  "@catRenameTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "catRenameConfirm": "Save",
+  "catRenamed": "Renamed to {name}.",
+  "@catRenamed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "catDelete": "Delete",
+  "catDeleteTitle": "Delete {name}?",
+  "@catDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "catDeleteMoveTo": "Move its entries to",
+  "catDeleteCounting": "Counting entries…",
+  "catDeleteCount": "{count, plural, =0{No entries are filed under it.} =1{1 entry will move to {target}.} other{{count} entries will move to {target}.}}",
+  "@catDeleteCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "catDeleteRules": "Its rules and its budget go with it: rules file into the new category, the budget is removed.",
+  "catDeleteConfirm": "Delete",
+  "catDeleted": "{count, plural, =0{Deleted {name}.} =1{Deleted {name}. 1 entry moved.} other{Deleted {name}. {count} entries moved.}}",
+  "@catDeleted": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "catNoTarget": "Add another category first: the entries need somewhere to go.",
+  "catBudgetNone": "No budget",
+  "catRules": "Rules",
+  "catRulesSubtitle": "\"Always file this as that\": see and delete your rules",
+  "catClose": "Close",
+  "catFailed": "That did not work. Nothing was changed.",
+  "catUndo": "Undo",
+  "catUndone": "Undone.",
+  "catUndoFailed": "Could not undo.",
+  "budgetSheetTitle": "Budget for {name}",
+  "@budgetSheetTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "budgetFrom": "From {month} on. Earlier months keep their budget.",
+  "@budgetFrom": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "budgetAmount": "Monthly budget",
+  "budgetSave": "Save",
+  "budgetClear": "Clear",
+  "budgetClose": "Close",
+  "budgetErrAmount": "Type an amount, or tap Clear for no budget.",
+  "budgetSaved": "Budget saved.",
+  "budgetCleared": "Budget cleared.",
+  "budgetFixed": "This is a fixed cost. Set it under Summary → Fixed.",
+  "budgetCantClear": "Clearing a budget is not possible yet. The budget was left as it was.",
+  "budgetSet": "— Set",
+  "budgetEmpty": "No budgets yet. Set a monthly budget per category to see what is left.",
+  "budgetEmptyButton": "Set budgets",
+  "chatTitle": "Chat",
+  "chatEmpty": "Ask about your household book.\nFor example: “How much did I spend on food this month?”",
+  "chatInputHint": "Message",
+  "chatAnswerHint": "Answer the question",
+  "chatSend": "Send",
+  "chatStop": "Stop",
+  "chatThinking": "Thinking… {seconds} s",
+  "@chatThinking": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "chatWorking": "Working…",
+  "chatStopped": "Stopped.",
+  "chatConfirm": "Confirm",
+  "chatCancel": "Cancel",
+  "chatConfirmHint": "Nothing changes until you tap Confirm.",
+  "chatAwaitingConfirm": "Tap Confirm or Cancel on the card first.",
+  "chatStateDone": "Saved",
+  "chatStateLookedUp": "Looked up",
+  "chatStateApplying": "Saving…",
+  "chatStateDeclined": "Cancelled. Nothing was changed.",
+  "chatStateFailed": "Could not do this: {detail}",
+  "@chatStateFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "chatToolPeriod": "Look up totals",
+  "chatToolAppStatus": "Check the app status",
+  "chatFieldProcessing": "Being read",
+  "chatFieldWaitingReview": "Waiting for review",
+  "chatFieldSavedToday": "Saved today",
+  "chatToolManual": "Add a purchase",
+  "chatToolRuleAdd": "New category rule",
+  "chatToolRuleRemove": "Remove a category rule",
+  "chatToolOther": "Action: {name}",
+  "@chatToolOther": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "chatFieldPeriod": "Period",
+  "chatFieldTotal": "Total",
+  "chatFieldDate": "Date",
+  "chatFieldAmount": "Amount",
+  "chatFieldCategory": "Category",
+  "chatFieldStore": "Shop",
+  "chatFieldPayment": "Payment",
+  "chatFieldNote": "Note",
+  "chatFieldRule": "Rule",
+  "chatFieldWhy": "Why",
+  "chatFieldNewCategory": "New category",
+  "chatPeriodRange": "{from} – {to}",
+  "@chatPeriodRange": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "chatPastNone": "No past purchases change. The rule applies from now on.",
+  "chatPastApply": "{count, plural, =1{Also re-file 1 past purchase} other{Also re-file {count} past purchases}}",
+  "@chatPastApply": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatPastApplyHint": "Off: only new receipts follow the rule.",
+  "chatPayCash": "Cash",
+  "chatPayCard": "Credit card",
+  "chatPayQr": "QR payment",
+  "chatPayEmoney": "E-money",
+  "chatPossibleDuplicate": "This looks like a purchase that is already in the book. Check it in Book.",
+  "chatNotAvailable": "Chat is not available: {detail}",
+  "@chatNotAvailable": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNoEngine": "the model runtime is not running",
+  "chatModelError": "The model could not answer. Please try again.",
+  "chatParseError": "The model's reply could not be read. Please try rewording your message.",
+  "chatRawJson": "Raw JSON",
+  "chatDevStats": "{tokens} tokens · {tps} tok/s · prompt {prompt} · cached {cached} · state restored: {restored}",
+  "@chatDevStats": {
+    "placeholders": {
+      "tokens": {
+        "type": "int"
+      },
+      "tps": {
+        "type": "String"
+      },
+      "prompt": {
+        "type": "int"
+      },
+      "cached": {
+        "type": "int"
+      },
+      "restored": {
+        "type": "String"
+      }
+    }
+  },
+  "chatLoadingModel": "Loading model… {seconds} s",
+  "@chatLoadingModel": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "chatGettingReady": "Getting chat ready…",
+  "chatNoModel": "The model file is not on this device yet. See the Settings tab for where to put it.",
+  "chatDevProfile": "sampling {sample}% · decode {decode}%",
+  "@chatDevProfile": {
+    "placeholders": {
+      "sample": {
+        "type": "String"
+      },
+      "decode": {
+        "type": "String"
+      }
+    }
+  },
+  "chatTitleExperimental": "Chat (Experimental)",
+  "chatEmptyExperimental": "Experimental: ask about your household book, record a purchase or change how purchases are filed. The assistant can look up totals and propose changes; nothing is saved until you tap Confirm, and it can make mistakes.",
+  "chatStatusPending": "Not saved yet — confirm above",
+  "chatStatusSaved": "Saved",
+  "chatStatusCancelled": "Cancelled",
+  "chatStatusNotSaved": "Not saved",
+  "chatNeedDetail": "I need more detail: {detail}",
+  "@chatNeedDetail": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "chatProblemAmount": "the amount in yen",
+  "chatProblemCategory": "which category",
+  "chatProblemDate": "the date",
+  "chatProblemPeriod": "which period (e.g. this month)",
+  "chatProblemMonth": "which month",
+  "chatProblemYear": "which year",
+  "chatProblemCondition": "which items or shops this is about",
+  "chatProblemRuleOp": "whether to add or remove the rule",
+  "chatProblemPayment": "how you paid",
+  "chatProblemOther": "what you would like to do",
+  "chatListSeparator": ", ",
+  "chatPossibleDuplicateCounted": "Counted. It may repeat a purchase already in the book: Book > Find duplicates can tidy it.",
+  "chatFieldPast": "Past purchases",
+  "chatFitCategories": "Chat can't start: you have too many categories for the chat ({count}). Reading receipts still works.",
+  "@chatFitCategories": {
+    "description": "The chat prompt does not fit the model's context because of the number of categories.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatFitMessage": "This message is too long for the chat. Please send a shorter one.",
+  "@chatFitMessage": {
+    "description": "The categories fit, but this message (with its tool results) does not fit the model's context."
+  },
+  "chatExperimental": "Experimental",
+  "chatExplainPurpose": "The AI model reads your receipts and answers questions about your own records, right on this iPhone. Nothing leaves the phone.",
+  "chatExplainSize": "The AI model is {size}. Wi-Fi is recommended for the download.",
+  "@chatExplainSize": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "chatExperimentalNote": "Chat is experimental. It answers questions about your own records only and gives no financial, tax or legal advice. Answers may be wrong, so check figures in the Book.",
+  "correctionTitle": "Correct / save",
+  "correctionMerchant": "Shop",
+  "correctionDate": "Date (YYYY-MM-DD)",
+  "correctionTotal": "Total (¥)",
+  "correctionRegistration": "Registration number (T + 13 digits)",
+  "correctionCategory": "Category",
+  "correctionPayment": "Payment",
+  "correctionItems": "Items ({count})",
+  "@correctionItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "correctionItemName": "Name",
+  "correctionItemYen": "¥",
+  "correctionItemTax": "%",
+  "correctionAddItem": "Add item",
+  "correctionSave": "Save",
+  "correctionDiscard": "Discard",
+  "correctionErrWholeYen": "whole yen amount",
+  "correctionErrDate": "date YYYY-MM-DD",
+  "correctionErrRegistration": "T + 13 digits, or empty",
+  "correctionErrYen": "yen",
+  "correctionErrPercent": "%",
+  "correctionErrRequired": "required",
+  "correctionErrComposing": "finish typing first",
+  "correctionFixFields": "Fix the marked fields",
+  "correctionNotSavedTitle": "Not saved to the book",
+  "correctionNotSavedBody": "The household book is not open ({detail}).",
+  "@correctionNotSavedBody": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "correctionSaveFailedTitle": "Could not save to the book",
+  "correctionSavedTitle": "Saved",
+  "correctionSavedBody": "Added to the book: {shop} {total} on {date}.",
+  "@correctionSavedBody": {
+    "placeholders": {
+      "shop": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "correctionDupTitle": "Possible duplicate",
+  "correctionDupBody": "{shop} {total} on {date} looks like an earlier purchase:\n{oldShop} {oldTotal} on {oldDate}.\n\nIt is held (not counted) until you choose.",
+  "@correctionDupBody": {
+    "placeholders": {
+      "shop": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      },
+      "oldShop": {
+        "type": "String"
+      },
+      "oldTotal": {
+        "type": "String"
+      },
+      "oldDate": {
+        "type": "String"
+      }
+    }
+  },
+  "correctionDupDrop": "Drop",
+  "correctionDupKeep": "Keep",
+  "correctionKeptTitle": "Kept",
+  "correctionKeptBody": "Added to the book, marked as a possible duplicate.",
+  "correctionDroppedTitle": "Dropped",
+  "correctionDroppedBody": "Not added to the book.",
+  "correctionDecisionFailedTitle": "Decision failed",
+  "correctionDecisionFailedBody": "The receipt stays held (not counted). Decide it later on the Book page.\n{detail}",
+  "@correctionDecisionFailedBody": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "correctionOutcomeTitle": "Book: {outcome}",
+  "@correctionOutcomeTitle": {
+    "placeholders": {
+      "outcome": {
+        "type": "String"
+      }
+    }
+  },
+  "errBookAnswer": "Something went wrong reading the book. Nothing was changed.",
+  "@errBookAnswer": {
+    "description": "The core answered something the app could not read (a malformed document). Plain; never the raw error."
+  },
+  "errReasonBookAnswer": "something went wrong reading the book. Nothing was changed.",
+  "@errReasonBookAnswer": {
+    "description": "The reason after 'Could not …: '. Same meaning as errBookAnswer."
+  },
+  "errReasonStorage": "your phone is out of storage.",
+  "errReasonFile": "a file could not be read or saved.",
+  "errReasonUnexpected": "something went wrong. Please try again.",
+  "@errReasonUnexpected": {
+    "description": "The reason after 'Could not …: ' for any other failure. The raw error text goes to the log only."
+  },
+  "errReasonBookNotUpdated": "your book has not finished updating yet. Nothing was changed.",
+  "exchangeExport": "Export",
+  "exchangeImport": "Import",
+  "exchangeHint": "You choose where the file goes, in Files. Nothing is uploaded.",
+  "exchangeExportTitle": "Export the book",
+  "exchangeKindBook": "Book and settings (.chobo.zip)",
+  "exchangeKindBookHint": "This app can import it again. The sheet inside opens in a spreadsheet.",
+  "exchangeKindCsv": "Sheet only (.csv)",
+  "exchangeKindCsvHint": "For a spreadsheet app. This app cannot import it back.",
+  "exchangeWithPassword": "With password",
+  "exchangePasswordNote": "Only this app can open a password-protected file.",
+  "exchangeContinue": "Continue",
+  "exchangeSetPasswordTitle": "Set a password",
+  "exchangePassword": "Password",
+  "exchangePasswordAgain": "Password again",
+  "exchangeShowPassword": "Show password",
+  "exchangeHidePassword": "Hide password",
+  "exchangeTooShort": "At least {n} characters.",
+  "@exchangeTooShort": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeMismatch": "The two passwords are different.",
+  "exchangeStrengthFair": "Strength: fair. Longer is stronger.",
+  "exchangeStrengthGood": "Strength: good.",
+  "exchangeStrengthStrong": "Strength: strong.",
+  "exchangeForgetTitle": "Keep this password safe",
+  "exchangeForgetBody": "If you forget this password, nobody can open the file: not you, not this app, not anyone. It cannot be recovered or reset.",
+  "exchangeForgetOk": "I understand, save",
+  "exchangeSaved": "{name}: Saved",
+  "@exchangeSaved": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeOpenPasswordTitle": "This file has a password",
+  "exchangeWrongPassword": "Wrong password, or the file is damaged. Try again.",
+  "exchangeOpen": "Open",
+  "exchangeNotABook": "This is not a book file from this app.",
+  "exchangeNewer": "This file was made by a newer version of this app. Update the app, then import it.",
+  "exchangeDamaged": "This file is damaged and cannot be imported.",
+  "exchangeProtectedUnsupported": "This file has a password. This version of the app cannot open password-protected files yet.",
+  "exchangeEmptyPassword": "Enter the password.",
+  "exchangeInvalidPassword": "This password contains characters that cannot be used. Type it again.",
+  "exchangeNoMemory": "Not enough memory for the password step. Close other apps and try again.",
+  "exchangeFileAccess": "Could not read or write the temporary file. Check the free space and try again.",
+  "exchangeContainerFailed": "The password step could not finish. Try again.",
+  "exchangeFailed": "Could not finish: {detail}",
+  "@exchangeFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeNoBook": "The book is not open.",
+  "exchangePreviewTitle": "Check before importing",
+  "exchangePreviewFile": "File made {date} (app version {version})",
+  "@exchangePreviewFile": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangePreviewRows": "Rows to add: {n}",
+  "@exchangePreviewRows": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangePreviewDates": "Dates: {from} to {to}",
+  "@exchangePreviewDates": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangePreviewTotal": "Total: {amount}",
+  "@exchangePreviewTotal": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangePreviewDuplicates": "Marked as possible duplicates in the file: {n}",
+  "@exchangePreviewDuplicates": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangePreviewHeld": "Rows set aside (unknown category or payment method): {n}",
+  "@exchangePreviewHeld": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangePreviewSameFile": "This file was already imported into this book. No rows would be added.",
+  "exchangePreviewSettings": "Settings added or updated: {categories} categories, {rules} rules, {budgets} budgets, {methods} payment methods, {fixed} fixed costs.",
+  "@exchangePreviewSettings": {
+    "placeholders": {
+      "categories": {
+        "type": "int"
+      },
+      "rules": {
+        "type": "int"
+      },
+      "budgets": {
+        "type": "int"
+      },
+      "methods": {
+        "type": "int"
+      },
+      "fixed": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangePreviewForeign": "plus {currency} {amount}, not converted",
+  "@exchangePreviewForeign": {
+    "placeholders": {
+      "currency": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangePreviewKeeps": "Nothing in this book is removed.",
+  "exchangePreviewNoDetails": "{n, plural, =1{1 row will be restored without its details.} other{{n} rows will be restored without their details.}}",
+  "@exchangePreviewNoDetails": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangePreviewRephoto": "A receipt photographed again after a restore is not recognised as a duplicate.",
+  "exchangeNoPhotos": "Receipt photos are not included in the file.",
+  "exchangeConfirm": "Import",
+  "exchangeImported": "Imported {n} rows.",
+  "@exchangeImported": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeUndo": "Undo",
+  "exchangeUndone": "Import undone.",
+  "exchangeReceiptText": "Text read from receipts",
+  "exchangeTextMasked": "Hide private numbers",
+  "exchangeTextMaskedHint": "Numbers such as card or phone numbers are hidden.",
+  "exchangeTextFull": "All text",
+  "exchangeTextFullHint": "As it was read, card and phone numbers included.",
+  "exchangeTextNone": "No text",
+  "exchangeTextNoneHint": "The read text is left out. Your purchases are exported as usual.",
+  "exchangePreviewMarkedHint": "They come back marked. You decide on each one in the Book. Every other row is added.",
+  "exchangeNotImported": "{n, plural, =1{1 entry was not imported.} other{{n} entries were not imported.}}",
+  "@exchangeNotImported": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeNotImportedTitle": "Import finished",
+  "exchangeNotImportedRest": "Everything else in the file was imported.",
+  "exchangeNotImportedShow": "See the list",
+  "exchangeNotImportedOk": "OK",
+  "exchangeNotImportedListTitle": "Not imported",
+  "exchangeNotImportedListHint": "These entries of the file were left out. Your book has everything else. You can add one by hand if you need it.",
+  "exchangeNotImportedLine": "Line {line} of the sheet",
+  "@exchangeNotImportedLine": {
+    "placeholders": {
+      "line": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeNotImportedPending": "Entry not counted yet (no. {n})",
+  "@exchangeNotImportedPending": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeNotImportedHeld": "Possible duplicate (no. {n})",
+  "@exchangeNotImportedHeld": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeNotImportedEntry": "An entry of the file",
+  "exchangeWhyDate": "The date cannot be read.",
+  "exchangeWhyAmount": "The amount cannot be read.",
+  "exchangeWhyCurrency": "Its currency is not one this book knows.",
+  "exchangeWhyPayment": "Its payment split cannot be read or does not add up.",
+  "exchangeWhyDamaged": "This part of the file is damaged.",
+  "exchangeWhyDoesNotFit": "It does not fit this book (a category, payment method, fixed cost, amount or rate).",
+  "exchangeWhyOther": "It could not be read.",
+  "exchangePreviewNotImported": "{n, plural, =1{1 entry will not be imported.} other{{n} entries will not be imported.}}",
+  "@exchangePreviewNotImported": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeNotImportedDetails": "{n, plural, =1{1 purchase came in without its receipt details.} other{{n} purchases came in without their receipt details.}}",
+  "@exchangeNotImportedDetails": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeNotImportedListHintPreview": "These entries of the file will be left out. Everything else will be imported. You can add one by hand later if you need it.",
+  "exchangeNotImportedLines": "Line details in the file (no. {n})",
+  "@exchangeNotImportedLines": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeNotImportedArtifact": "Receipt details (no. {n})",
+  "@exchangeNotImportedArtifact": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeNotImportedSection": "{section, select, pending{All entries not counted yet} held{All possible duplicates} artifacts{All receipt details} lines{All line details} other{A part of the file}}",
+  "@exchangeNotImportedSection": {
+    "placeholders": {
+      "section": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeWhyClaim": "The claim mark (請求) cannot be read.",
+  "exchangeWhyMissingLine": "Its line is missing from the sheet (the file was cut short or edited).",
+  "exchangeWhyEntryDamaged": "This entry is damaged or incomplete.",
+  "exchangeWhyNotPlaced": "It could not be saved in this book.",
+  "exchangeWhyDuplicate": "It is in the file twice. The first one was used.",
+  "exchangeWhyDetails": "The purchase was imported, but without its receipt details (they do not add up).",
+  "exchangePreviewRefusedNotUpdated": "This file cannot be imported yet: your book has not finished updating. Nothing was saved.",
+  "exchangePreviewRefusedLines": "This file cannot be imported: some of its lines cannot be read. Nothing was saved.",
+  "exchangePreviewRefusedAgain": "This file cannot be imported again right now. Nothing was saved.",
+  "exchangePreviewRefused": "This file cannot be imported into this book. Nothing was saved.",
+  "exchangePreviewClose": "Close",
+  "exchangeSetCategoriesAdded": "{n, plural, =1{1 category added: {names}} other{{n} categories added: {names}}}",
+  "@exchangeSetCategoriesAdded": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeSetCategoryDeleted": "Category {name} is deleted (the file deletes it and this book does not use it).",
+  "@exchangeSetCategoryDeleted": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeSetCategoryDeletedTo": "Category {name} is deleted (the file deletes it and this book does not use it). The file's entries in it go to {target}.",
+  "@exchangeSetCategoryDeletedTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeSetDeleteKeptInUse": "Category {name} was deleted in the file but is used in this book: kept.",
+  "@exchangeSetDeleteKeptInUse": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeSetDeleteKeptNoTarget": "Category {name} was deleted in the file, but {target}, where its entries would go, is not here: kept.",
+  "@exchangeSetDeleteKeptNoTarget": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeSetDeleteNotInBook": "Category {name} was deleted in the file; this book does not have it.",
+  "@exchangeSetDeleteNotInBook": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeSetDeleteKept": "Category {name} was deleted in the file but is kept in this book.",
+  "@exchangeSetDeleteKept": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeSetRowsRefiled": "{n, plural, =1{1 entry already in this book moves to another category.} other{{n} entries already in this book move to another category.}}",
+  "@exchangeSetRowsRefiled": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeSetBudgetsAdded": "{n, plural, =1{1 budget added} other{{n} budgets added}}",
+  "@exchangeSetBudgetsAdded": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeSetBudgetsReplaced": "{n, plural, =1{1 budget replaced} other{{n} budgets replaced}}",
+  "@exchangeSetBudgetsReplaced": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeSetBudgetsRemoved": "{n, plural, =1{1 budget removed} other{{n} budgets removed}}",
+  "@exchangeSetBudgetsRemoved": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeSetPaymentMethodsAdded": "{n, plural, =1{1 payment method added} other{{n} payment methods added}}",
+  "@exchangeSetPaymentMethodsAdded": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeSetFixedItemsAdded": "{n, plural, =1{1 fixed cost added} other{{n} fixed costs added}}",
+  "@exchangeSetFixedItemsAdded": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeSetRulesAdded": "{n, plural, =1{1 rule added} other{{n} rules added}}",
+  "@exchangeSetRulesAdded": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeRefusedTooLarge": "“{file}” is too large or too complex to import. Nothing was changed.",
+  "@exchangeRefusedTooLarge": {
+    "placeholders": {
+      "file": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeRefusedDamaged": "“{file}” is damaged and cannot be imported. Nothing was changed.",
+  "@exchangeRefusedDamaged": {
+    "placeholders": {
+      "file": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeRefusedNewer": "“{file}” was made by a newer version of this app. Update the app, then import it. Nothing was changed.",
+  "@exchangeRefusedNewer": {
+    "placeholders": {
+      "file": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeRefusedNotABook": "“{file}” is not a book file from this app. Nothing was changed.",
+  "@exchangeRefusedNotABook": {
+    "placeholders": {
+      "file": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeExportTooLarge": "This book is too large to save as one file. Nothing was saved.",
+  "exchangePreviewRefusedTooLarge": "This file is too large or too complex to import. Nothing was saved.",
+  "exchangeBigTitle": "A large book",
+  "exchangeBigBody": "This book is larger than this version can read back in one file.",
+  "exchangeExportAnyway": "Export anyway",
+  "exchangeBigPeriodHint": "You can save one part of it per file instead: a year, a half-year or a month.",
+  "exchangeBigFileBody": "This file would be larger than this version can read back in one go.",
+  "exchangeExportPeriod": "Export one period…",
+  "exchangeChoosePeriod": "Which period?",
+  "exchangePeriodYear": "{year}",
+  "@exchangePeriodYear": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangePeriodFirstHalf": "{year}, January–June",
+  "@exchangePeriodFirstHalf": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangePeriodSecondHalf": "{year}, July–December",
+  "@exchangePeriodSecondHalf": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangePeriodItem": "{period}: {n} entries",
+  "@exchangePeriodItem": {
+    "placeholders": {
+      "period": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeMonthTooLarge": "This month is too large to export in one file in this version.",
+  "exchangeTooLargeForOneFile": "This file is too large to import in one go. Export it by year instead.",
+  "modelSwitchTitle": "AI model on this phone",
+  "modelSizeFree": "Model {size} · {free} free on this phone",
+  "@modelSizeFree": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      },
+      "free": {
+        "type": "String"
+      }
+    }
+  },
+  "modelSizeFreeUnknown": "Model {size} · free space unknown",
+  "@modelSizeFreeUnknown": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "modelStateOn": "On · loaded",
+  "modelStateLoading": "On · loading… {secs} s",
+  "@modelStateLoading": {
+    "placeholders": {
+      "secs": {
+        "type": "String"
+      }
+    }
+  },
+  "modelStateOnNotLoaded": "On · not loaded yet",
+  "modelStateOff": "Off · the file stays on the phone",
+  "modelStateMissing": "Not on this phone yet",
+  "modelOffNote": "AI is off. Scans still read the photo; you type what is missing. Chat needs the model.",
+  "modelMissingNote": "Without the model, scans still read the photo; you type what is missing. Chat needs the model.",
+  "modelGet": "Get the model",
+  "modelCheckAgain": "Check again",
+  "modelCheckAgainHint": "“Check again” looks for the model file on this phone again, for example after you copied it.",
+  "modelDeleteButton": "Delete model file (frees {size})",
+  "@modelDeleteButton": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "modelDeleteTitle": "Delete the model file?",
+  "modelDeleteBody": "This deletes from this phone:\n• the AI model ({model}, {size})\n• its checksum file\n• the student add-on, if it is there\n• the saved prompt states\n\nYour receipts, their photos and the book stay.\n\nTo use AI again, the model must be copied back ({size}): by cable from the Mac, or with “Import model from Files”.",
+  "@modelDeleteBody": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "modelDeleteConfirm": "Delete model file",
+  "modelDeleted": "Model file deleted. {size} freed.",
+  "@modelDeleted": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "modelAdapterButton": "Remove student add-on ({size})",
+  "@modelAdapterButton": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "modelAdapterTitle": "Remove the student add-on?",
+  "modelAdapterBody": "This deletes adapter.gguf ({size}) from this phone. The base model stays and reads receipts on its own. The next load checks the model file again (this takes a little longer once).\n\nTo get the add-on back, copy it by cable from the Mac.",
+  "@modelAdapterBody": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "modelAdapterConfirm": "Remove",
+  "modelAdapterRemoved": "Student add-on removed.",
+  "modelGetTitle": "Get the model",
+  "modelGetIntro": "The AI model is one file: {file} ({size}). It stays on this phone; nothing is sent anywhere.",
+  "@modelGetIntro": {
+    "placeholders": {
+      "file": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "modelCableTitle": "By cable from the Mac (for now)",
+  "modelCableBody": "For now the model is copied by cable from the Mac: connect this iPhone, open the app once, and on the Mac run tools/push-model.sh. Then tap “Check again”.",
+  "modelFilesTitle": "Import from Files",
+  "modelFilesBody": "If the model file is in the Files app on this iPhone, you can import it. While it is copied it is on the phone twice for a moment.",
+  "modelImport": "Import model from Files",
+  "modelImportProgress": "Copying… {done} of {total}",
+  "@modelImportProgress": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "modelImportCancel": "Stop",
+  "modelImportDone": "Model imported and checked. It is loading now.",
+  "modelImportNotGguf": "This is not a model file (GGUF). Nothing was copied.",
+  "modelImportWrong": "This is not the model this app expects (its checksum differs). The copy was removed.",
+  "modelImportNoSpace": "The phone ran out of space during the copy. The partial copy was removed; nothing else changed.",
+  "modelImportFailed": "The import failed: {detail}",
+  "@modelImportFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "modelImportCancelled": "Import stopped. The partial copy was removed.",
+  "spaceTightTitle": "Space is tight",
+  "spaceTightBody": "{free} free. The model needs {need}, so about {left} would be left. The phone may get slow when it is almost full.",
+  "@spaceTightBody": {
+    "placeholders": {
+      "free": {
+        "type": "String"
+      },
+      "need": {
+        "type": "String"
+      },
+      "left": {
+        "type": "String"
+      }
+    }
+  },
+  "spaceContinue": "Continue",
+  "spaceNotNow": "Not now",
+  "spaceShortTitle": "Not enough space",
+  "spaceShortBody": "{free} free, the model needs {need}. Free at least {toFree} (Settings › General › iPhone Storage), then try again.",
+  "@spaceShortBody": {
+    "placeholders": {
+      "free": {
+        "type": "String"
+      },
+      "need": {
+        "type": "String"
+      },
+      "toFree": {
+        "type": "String"
+      }
+    }
+  },
+  "modelDeviceTooSmall": "AI reading needs an iPhone with 6 GB of memory or more. You can still make entries by hand.",
+  "modelLoadFailed": "The AI model could not start on this phone. You can still make entries by hand.",
+  "modelTryAgain": "Try again",
+  "scanNoAiOff": "AI is off. Photos are still read; you fill in what is missing.",
+  "scanNoAiMissing": "Model not on this phone yet. Photos are still read; you fill in what is missing.",
+  "scanStageNoAi": "Fill in",
+  "reviewNoAi": "The date and the registration number are filled in where the app found them. Please type the rest.",
+  "chatNeedsModel": "Chat needs the AI model. It is off or not on this phone yet.",
+  "chatOpenModelSettings": "AI model settings",
+  "scanDelete": "Delete",
+  "scanDeleteTitle": "Delete this scan?",
+  "scanDeleteBody": "The photo, the text read from it and the result are deleted from this phone. Deleting the photo cannot be undone.",
+  "scanDeleteLinked": "It was saved to the book: {store} {amount} ({date}).",
+  "@scanDeleteLinked": {
+    "placeholders": {
+      "store": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "scanDeleteAlsoRow": "Also remove it from the book",
+  "scanDeleteAlsoRowNote": "The book entry can be undone right after.",
+  "scanDeleted": "Scan deleted.",
+  "scanDeletedWithRow": "Scan deleted and removed from the book.",
+  "scanDeleteBusy": "This receipt is still being processed.",
+  "scanUndoneRow": "The book entry is back. The photo stays deleted.",
+  "bookEditDeleteTitle": "Delete this entry?",
+  "bookEditDeleteBody": "It is removed from the book. You can undo it right after.",
+  "scanStageTooLong": "Too long: please check",
+  "reviewTooLong": "This receipt is too long to read fully. Please check and complete it.",
+  "nameCategory": "{id, select, food{Groceries} treats{Treats & snacks} dining_out{Dining out} daily_goods{Household goods} hobbies{Hobbies & fun} beauty{Beauty & haircuts} clothing{Clothing} leisure{Leisure & outings} medical{Medical} social{Social & gifts} transport{Transport} children{Children} fixed_costs{Fixed costs} housing{Housing} utilities{Utilities} communication{Phone & internet} insurance{Insurance} taxes_pension{Taxes & pension} other{Other}}",
+  "@nameCategory": {
+    "description": "Display name of a DEFAULT category id (shown only while the book still has the default Japanese name). The id 'other' (the default Other category) uses the select's other branch.",
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "namePayment": "{id, select, cash{Cash} card{Credit card} qr{QR payment} emoney{E-money} other{Other}}",
+  "@namePayment": {
+    "description": "Display name of a DEFAULT payment method id.",
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "nameItemType": "{type, select, non_alcoholic{non-alcoholic drinks} cooking_alcohol{cooking alcohol} alcohol{alcohol} tobacco{tobacco} medicine{medicine} baby{baby goods} coffee{coffee} sweets_snacks{sweets & snacks} other{{type}}}",
+  "@nameItemType": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "nameShopType": "{type, select, children_shop{children's shop} convenience{convenience store} restaurant_cafe{restaurant or café} bakery{bakery} fuel_station{fuel station} parking{parking} taxi{taxi} rail_bus_air{train or bus} toll_road{toll road} post_office{post office} bookshop{bookshop} hundred_yen{100-yen shop} home_center{home centre} electronics{electronics store} stationery{stationery shop} clothing{clothing store} leisure{leisure facility} hobby_venue{entertainment venue} hotel{hotel} personal_care{clinic or pharmacy} beauty_salon{hair salon} government_fee{public office fee} drugstore{drugstore} supermarket{supermarket} department_store{department store} car_bicycle_shop{car or bicycle shop} liquor_shop{liquor shop} food_shop{food shop} sweets_gift{sweets & gift shop} other{{type}}}",
+  "@nameShopType": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "ruleCondItemWord": "item name contains “{word}”",
+  "@ruleCondItemWord": {
+    "placeholders": {
+      "word": {
+        "type": "String"
+      }
+    }
+  },
+  "ruleCondItemType": "item type: {type}",
+  "@ruleCondItemType": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "ruleCondShop": "shop “{shop}”",
+  "@ruleCondShop": {
+    "placeholders": {
+      "shop": {
+        "type": "String"
+      }
+    }
+  },
+  "ruleCondShopType": "shop type: {type}",
+  "@ruleCondShopType": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "ruleCondTaxRate": "{rate}% tax",
+  "@ruleCondTaxRate": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "ruleCondAmountRange": "total {min}–{max}",
+  "@ruleCondAmountRange": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "ruleCondAmountMin": "total {min} or more",
+  "@ruleCondAmountMin": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      }
+    }
+  },
+  "ruleCondAmountMax": "total up to {max}",
+  "@ruleCondAmountMax": {
+    "placeholders": {
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "ruleCondJoin": ", ",
+  "ruleScopeFromNow": "from now on",
+  "ruleScopeFrom": "from {date}",
+  "@ruleScopeFrom": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "ruleScopeWithPast": "{scope}, and past purchases",
+  "@ruleScopeWithPast": {
+    "placeholders": {
+      "scope": {
+        "type": "String"
+      }
+    }
+  },
+  "ruleSentence": "{conditions} → {category} ({scope})",
+  "@ruleSentence": {
+    "placeholders": {
+      "conditions": {
+        "type": "String"
+      },
+      "category": {
+        "type": "String"
+      },
+      "scope": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingSkip": "Skip",
+  "onboardingNext": "Next",
+  "onboardingStart": "Start",
+  "onboardingStep": "{n} of {total}",
+  "@onboardingStep": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingWelcomeLine": "A household book from your receipts",
+  "onboardingStaysTitle": "Everything stays on this iPhone",
+  "onboardingStaysBody": "Your receipts, photos and book are kept on this iPhone only. {app} does not send them anywhere and has no account.",
+  "@onboardingStaysBody": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingModelTitle": "Your receipts, filled in for you",
+  "onboardingModelBody": "It reads the shop, the items and the total from the photo and fills them in for you, right here on this iPhone.",
+  "onboardingModelOptional": "This is optional. Without it, the app still reads the photo and you type what is missing.",
+  "onboardingModelSize": "Size: {size}",
+  "@onboardingModelSize": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingModelReady": "It is ready on this iPhone.",
+  "onboardingModelLater": "You can add it later in Settings.",
+  "onboardingModelSettings": "Open model settings",
+  "onboardingModelImport": "Load from file",
+  "onboardingDownload": "Download",
+  "onboardingDownloadWifi": "Use Wi-Fi: the download is {size}.",
+  "@onboardingDownloadWifi": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingDownloadNotAvailable": "Downloading is not available in this build. You can import the model from Files instead.",
+  "onboardingDownloadNoSpace": "Not enough free space on this iPhone for the model.",
+  "onboardingDownloadFailed": "The download stopped: {detail}",
+  "@onboardingDownloadFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingDownloadProgress": "{done} of {total}",
+  "@onboardingDownloadProgress": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingPause": "Pause",
+  "onboardingResume": "Resume",
+  "onboardingCancel": "Cancel",
+  "aboutTitle": "About",
+  "aboutIntro": "Introduction",
+  "aboutIntroSubtitle": "The first-launch screens again",
+  "aboutLicenses": "Licences",
+  "aboutLicensesSubtitle": "Open-source software and the AI model",
+  "modelBundledTitle": "AI model (included in the app)",
+  "modelBundledIncluded": "Included in the app · {size}",
+  "@modelBundledIncluded": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "modelBundledMissing": "The AI model that comes with the app was not found. Reinstall the app to restore it.",
+  "modelDeleteBodyStore": "This deletes from this phone:\n• the AI model ({model}, {size})\n• its checksum file\n• the saved prompt states\n\nYour receipts, their photos and the book stay.\n\nTo use AI again, import the model again ({size}) with “Import model from Files”.",
+  "@modelDeleteBodyStore": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "packsTitle": "AI model",
+  "packsNotDownloaded": "To read receipts with AI, download the AI model ({size}). Wi-Fi is recommended. Meanwhile you can still add entries by hand and use the Book, Summary and Export.",
+  "@packsNotDownloaded": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "packsDownload": "Download",
+  "packsDownloadingStarting": "Downloading the AI model…",
+  "packsPaused": "The download is paused. iOS continues it when a connection is available.",
+  "packsVerifying": "Checking the AI model…",
+  "packsFailed": "The AI model could not be downloaded.",
+  "packsVerifyFailed": "The downloaded AI model is not correct. Delete it and download it again.",
+  "packsTryAgain": "Try again",
+  "packsDeleteAndRetry": "Delete and download again",
+  "packsErrorDetail": "Details: {error}",
+  "@packsErrorDetail": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "packsReady": "AI reading is ready.",
+  "packsReadyOk": "OK",
+  "packsSaved": "Saved on this iPhone · {size}",
+  "@packsSaved": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "packsDelete": "Delete AI model",
+  "packsDeleteBody": "Frees {size}. Using AI again needs the {size} download.",
+  "@packsDeleteBody": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "packsDeleted": "The AI model has been deleted.",
+  "packsAfterSubscribe": "You can download the AI model after subscribing.",
+  "packsNotify": "Notify me when the download finishes",
+  "packsNotifySubtitle": "Off unless you turn it on. iOS asks for permission when you do.",
+  "packsNotifyDenied": "Notifications for this app are off in the iOS Settings app.",
+  "packsDiagTitle": "Pack diagnostics",
+  "packsDiagCopy": "Copy diagnostics",
+  "packsDiagCopied": "Diagnostics copied.",
+  "packsBeforeSubscribe": "Reading receipts with AI needs the AI model, which you download after subscribing (about {size}, Wi-Fi recommended). Adding entries by hand works without it.",
+  "@packsBeforeSubscribe": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "packsNoNetwork": "Cannot connect to the internet. Connect to Wi-Fi or another network, then try again.",
+  "packsInterrupted": "The download stopped before it finished. Try again.",
+  "packsNoSpace": "Not enough free space. The AI model needs about {need} free, and {free} is free now. Free about {more}, then try again.",
+  "@packsNoSpace": {
+    "placeholders": {
+      "need": {
+        "type": "String"
+      },
+      "free": {
+        "type": "String"
+      },
+      "more": {
+        "type": "String"
+      }
+    }
+  },
+  "packsNoSpaceSystem": "Not enough free space for the AI model. Free some space on this iPhone, then try again.",
+  "packsUnavailable": "The AI model is not available for this version of the app. Please update the app.",
+  "packsCancelled": "The download was cancelled.",
+  "packsUsage": "AI model files on this iPhone: {size}",
+  "@packsUsage": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "packsProgressSize": "{done} downloaded",
+  "@packsProgressSize": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      }
+    }
+  },
+  "packsKeepOpen": "Keep the app open until the download finishes. If you leave the app, the download may start again from the beginning.",
+  "packsRestarting": "Downloading again from the start…",
+  "packsUnfinished": "The download did not finish.",
+  "receiptDrawnLabel": "Drawn from the read text, not the photo",
+  "receiptViewText": "Read text",
+  "receiptViewPhoto": "Photo",
+  "receiptLegendPrice": "Price",
+  "receiptLegendName": "Name",
+  "receiptLegendMarked": "Questionable",
+  "receiptLegendRemoved": "Removed",
+  "receiptLabelTotal": "Total",
+  "receiptLabelDate": "Date",
+  "receiptLabelShop": "Shop",
+  "receiptTappedLine": "Line {n}: {text}",
+  "@receiptTappedLine": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "receiptTapHint": "Tap a line to see its full text and go to its item.",
+  "receiptNoLines": "No text was read on this receipt.",
+  "receiptDeletePhoto": "Delete photo",
+  "receiptDeletePhotoTitle": "Delete this photo?",
+  "receiptDeletePhotoBody": "The photo is removed from this phone. The read text, the answer and the book entry stay; the receipt is then shown as a drawing of the read text. This cannot be undone.",
+  "receiptPhotoDeleted": "Photo deleted. The receipt is shown from the read text.",
+  "receiptTitle": "Receipt",
+  "receiptPanelShow": "Show the receipt",
+  "receiptPanelHide": "Hide the receipt",
+  "errReasonPhotoGone": "the photo is no longer on this phone, so it cannot be read again. Take or choose it again.",
+  "recordTapToChange": "Tap a line to change it",
+  "recordNothingToCheck": "nothing to check",
+  "recordBannerDate": "Please check the date",
+  "recordBannerTotal": "Please check the total",
+  "recordBannerShop": "Please check the shop",
+  "recordBannerItems": "{count, plural, =1{Please check 1 item} other{Please check {count} items}}",
+  "@recordBannerItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "recordBannerItemsAll": "Please check the items",
+  "recordBannerRegistration": "Please check the registration no.",
+  "recordCheckDate": "Check the date",
+  "recordCheckTotal": "Check the total",
+  "recordCheckShop": "Check the shop",
+  "recordCheckItem": "Check {name}",
+  "@recordCheckItem": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "recordCheckItems": "Check the items",
+  "recordCheckRegistration": "Check the registration no.",
+  "recordFillIn": "The date and registration number are filled in where they were found. Please fill in the shop and the total.",
+  "recordFillShop": "Fill in the shop",
+  "recordChecked": "Checked",
+  "checkOkSchemaValid": "The receipt was read in the expected form.",
+  "checkOkItemsSumToSubtotals": "The items add up to the subtotal or total.",
+  "checkOkTaxConsistent": "The tax amounts match the 8% / 10% rates.",
+  "checkOkPartsSumToTotal": "The subtotals, tax and discounts add up to the total.",
+  "checkOkDatePlausible": "The date is not in the future and not too old.",
+  "checkOkRegistrationFormat": "The registration number is T + 13 digits, or not printed.",
+  "checkOkItemsPlausible": "The items look like items.",
+  "checkOkValuesPrinted": "The total, subtotals, tax and discounts are printed on the receipt.",
+  "checkOkAdjustmentsValid": "The discounts and adjustments look right.",
+  "checkOkTaxNullAllowed": "Every tax amount printed on the receipt was read.",
+  "checkOkNoReviewReason": "The tax layout is a usual one.",
+  "checkOkValuesOnLines": "The total and tax amounts were found on their lines.",
+  "checkOkOther": "A check passed ({name}).",
+  "@checkOkOther": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "recordSumHolds": "The items add up to {sum}, as printed.",
+  "@recordSumHolds": {
+    "placeholders": {
+      "sum": {
+        "type": "String"
+      }
+    }
+  },
+  "recordSumOff": "The items add up to {sum}; the receipt says {target}.",
+  "@recordSumOff": {
+    "placeholders": {
+      "sum": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "recordNotFoundMark": "Not found on the receipt",
+  "recordTotal": "Total",
+  "recordShopEnter": "Shop: tap to enter",
+  "recordTotalEnter": "Total: tap to enter",
+  "recordDateEnter": "Date: tap to enter",
+  "recordSplitChip": "{count, plural, other{Split: {count} categories}}",
+  "@recordSplitChip": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "recordSplitSaved": "{count, plural, other{Saved as {count} entries, one per category}}",
+  "@recordSplitSaved": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "recordUnmatched": "Not matched to an item",
+  "recordUnmatchedNote": "Counted under {category}",
+  "@recordUnmatchedNote": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "recordMore": "More",
+  "recordClose": "Close",
+  "recordDiscardScan": "Discard this scan",
+  "recordRetakePhoto": "Retake photo",
+  "recordRegistration": "Registration no.",
+  "recordTaxNone": "No tax lines were read.",
+  "recordWholeReceipt": "Whole receipt",
+  "recordDate": "Date",
+  "recordItemOf": "Item {n} of {count}",
+  "@recordItemOf": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "recordPrevious": "Previous check",
+  "recordNext": "Next check",
+  "recordPrice": "Price (¥)",
+  "recordCalendar": "Calendar",
+  "recordOtherDate": "Another date",
+  "recordDateQuestion": "Which is the purchase date?",
+  "recordDatePrinted": "printed as “{text}”",
+  "@recordDatePrinted": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "recordDateOtherReading": "as the other reading sees it",
+  "recordDateNow": "as filled in now",
+  "recordChoiceFixes": "{amount}: then the {count} items add up to {target}",
+  "@recordChoiceFixes": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "recordChoiceOver": "{amount}: as read; the items would be {diff} over",
+  "@recordChoiceOver": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "diff": {
+        "type": "String"
+      }
+    }
+  },
+  "recordChoiceUnder": "{amount}: as read; the items would be {diff} under",
+  "@recordChoiceUnder": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "diff": {
+        "type": "String"
+      }
+    }
+  },
+  "recordChoiceRemove": "Remove this item: then the items add up to {target}",
+  "@recordChoiceRemove": {
+    "placeholders": {
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "recordOrTypeIt": "Or type it:",
+  "recordEntryActions": "Entry",
+  "recordRateNone": "None",
+  "@recordRateNone": {
+    "description": "An item's tax rate choice: no consumption tax."
+  },
+  "recordCheckedOthers": "{count, plural, =1{1 other check passed ✓} other{{count} other checks passed ✓}}",
+  "checkLineItems": "Items add up",
+  "checkLineItemsNo": "Items do not add up",
+  "checkLineTax": "Tax is right",
+  "checkLineTaxNo": "Tax does not fit the rates",
+  "checkLineTotal": "Total is right",
+  "checkLineTotalNo": "Total does not add up",
+  "checkLineDate": "Date was read",
+  "checkLineDateNo": "Date needs a look",
+  "checkLineRegistration": "Registration number was read",
+  "checkLineRegistrationNo": "Registration number looks wrong",
+  "@recordCheckedOthers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "checkLinePricesOnLines": "Every price is on its item's line",
+  "checkLinePricesSome": "{n} of {total} prices are on their item's line",
+  "@checkLinePricesSome": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "checkLineReaderAgrees": "A second reading agrees",
+  "checkLineReaderDiffers": "{n, plural, =1{A second reading differs on 1 value} other{A second reading differs on {n} values}}",
+  "@checkLineReaderDiffers": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "checkLineDates": "{n} dates are printed; the purchase date was taken",
+  "@checkLineDates": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "resultTitle": "Receipt",
+  "resultShop": "Shop",
+  "resultDate": "Date",
+  "resultTotal": "Total",
+  "resultItems": "Items",
+  "resultNoItems": "No items were read.",
+  "resultAdjustments": "Discounts and adjustments",
+  "resultNotRead": "Not read",
+  "resultLooksGood": "Looks good",
+  "resultLooksGoodBody": "The amounts on this receipt add up.",
+  "resultPleaseCheck": "Please check",
+  "resultPleaseCheckBody": "A few points on this receipt need a check:",
+  "resultCouldNotRead": "This receipt could not be read.",
+  "resultCorrect": "Correct / save",
+  "resultSaveAsIs": "Save as is",
+  "resultDeveloper": "Developer details",
+  "resultRawJson": "Raw result JSON",
+  "resultBeforeBookStart": "This date is before the book's start ({date}): it will not appear in the summaries.",
+  "@resultBeforeBookStart": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "resultCheckSchemaValid": "The receipt could not be read in the expected form.",
+  "resultCheckItemsSumToSubtotals": "The items do not add up to the subtotal/total.",
+  "resultCheckTaxConsistent": "The tax amounts do not match the 8% / 10% rates.",
+  "resultCheckPartsSumToTotal": "The subtotals, tax and discounts do not add up to the total.",
+  "resultCheckDatePlausible": "The date looks wrong (in the future, or too old).",
+  "resultCheckRegistrationFormat": "The invoice registration number is not T + 13 digits.",
+  "resultCheckItemsPlausible": "The items look wrong (none found, or a quantity line was read as an item).",
+  "resultCheckValuesPrinted": "Some amounts (total, subtotals, tax or discounts) are not printed on the receipt.",
+  "resultCheckAdjustmentsValid": "A discount or adjustment looks wrong.",
+  "resultCheckTaxNullAllowed": "A tax amount printed on the receipt was not read.",
+  "resultCheckNoReviewReason": "The receipt has a tax layout that a person should look at.",
+  "resultCheckValuesOnLines": "The total or tax amounts were not found on their lines of the receipt.",
+  "resultCheckOther": "A check did not pass ({name}).",
+  "@resultCheckOther": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "resultReviewNonTaxable": "It contains non-taxable items.",
+  "resultReviewMixed": "It mixes tax-included and tax-excluded prices.",
+  "resultReasonInvalidJson": "The answer of the reader could not be understood.",
+  "resultReasonNotAnObject": "The answer of the reader was not a receipt.",
+  "resultReasonDateFlagged": "The date could not be read with certainty.",
+  "resultHistoryNote": "Read in an earlier session. Shown as it was read; it is not read or saved again here.",
+  "resultSaved": "Saved in the book",
+  "resultSavedBody": "You saved this receipt. To change it, open it in the Book.",
+  "reviewTitle": "Review",
+  "reviewLooksRight": "Looks right",
+  "reviewPleaseCheck": "Please check: {what}",
+  "@reviewPleaseCheck": {
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewTotalMissing": "The total could not be read.",
+  "reviewDateMissing": "The date could not be read.",
+  "reviewShopMissing": "The shop name could not be read.",
+  "reviewDetails": "Details",
+  "reviewTax": "Tax",
+  "reviewTaxOnly": "{rate}% tax {tax}",
+  "@reviewTaxOnly": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      },
+      "tax": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewTaxLine": "{rate}%: {subtotal} (tax {tax})",
+  "@reviewTaxLine": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      },
+      "subtotal": {
+        "type": "String"
+      },
+      "tax": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewRetake": "Retake",
+  "reviewNotSavedTitle": "Not saved",
+  "reviewNotSavedBody": "Nothing was added to the book.",
+  "notReceiptTitle": "This does not look like a receipt",
+  "notReceiptBody": "It was not read: {why}. Take the photo again, or enter the purchase by hand.",
+  "@notReceiptBody": {
+    "placeholders": {
+      "why": {
+        "type": "String"
+      }
+    }
+  },
+  "notReceiptTooFewLines": "almost no text was found",
+  "notReceiptNoAmount": "no amounts were found",
+  "notReceiptNoTotal": "no total was found",
+  "notReceiptManual": "Enter manually",
+  "notReceiptNoBook": "The household book is not open.",
+  "reviewSplitTitle": "Split by category",
+  "reviewSplitNote": "Saved as one row per category. The largest part is the main category.",
+  "reviewItemCategory": "Category of this item",
+  "reviewSuggested": "Suggested",
+  "reviewSplitUnallocated": "{amount} not matched to items, counted under {category}",
+  "@reviewSplitUnallocated": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewSplitRefused": "This receipt cannot be split by category, so it is saved as one row in the main category.",
+  "reviewRuleOffer": "Always file '{item}' as {category}?",
+  "@reviewRuleOffer": {
+    "placeholders": {
+      "item": {
+        "type": "String"
+      },
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewRuleTitle": "Next time",
+  "reviewRuleOnlyAt": "Only at {shop}",
+  "@reviewRuleOnlyAt": {
+    "placeholders": {
+      "shop": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewRulePast": "{count, plural, =1{Also change 1 past purchase} other{Also change {count} past purchases}}",
+  "@reviewRulePast": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewRulePastHint": "Off: only new receipts follow the rule.",
+  "reviewRulePastNone": "No past purchases would change.",
+  "reviewRuleProblem": "This rule cannot be added: {problem}",
+  "@reviewRuleProblem": {
+    "placeholders": {
+      "problem": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewRuleNeedsCategory": "this category is not in the book",
+  "reviewRuleConfirm": "Confirm",
+  "reviewRuleSaved": "From now on '{item}' is filed as {category}.",
+  "@reviewRuleSaved": {
+    "placeholders": {
+      "item": {
+        "type": "String"
+      },
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewRuleSavedPast": "{count, plural, =1{Rule added; 1 past purchase changed.} other{Rule added; {count} past purchases changed.}}",
+  "@reviewRuleSavedPast": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewRuleFailed": "The rule was not added: {error}",
+  "@reviewRuleFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewSplitRateAssumed": "{item}: tax rate not printed, {rate}% assumed (the receipt's only rate)",
+  "@reviewSplitRateAssumed": {
+    "placeholders": {
+      "item": {
+        "type": "String"
+      },
+      "rate": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewSplitRateUnknown": "Tax rate not read for {items}: split by amount",
+  "@reviewSplitRateUnknown": {
+    "placeholders": {
+      "items": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewDateWeekday": "The printed weekday does not match this date.",
+  "reviewDateAfterScan": "This date is after the day the photo was taken.",
+  "reviewDateTooOld": "This date is more than {days} days before the photo.",
+  "@reviewDateTooOld": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewDateEngines": "Read two ways: the dates differ.",
+  "reviewDateAmbiguous": "The date can be read in more than one way.",
+  "reviewDateConflict": "The receipt shows different dates.",
+  "reviewDateNone": "No date was found on the receipt.",
+  "reviewDateNoYear": "The year is not printed on the receipt.",
+  "reviewUseDate": "Use {date}",
+  "@reviewUseDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewSuspectQtyToken": "Looks like a quantity mark, not a price.",
+  "reviewSuspectAltQuantity": "Read two ways: here it may be a quantity mark, not a price.",
+  "reviewSuspectAltDifferent": "Read two ways: the digits here differ.",
+  "reviewSuspectNoPriceFormat": "Printed without ¥ or a comma, unlike the other prices.",
+  "reviewSuspectReused": "This price is printed {printed, plural, =1{once} other{{printed} times}} but used {used} times.",
+  "@reviewSuspectReused": {
+    "placeholders": {
+      "printed": {
+        "type": "int"
+      },
+      "used": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewSuspectNotPrinted": "Not found on the receipt.",
+  "reviewSuspectSummaryLine": "Looks like a subtotal, total, tax, discount or payment line, not an item.",
+  "reviewSuspectFixesSum": "Without it, the items add up to the printed figure.",
+  "reviewSuspectOther": "Marked by the check ({code}).",
+  "@reviewSuspectOther": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewRemoveMarked": "{count, plural, =1{Remove 1 marked item…} other{Remove {count} marked items…}}",
+  "@reviewRemoveMarked": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewRemoveMarkedTitle": "Remove these items?",
+  "reviewRemoveMarkedBody": "The total stays as printed. You can undo this.",
+  "reviewRemoveMarkedSum": "Items add up to {before} → {after}",
+  "@reviewRemoveMarkedSum": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewRemoveMarkedTotal": "Printed total: {amount}",
+  "@reviewRemoveMarkedTotal": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewRemoveMarkedSubtotal": "Printed subtotal: {amount}",
+  "@reviewRemoveMarkedSubtotal": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewRemoveMarkedConfirm": "{count, plural, =1{Remove 1 item} other{Remove {count} items}}",
+  "@reviewRemoveMarkedConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewItemsRemoved": "{count, plural, =1{1 item removed.} other{{count} items removed.}}",
+  "@reviewItemsRemoved": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewItemsUndo": "Undo",
+  "reviewShowOnReceipt": "Show on receipt",
+  "reviewSourceTitle": "Where this item was read",
+  "reviewSourcePrice": "Price",
+  "reviewSourceName": "Name",
+  "reviewSourceNoPhoto": "The photo is not kept on this phone. The lines read:",
+  "reviewSourceLine": "{label}: {text}",
+  "@reviewSourceLine": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewSourceClose": "Close",
+  "reviewItemDelete": "Remove this item",
+  "ruleLeftAsFiled": "{count, plural, =1{1 purchase you filed yourself was left as it is.} other{{count} purchases you filed yourself were left as they are.}}",
+  "@ruleLeftAsFiled": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ruleLeftImported": "{count, plural, =1{1 imported purchase was left as it is.} other{{count} imported purchases were left as they are.}}",
+  "@ruleLeftImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ruleLeftMigrated": "{count, plural, =1{1 purchase from before the book update was left as it is.} other{{count} purchases from before the book update were left as they are.}}",
+  "@ruleLeftMigrated": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ruleLeftOther": "{count, plural, =1{1 other purchase was left as it is.} other{{count} other purchases were left as they are.}}",
+  "@ruleLeftOther": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ruleStaysUser": "{count, plural, =1{1 purchase you filed yourself stays as it is.} other{{count} purchases you filed yourself stay as they are.}}",
+  "@ruleStaysUser": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ruleStaysImported": "{count, plural, =1{1 imported purchase stays as it is.} other{{count} imported purchases stay as they are.}}",
+  "@ruleStaysImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ruleStaysMigrated": "{count, plural, =1{1 purchase from before the book update stays as it is.} other{{count} purchases from before the book update stay as they are.}}",
+  "@ruleStaysMigrated": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ruleStaysSplit": "{count, plural, =1{1 receipt split across categories stays as it is.} other{{count} receipts split across categories stay as they are.}}",
+  "@ruleStaysSplit": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ruleLeftSplit": "{count, plural, =1{1 receipt split across categories was left as it is.} other{{count} receipts split across categories were left as they are.}}",
+  "@ruleLeftSplit": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanTitle": "Scan receipts",
+  "scanChoosePhotos": "Choose photos",
+  "scanTakePhoto": "Take photo",
+  "scanTakeAnotherTitle": "Take another?",
+  "scanTakeAnotherBody": "{count, plural, =1{1 photo taken.} other{{count} photos taken.}} Take another photo, or read the receipts now.",
+  "@scanTakeAnotherBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanTakeAnotherYes": "Take another",
+  "scanTakeAnotherNo": "Read them now",
+  "scanStageQueued": "Waiting",
+  "scanStagePreparing": "Getting ready",
+  "scanStageReading": "OCR (1/3)",
+  "scanStageUnderstanding": "Reading (2/3)",
+  "scanStageChecking": "Checking (3/3)",
+  "scanStageAccept": "Looks right",
+  "scanStageAsk": "Please check",
+  "scanStageError": "Could not read",
+  "scanStageCancelled": "Cancelled",
+  "scanElapsed": "{seconds} s",
+  "@scanElapsed": {
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "scanCancel": "Cancel",
+  "scanProgress": "{done} of {total}",
+  "@scanProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "scanNotReadyOcr": "Text reading is not available.",
+  "scanNotReadyCore": "The receipt reader is not available.",
+  "scanModelMissing": "The model file is missing. See Settings.",
+  "scanModelFailed": "The model could not be loaded: {detail}",
+  "@scanModelFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "scanPickFailed": "Could not open the photos: {detail}",
+  "@scanPickFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "scanEmpty": "No receipts yet. Take a photo of a receipt, or choose photos you already have.",
+  "scanResults": "Receipts",
+  "scanUnknownShop": "Unknown shop",
+  "scanOpen": "Open",
+  "scanModelLoading": "Loading model…",
+  "scanOpenSettings": "Open Settings",
+  "scanInterruptedTitle": "Not finished — process again?",
+  "scanInterruptedBody": "{app} was closed while reading this receipt ({name}).",
+  "@scanInterruptedBody": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "scanProcessAgain": "Process",
+  "scanDismiss": "Dismiss",
+  "scanPausedNote": "Paused while the screen was off: slower",
+  "scanHistory": "Earlier receipts",
+  "scanHistoryProcessed": "Processed {date}",
+  "@scanHistoryProcessed": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "scanStageNotReceipt": "Not a receipt",
+  "scanRetry": "Process again",
+  "scanDiscardItem": "Discard",
+  "scanProcessing": "Processing ({count})",
+  "@scanProcessing": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanToReview": "To review ({count})",
+  "@scanToReview": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanQueuedNote": "You can keep taking photos; they are read one after another.",
+  "scanWaitingForChat": "Waiting for chat to finish…",
+  "scanApproveGreen": "Approve green ({count})",
+  "@scanApproveGreen": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanApproveAll": "Approve all ({count})",
+  "@scanApproveAll": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanApproveAllTitle": "Approve all?",
+  "scanApproveAllBody": "{count, plural, =1{1 of these has unchecked amounts.} other{{count} of these have unchecked amounts.}} They are saved as read.",
+  "@scanApproveAllBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanApproveConfirm": "Approve",
+  "scanApproveCancel": "Cancel",
+  "scanApprovedSaved": "{count} saved",
+  "@scanApprovedSaved": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanApproveUndo": "Undo",
+  "scanApproveUndone": "Not saved any more",
+  "scanCategory": "Category",
+  "scanApproveNoBook": "The household book is not open.",
+  "settingsTitle": "Settings",
+  "settingsModel": "Model",
+  "settingsModelPresent": "Model file found ({size})",
+  "@settingsModelPresent": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsModelMissing": "Model file missing",
+  "settingsModelWhere": "Copy {file} to:\n{path}",
+  "@settingsModelWhere": {
+    "placeholders": {
+      "file": {
+        "type": "String"
+      },
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsModelLoaded": "Loaded",
+  "settingsModelNotLoaded": "Not loaded",
+  "settingsModelLoading": "Loading…",
+  "settingsLoad": "Load model",
+  "settingsRecheck": "Check again",
+  "settingsLoadFailed": "Could not load the model: {detail}",
+  "@settingsLoadFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsData": "Data",
+  "settingsExport": "Save the data set as a file on this phone",
+  "settingsExported": "Saved on this phone: {path} ({size})",
+  "@settingsExported": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsFailed": "Failed: {detail}",
+  "@settingsFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsBookUnavailable": "The book is not open.",
+  "settingsResetBook": "Reset book",
+  "settingsResetBookTitle": "Reset book?",
+  "settingsResetBookBody": "The book could not be opened. Reset deletes book.sqlite (test data). Backups in book/ are kept.",
+  "settingsDeveloper": "Developer",
+  "settingsDeveloperSubtitle": "Show timings, memory and raw data",
+  "settingsDevSection": "Developer settings",
+  "settingsGpuMetal": "Use graphics chip (Metal)",
+  "settingsGpuGeneric": "GPU offload (ignored on this device)",
+  "settingsAppliesNextLoad": "Applies the next time the model is loaded.",
+  "settingsGpuLayers": "n_gpu_layers (advanced)",
+  "settingsThreads": "n_threads",
+  "settingsCtx": "n_ctx",
+  "settingsSave": "Save settings",
+  "settingsSaved": "Settings saved",
+  "settingsErrInteger": "Enter a whole number",
+  "settingsErrPositive": "Enter a positive whole number",
+  "settingsErrComposing": "Finish typing first",
+  "settingsFixFields": "Fix the marked fields",
+  "settingsMemory": "Memory",
+  "settingsLoadInfo": "Model load",
+  "settingsSha": "Model sha256",
+  "settingsCore": "Core",
+  "settingsOcr": "Text reading (OCR)",
+  "settingsBook": "Book",
+  "settingsMemoryWarnings": "Memory warnings",
+  "settingsAppearance": "Language and appearance",
+  "settingsLanguage": "Language",
+  "settingsSystem": "System",
+  "settingsLangJa": "日本語",
+  "settingsLangEn": "English",
+  "settingsTheme": "Theme",
+  "settingsThemeLight": "Light",
+  "settingsThemeDark": "Dark",
+  "settingsWorking": "Working…",
+  "settingsWipe": "Delete all receipts and data",
+  "settingsWipeBlocked": "Not available while a receipt is being read.",
+  "settingsWipeTitle": "Delete receipts and data?",
+  "settingsWipeWill": "This deletes:",
+  "settingsWipeFolders": "{count} receipt folders, including their images",
+  "@settingsWipeFolders": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsWipeStats": "stats.json (rebuilt empty)",
+  "settingsWipeBookRows": "The household book with {count} rows",
+  "@settingsWipeBookRows": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsWipeBookClosed": "The household book (not open)",
+  "settingsWipeBackups": "{count} book backups in book/",
+  "@settingsWipeBackups": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsWipeBookPhotos": "{count} receipt photos of the book",
+  "@settingsWipeBookPhotos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsWipeQueue": "{count} unfinished receipts",
+  "@settingsWipeQueue": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsWipeKeeps": "This stays: the model file, the saved prompt states (models/states) and settings.json.",
+  "settingsWipeDataset": "Receipt folders (data set)",
+  "settingsWipeBook": "Household book",
+  "settingsWipeExportFirst": "Save a copy first",
+  "settingsWipeExported": "Exported: {files}",
+  "@settingsWipeExported": {
+    "placeholders": {
+      "files": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsWipeContinue": "Delete…",
+  "settingsWipeConfirm": "Delete",
+  "settingsWipeConfirmHint": "Tap Delete to confirm. This cannot be undone.",
+  "settingsWipeDone": "Done: {count} receipts",
+  "@settingsWipeDone": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsExtractFormat": "Extract output format",
+  "settingsExtractFormatAuto": "Auto",
+  "settingsExtractFormatNow": "Auto: bare when an adapter is loaded, else fenced. Next receipt: {format}.",
+  "@settingsExtractFormatNow": {
+    "placeholders": {
+      "format": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsStaysOnPhone": "Stays on this iPhone. Nothing is uploaded.",
+  "settingsOcrJoinRows": "OCR: join lines by row (experimental)",
+  "settingsOcrJoinRowsSubtitle": "The lines of one OCR row go to the model as one line. Next receipt.",
+  "settingsPhotos": "Receipt photos",
+  "settingsKeepPhotos": "Keep receipt photos",
+  "settingsKeepPhotosOn": "The photo of each new scan stays on this phone.",
+  "settingsKeepPhotosOff": "New scans keep only the read text. Turning this off does not delete photos already kept; use Delete all photos below.",
+  "settingsPhotosUsed": "Photos on this phone: {count} ({size})",
+  "@settingsPhotosUsed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsDeletePhotos": "Delete all photos, keep the book",
+  "settingsDeletePhotosTitle": "Delete all {count} photos?",
+  "@settingsDeletePhotosTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsDeletePhotosBody": "{size} will be freed. The scans, the read text and the book stay; receipts are then shown as drawings of the read text. This cannot be undone.",
+  "@settingsDeletePhotosBody": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsDeletePhotosConfirm": "Delete photos",
+  "settingsDeletePhotosDone": "{count} photos deleted. The book is unchanged.",
+  "@settingsDeletePhotosDone": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsDeletePhotosNone": "No photos are kept on this phone.",
+  "settingsCategories": "Categories and budgets",
+  "settingsRules": "Rules",
+  "settingsRulesSubtitle": "\"Always file this as that\": see and delete your rules",
+  "rulesTitle": "Rules",
+  "rulesIntro": "New purchases are filed by these rules. Deleting a rule does not change purchases already in the book.",
+  "rulesKindItem": "Item rule",
+  "rulesKindShop": "Shop rule",
+  "rulesOnlyAt": "only at {shop}",
+  "@rulesOnlyAt": {
+    "placeholders": {
+      "shop": {
+        "type": "String"
+      }
+    }
+  },
+  "rulesEmpty": "No rules yet",
+  "rulesEmptyHint": "When you change an item's category on the review screen, the app asks whether to always file it that way. Your answers show up here.",
+  "rulesDelete": "Delete rule",
+  "rulesDeleteTitle": "Delete this rule?",
+  "rulesDeleteBody": "New purchases will no longer be filed by this rule. Purchases already in the book keep their category.",
+  "rulesDeleteConfirm": "Delete",
+  "rulesDeleted": "Rule deleted.",
+  "rulesDeleteFailed": "The rule could not be deleted.",
+  "rulesLoadFailed": "The rules could not be read.",
+  "settingsOfferItemRules": "Suggest a rule when I change an item's category",
+  "settingsOfferItemRulesSubtitle": "Off: only that receipt changes.",
+  "shellTabScan": "Scan",
+  "shellTabBook": "Book",
+  "shellTabSummary": "Summary",
+  "shellTabChat": "Chat",
+  "shellTabSettings": "Settings",
+  "shellOk": "OK",
+  "shellCancel": "Cancel",
+  "shellBookOldSchema": "Your book was from an older version; it was saved as {file} and a new book was started.",
+  "@shellBookOldSchema": {
+    "placeholders": {
+      "file": {
+        "type": "String"
+      }
+    }
+  },
+  "shellGpuFallback": "Graphics chip failed; using CPU",
+  "keyboardDone": "Done",
+  "keyboardHide": "Hide the keyboard",
+  "shellBookMigrated": "Your book was updated to the new format. A copy of the old one was kept on this phone.",
+  "shellBookUpdating": "Updating your book…",
+  "shellBookUpdatingHint": "This happens once after an app update. Book, Summary and Scan open when it is done.",
+  "shellBookUpdatingPercent": "{percent}% done",
+  "@shellBookUpdatingPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "shellBookUpdateFailed": "Your book could not be updated. It was kept as it was, and a copy from before the update is saved as {file}.",
+  "@shellBookUpdateFailed": {
+    "placeholders": {
+      "file": {
+        "type": "String"
+      }
+    }
+  },
+  "shellBookUpdateFailedNoCopy": "Your book could not be updated. It was kept as it was.",
+  "shellStorageFull": "Your phone is out of storage, so nothing was saved. Free up some space, then try again.",
+  "@shellStorageFull": {
+    "description": "Any write failed because the device storage is full (ENOSPC). Plain: nothing was changed."
+  },
+  "shellBookUpdatingStep": "Updating from version {from} to version {to}.",
+  "@shellBookUpdatingStep": {
+    "placeholders": {
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
+  },
+  "shellNewerBook": "This book was made by a newer version of the app. Update the app to open it. Your data is unchanged.",
+  "subscribeTitle": "Subscription",
+  "subscribeBenefit": "Unlocks the whole app: read receipts with the AI on your iPhone, keep and view your book, and use Chat (Experimental).",
+  "subscribeBenefitNoAi": "AI reading is not available on this iPhone. The subscription lets you keep and view your book, adding entries by hand.",
+  "subscribeKeepData": "Without a subscription, your data stays on this iPhone, and you can export it in Settings.",
+  "subscribePriceLine": "{price} every {period}",
+  "@subscribePriceLine": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      },
+      "period": {
+        "type": "String"
+      }
+    }
+  },
+  "subscribePeriodDay": "{count, plural, =1{day} other{{count} days}}",
+  "@subscribePeriodDay": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "subscribePeriodWeek": "{count, plural, =1{week} other{{count} weeks}}",
+  "@subscribePeriodWeek": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "subscribePeriodMonth": "{count, plural, =1{month} other{{count} months}}",
+  "@subscribePeriodMonth": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "subscribePeriodYear": "{count, plural, =1{year} other{{count} years}}",
+  "@subscribePeriodYear": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "subscribeRenewal": "Renews every {period} until you cancel. Cancel any time in Settings > [your name] > Subscriptions.",
+  "@subscribeRenewal": {
+    "placeholders": {
+      "period": {
+        "type": "String"
+      }
+    }
+  },
+  "subscribeButton": "Subscribe",
+  "subscribeRestore": "Restore purchases",
+  "subscribeTerms": "Terms of Use",
+  "subscribePrivacy": "Privacy Policy",
+  "subscribeEula": "License Agreement (EULA)",
+  "subscribeSettingsLink": "Settings and export",
+  "subscribeChecking": "Checking the subscription…",
+  "subscribeCouldNotCheck": "Could not check the subscription.",
+  "subscribeTryAgain": "Try again",
+  "subscribePending": "Waiting for approval.",
+  "subscribeNotAvailable": "The subscription is not available right now.",
+  "subscribeOffline": "Could not reach the App Store. Check your connection and try again.",
+  "subscribeFailed": "The purchase did not go through. Please try again.",
+  "subscribeRestoreNone": "No subscription was found for this Apple Account.",
+  "subscribeRestoreFailed": "Could not restore purchases. Please try again.",
+  "subscribeExpired": "Your subscription has ended. Your data is still on this iPhone.",
+  "subscribeRevoked": "Your subscription is no longer active. Your data is still on this iPhone.",
+  "subscribeBillingRetry": "Apple could not renew your subscription. Check your payment details in Settings > [your name] > Subscriptions.",
+  "subscribeActive": "Active",
+  "subscribeActiveGrace": "Active. Apple is retrying the payment.",
+  "subscribeInactive": "No active subscription",
+  "summaryTitle": "Summary",
+  "summaryKindMonth": "Month",
+  "summaryKindQuarter": "Quarter",
+  "summaryKindYtd": "YTD",
+  "summaryKindYear": "Year",
+  "summaryPeriodQuarter": "{year} Q{n}",
+  "@summaryPeriodQuarter": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "summaryPeriodYear": "{year}",
+  "@summaryPeriodYear": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "summaryPeriodYtd": "{year} year to date",
+  "@summaryPeriodYtd": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "summaryPrev": "Previous period",
+  "summaryNext": "Next period",
+  "summaryEmptyNoBook": "No book is open yet.",
+  "summaryNoData": "Nothing recorded in this period.",
+  "summaryLoadError": "Could not load the summary.",
+  "summaryRetry": "Try again",
+  "summaryLabelTotal": "Total",
+  "summaryLabelRefunds": "Refunds",
+  "summaryLabelPending": "Pending",
+  "summaryLabelRows": "Entries",
+  "summaryLabelShop": "Shop",
+  "summaryLabelAmount": "Amount",
+  "summaryLabelGroups": "Groups",
+  "summaryDonutOther": "Other",
+  "@summaryDonutOther": {
+    "description": "The donut slice and legend row that holds the smallest categories when there are more than the chart can colour apart."
+  },
+  "summaryBlockCategory": "By category",
+  "summaryBlockBudget": "Budget vs actual",
+  "summaryBlockPayment": "By payment method",
+  "summaryBlockSource": "By source",
+  "summaryBlockTrend": "Month by month",
+  "summaryBlockShops": "Top shops",
+  "summaryOverBy": "{amount} over",
+  "@summaryOverBy": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "summaryUnsupported": "This block is not supported: {type}",
+  "@summaryUnsupported": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "summaryMonthN": "{n}",
+  "@summaryMonthN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "summarySourceReceipt": "Receipt",
+  "summarySourceManual": "Manual",
+  "summarySourceImport": "Import",
+  "summarySourceFixed": "Fixed",
+  "summaryPagesLabel": "Summary pages",
+  "summaryPageBudget": "Budget",
+  "summaryPageFixed": "Fixed",
+  "summaryPagePayment": "Payment",
+  "summaryPageCharts": "Charts",
+  "summaryBlockVariable": "Variable costs",
+  "summaryLabelVariableTotal": "Total",
+  "summaryBlockSpending": "Spending total",
+  "summaryBlockFixed": "Fixed costs",
+  "summaryBlockForeign": "Fixed costs in other currencies",
+  "summaryLabelSubtotal": "Subtotal",
+  "summaryLabelCategory": "Category",
+  "summaryLabelBudget": "Budget",
+  "summaryLabelActual": "Actual",
+  "summaryLabelRemaining": "Remaining",
+  "summaryLabelItem": "Item",
+  "summaryLabelPaymentMethod": "Method",
+  "summaryNoFixed": "No fixed costs yet.",
+  "fixedAdd": "Add fixed cost",
+  "fixedManage": "Edit fixed costs",
+  "fixedListTitle": "Fixed costs",
+  "fixedNewTitle": "New fixed cost",
+  "fixedEditTitle": "Edit fixed cost",
+  "fixedLabel": "Name",
+  "fixedAmount": "Amount per month",
+  "fixedCurrency": "Currency",
+  "fixedDay": "Day of month",
+  "fixedCategory": "Category",
+  "fixedPayment": "Payment method",
+  "fixedFrom": "From",
+  "fixedTo": "Until",
+  "fixedHasEnd": "Ends in a set month",
+  "fixedSave": "Save",
+  "fixedCancel": "Cancel",
+  "fixedDelete": "Delete",
+  "fixedEdit": "Edit",
+  "fixedPrevMonth": "Previous month",
+  "fixedNextMonth": "Next month",
+  "fixedDeleteTitle": "Delete “{label}”?",
+  "@fixedDeleteTitle": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "fixedDeleteBody": "It is taken out of the budget of every month.",
+  "fixedInUse": "This fixed cost has entries in the book, so it cannot be deleted. Set an end month instead, or delete its entries first.",
+  "fixedOverlap": "This category also has a category budget, so this amount would be budgeted twice in the spending total. Use a category of its own for fixed costs.",
+  "fixedErrLabel": "Enter a name.",
+  "fixedErrAmount": "Enter an amount.",
+  "fixedErrDay": "Enter a day from 1 to 31.",
+  "fixedErrTo": "The end month cannot be before the start month.",
+  "fixedErrChoose": "Choose one.",
+  "fixedSaveError": "Could not save: {detail}",
+  "@fixedSaveError": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "fixedLoadError": "Could not load the fixed costs.",
+  "fixedRowSummary": "{amount} · day {day} · {from}–{to}",
+  "@fixedRowSummary": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "day": {
+        "type": "int"
+      },
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "fixedOpenEnded": "open-ended"
+}

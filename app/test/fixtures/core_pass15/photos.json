@@ -1,0 +1,36 @@
+{
+ "artifact_photo_off": {
+  "artifact_id": "rcpt-20261205T143200000-aaaa0001",
+  "image": "absent"
+ },
+ "artifact_after": "absent",
+ "artifact_photo_unknown": {
+  "rc": 2,
+  "error": {
+   "code": "not_found",
+   "message": "no artifact nope",
+   "status": 2
+  }
+ },
+ "orphans_none": {
+  "photos": []
+ },
+ "orphans_after_delete": {
+  "photos": [
+   {
+    "file_sha256": "bcd2692328aa328c9cc6b6a210d5fa0b2965f102e771ef9d4caafad7246fa2ad",
+    "artifacts": [
+     "rcpt-20261207T090000000-cccc0003"
+    ],
+    "since": "2026-12-13T11:00:00+09:00"
+   }
+  ]
+ },
+ "orphans_after_undo": {
+  "photos": []
+ },
+ "_build_id": {
+  "name": "pass15g",
+  "source_hash": "d41fa45e9b4a7af7"
+ }
+}

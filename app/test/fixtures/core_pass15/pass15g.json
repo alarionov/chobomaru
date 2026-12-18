@@ -1,0 +1,645 @@
+{
+ "settings": {
+  "book_start": "2026-01-01",
+  "classifier": "household",
+  "category_set": {
+   "id": "household-v1",
+   "categories": [
+    {
+     "id": "food",
+     "label": "食費",
+     "parent": null
+    },
+    {
+     "id": "pets",
+     "label": "ペット",
+     "parent": null
+    },
+    {
+     "id": "other",
+     "label": "その他",
+     "parent": null
+    }
+   ]
+  },
+  "deleted_categories": [
+   {
+    "id": "hobby",
+    "label": "趣味",
+    "reassigned_to": "other"
+   },
+   {
+    "id": "treats",
+    "label": "嗜好品",
+    "reassigned_to": "food"
+   },
+   {
+    "id": "dining_out",
+    "label": "外食費",
+    "reassigned_to": "food"
+   },
+   {
+    "id": "daily_goods",
+    "label": "日用雑貨",
+    "reassigned_to": "other"
+   }
+  ],
+  "payment_methods": [
+   {
+    "id": "cash",
+    "label": "現金",
+    "class": "cash"
+   },
+   {
+    "id": "card",
+    "label": "クレジットカード",
+    "class": "credit_card"
+   },
+   {
+    "id": "paypay",
+    "label": "PayPay",
+    "class": "qr"
+   }
+  ],
+  "rules": [
+   {
+    "rule_id": "u1",
+    "classifier": "household",
+    "conditions": {
+     "shop": "ペットショップわん"
+    },
+    "scope": null,
+    "action": {
+     "category": "pets"
+    },
+    "origin": "chat",
+    "created": "2026-12-13",
+    "explanation": "",
+    "active": true
+   }
+  ],
+  "budgets": [
+   {
+    "category": "food",
+    "monthly": 32000,
+    "from": "2026-10"
+   },
+   {
+    "category": "other",
+    "monthly": 4000,
+    "from": "2026-10"
+   }
+  ],
+  "fixed_items": [
+   {
+    "id": "fixed-g1",
+    "label": "ペット保険",
+    "category": "pets",
+    "payment_method": "card",
+    "account": "クレジットカード",
+    "day": 5,
+    "currency": "JPY",
+    "amount": 1500,
+    "from": "2026-11",
+    "to": null
+   }
+  ],
+  "fx_rates": {}
+ },
+ "dry_run": {
+  "event_id": "g15-import",
+  "outcome": "added",
+  "duplicate_of": null,
+  "lines": [
+   {
+    "line": 2,
+    "key": "g15-import/2",
+    "outcome": "added",
+    "duplicate_of": null
+   },
+   {
+    "line": 3,
+    "key": "g15-import/3",
+    "outcome": "added",
+    "duplicate_of": null
+   },
+   {
+    "line": 4,
+    "key": "g15-import/4",
+    "outcome": "added",
+    "duplicate_of": null
+   }
+  ],
+  "decisions_needed": [],
+  "settings": {
+   "categories_added": [
+    "pets"
+   ],
+   "categories_deleted": [
+    {
+     "id": "daily_goods",
+     "reassigned_to": "other"
+    }
+   ],
+   "deletes_skipped": [
+    {
+     "id": "hobby",
+     "reason": "not_in_book"
+    },
+    {
+     "id": "treats",
+     "reason": "in_use",
+     "uses": [
+      "budgets"
+     ]
+    },
+    {
+     "id": "dining_out",
+     "reason": "in_use",
+     "uses": [
+      "rows",
+      "items"
+     ]
+    }
+   ],
+   "rows_refiled": 0,
+   "budgets_added": 1,
+   "budgets_replaced": 1,
+   "budgets_removed": 0,
+   "payment_methods_added": 1,
+   "fixed_items_added": 1,
+   "rules_added": 1
+  },
+  "dry_run": true,
+  "preview": {
+   "same_file_as": null,
+   "header_line": 1,
+   "columns": {
+    "date": "日付",
+    "category": "カテゴリ",
+    "amount": "金額",
+    "payment_method": "支払方法",
+    "claim": "請求",
+    "store": "店舗",
+    "note": "メモ"
+   },
+   "rows": [
+    {
+     "line": 2,
+     "status": "ok",
+     "reasons": [],
+     "values": {
+      "date": "2026-12-06",
+      "category": "ペット",
+      "amount": 980,
+      "payment_method": "現金",
+      "claim": false,
+      "store": "ペットショップ わん",
+      "note": ""
+     },
+     "category_id": "pets",
+     "payment_method_id": "cash",
+     "unmapped": {}
+    },
+    {
+     "line": 3,
+     "status": "ok",
+     "reasons": [],
+     "values": {
+      "date": "2026-12-06",
+      "category": "日用雑貨",
+      "amount": 330,
+      "payment_method": "現金",
+      "claim": false,
+      "store": "ドラッグストア",
+      "note": ""
+     },
+     "category_id": "other",
+     "payment_method_id": "cash",
+     "unmapped": {}
+    },
+    {
+     "line": 4,
+     "status": "ok",
+     "reasons": [],
+     "values": {
+      "date": "2026-12-06",
+      "category": "外食費",
+      "amount": 760,
+      "payment_method": "現金",
+      "claim": false,
+      "store": "定食屋",
+      "note": ""
+     },
+     "category_id": "dining_out",
+     "payment_method_id": "cash",
+     "unmapped": {}
+    }
+   ]
+  }
+ },
+ "import": {
+  "event_id": "g15-import",
+  "outcome": "added",
+  "duplicate_of": null,
+  "lines": [
+   {
+    "line": 2,
+    "key": "g15-import/2",
+    "outcome": "added",
+    "duplicate_of": null
+   },
+   {
+    "line": 3,
+    "key": "g15-import/3",
+    "outcome": "added",
+    "duplicate_of": null
+   },
+   {
+    "line": 4,
+    "key": "g15-import/4",
+    "outcome": "added",
+    "duplicate_of": null
+   }
+  ],
+  "decisions_needed": [],
+  "settings": {
+   "categories_added": [
+    "pets"
+   ],
+   "categories_deleted": [
+    {
+     "id": "daily_goods",
+     "reassigned_to": "other"
+    }
+   ],
+   "deletes_skipped": [
+    {
+     "id": "hobby",
+     "reason": "not_in_book"
+    },
+    {
+     "id": "treats",
+     "reason": "in_use",
+     "uses": [
+      "budgets"
+     ]
+    },
+    {
+     "id": "dining_out",
+     "reason": "in_use",
+     "uses": [
+      "rows",
+      "items"
+     ]
+    }
+   ],
+   "rows_refiled": 0,
+   "budgets_added": 1,
+   "budgets_replaced": 1,
+   "budgets_removed": 0,
+   "payment_methods_added": 1,
+   "fixed_items_added": 1,
+   "rules_added": 1
+  }
+ },
+ "dry_equals_real": true,
+ "categories_after": {
+  "category_set": "household-v1",
+  "classifier": "household",
+  "categories": [
+   {
+    "id": "food",
+    "label": "食費",
+    "parent": null
+   },
+   {
+    "id": "pets",
+    "label": "ペット",
+    "parent": null
+   },
+   {
+    "id": "treats",
+    "label": "嗜好品",
+    "parent": null
+   },
+   {
+    "id": "dining_out",
+    "label": "外食費",
+    "parent": null
+   },
+   {
+    "id": "other",
+    "label": "その他",
+    "parent": null
+   }
+  ],
+  "groups": [],
+  "deleted": [
+   {
+    "id": "daily_goods",
+    "label": "日用雑貨",
+    "reassigned_to": "other"
+   }
+  ]
+ },
+ "budgets_after": {
+  "budgets": [
+   {
+    "category": "food",
+    "monthly": 32000,
+    "from": "2026-10"
+   },
+   {
+    "category": "treats",
+    "monthly": 3000,
+    "from": "2026-11"
+   },
+   {
+    "category": "other",
+    "monthly": 4000,
+    "from": "2026-10"
+   }
+  ]
+ },
+ "rows_after": [
+  {
+   "store": "ペットショップ わん",
+   "category": "pets",
+   "amount_jpy": 980,
+   "source": "import"
+  },
+  {
+   "store": "ドラッグストア",
+   "category": "other",
+   "amount_jpy": 330,
+   "source": "import"
+  },
+  {
+   "store": "定食屋",
+   "category": "dining_out",
+   "amount_jpy": 760,
+   "source": "import"
+  },
+  {
+   "store": "喫茶店",
+   "category": "dining_out",
+   "amount_jpy": 1200,
+   "source": "manual"
+  }
+ ],
+ "force_dry_run": {
+  "event_id": "g15-import",
+  "outcome": "added",
+  "duplicate_of": null,
+  "lines": [
+   {
+    "line": 2,
+    "key": "g15-import/2",
+    "outcome": "added",
+    "duplicate_of": null
+   },
+   {
+    "line": 3,
+    "key": "g15-import/3",
+    "outcome": "added",
+    "duplicate_of": null
+   },
+   {
+    "line": 4,
+    "key": "g15-import/4",
+    "outcome": "added",
+    "duplicate_of": null
+   }
+  ],
+  "decisions_needed": [],
+  "settings": {
+   "categories_added": [
+    "pets"
+   ],
+   "categories_deleted": [
+    {
+     "id": "treats",
+     "reassigned_to": "food"
+    },
+    {
+     "id": "dining_out",
+     "reassigned_to": "food"
+    },
+    {
+     "id": "daily_goods",
+     "reassigned_to": "other"
+    }
+   ],
+   "deletes_skipped": [
+    {
+     "id": "hobby",
+     "reason": "not_in_book"
+    }
+   ],
+   "rows_refiled": 1,
+   "budgets_added": 1,
+   "budgets_replaced": 1,
+   "budgets_removed": 1,
+   "payment_methods_added": 1,
+   "fixed_items_added": 1,
+   "rules_added": 1
+  },
+  "dry_run": true,
+  "preview": {
+   "same_file_as": null,
+   "header_line": 1,
+   "columns": {
+    "date": "日付",
+    "category": "カテゴリ",
+    "amount": "金額",
+    "payment_method": "支払方法",
+    "claim": "請求",
+    "store": "店舗",
+    "note": "メモ"
+   },
+   "rows": [
+    {
+     "line": 2,
+     "status": "ok",
+     "reasons": [],
+     "values": {
+      "date": "2026-12-06",
+      "category": "ペット",
+      "amount": 980,
+      "payment_method": "現金",
+      "claim": false,
+      "store": "ペットショップ わん",
+      "note": ""
+     },
+     "category_id": "pets",
+     "payment_method_id": "cash",
+     "unmapped": {}
+    },
+    {
+     "line": 3,
+     "status": "ok",
+     "reasons": [],
+     "values": {
+      "date": "2026-12-06",
+      "category": "日用雑貨",
+      "amount": 330,
+      "payment_method": "現金",
+      "claim": false,
+      "store": "ドラッグストア",
+      "note": ""
+     },
+     "category_id": "other",
+     "payment_method_id": "cash",
+     "unmapped": {}
+    },
+    {
+     "line": 4,
+     "status": "ok",
+     "reasons": [],
+     "values": {
+      "date": "2026-12-06",
+      "category": "外食費",
+      "amount": 760,
+      "payment_method": "現金",
+      "claim": false,
+      "store": "定食屋",
+      "note": ""
+     },
+     "category_id": "food",
+     "payment_method_id": "cash",
+     "unmapped": {}
+    }
+   ]
+  }
+ },
+ "fresh_dry_run": {
+  "event_id": "g15-import",
+  "outcome": "added",
+  "duplicate_of": null,
+  "lines": [
+   {
+    "line": 2,
+    "key": "g15-import/2",
+    "outcome": "added",
+    "duplicate_of": null
+   },
+   {
+    "line": 3,
+    "key": "g15-import/3",
+    "outcome": "added",
+    "duplicate_of": null
+   },
+   {
+    "line": 4,
+    "key": "g15-import/4",
+    "outcome": "added",
+    "duplicate_of": null
+   }
+  ],
+  "decisions_needed": [],
+  "settings": {
+   "categories_added": [
+    "pets"
+   ],
+   "categories_deleted": [
+    {
+     "id": "treats",
+     "reassigned_to": "food"
+    },
+    {
+     "id": "dining_out",
+     "reassigned_to": "food"
+    },
+    {
+     "id": "daily_goods",
+     "reassigned_to": "other"
+    }
+   ],
+   "deletes_skipped": [
+    {
+     "id": "hobby",
+     "reason": "not_in_book"
+    }
+   ],
+   "rows_refiled": 0,
+   "budgets_added": 2,
+   "budgets_replaced": 0,
+   "budgets_removed": 0,
+   "payment_methods_added": 1,
+   "fixed_items_added": 1,
+   "rules_added": 1
+  },
+  "dry_run": true,
+  "preview": {
+   "same_file_as": null,
+   "header_line": 1,
+   "columns": {
+    "date": "日付",
+    "category": "カテゴリ",
+    "amount": "金額",
+    "payment_method": "支払方法",
+    "claim": "請求",
+    "store": "店舗",
+    "note": "メモ"
+   },
+   "rows": [
+    {
+     "line": 2,
+     "status": "ok",
+     "reasons": [],
+     "values": {
+      "date": "2026-12-06",
+      "category": "ペット",
+      "amount": 980,
+      "payment_method": "現金",
+      "claim": false,
+      "store": "ペットショップ わん",
+      "note": ""
+     },
+     "category_id": "pets",
+     "payment_method_id": "cash",
+     "unmapped": {}
+    },
+    {
+     "line": 3,
+     "status": "ok",
+     "reasons": [],
+     "values": {
+      "date": "2026-12-06",
+      "category": "日用雑貨",
+      "amount": 330,
+      "payment_method": "現金",
+      "claim": false,
+      "store": "ドラッグストア",
+      "note": ""
+     },
+     "category_id": "other",
+     "payment_method_id": "cash",
+     "unmapped": {}
+    },
+    {
+     "line": 4,
+     "status": "ok",
+     "reasons": [],
+     "values": {
+      "date": "2026-12-06",
+      "category": "外食費",
+      "amount": 760,
+      "payment_method": "現金",
+      "claim": false,
+      "store": "定食屋",
+      "note": ""
+     },
+     "category_id": "food",
+     "payment_method_id": "cash",
+     "unmapped": {}
+    }
+   ]
+  }
+ },
+ "_build_id": {
+  "name": "pass15g",
+  "source_hash": "d41fa45e9b4a7af7"
+ }
+}

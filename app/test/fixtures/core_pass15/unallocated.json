@@ -1,0 +1,362 @@
+{
+ "apply": {
+  "event_id": "rcpt-20261210T100000000-1111aaaa",
+  "outcome": "added",
+  "duplicate_of": null,
+  "decisions_needed": [],
+  "classification": {
+   "shop_type": null,
+   "shop_key": "テスト商店本町店",
+   "items": [
+    {
+     "index": 0,
+     "item_type": null,
+     "category": null,
+     "set": "ask",
+     "rule": null
+    },
+    {
+     "index": 1,
+     "item_type": null,
+     "category": null,
+     "set": "ask",
+     "rule": null
+    },
+    {
+     "index": 2,
+     "item_type": null,
+     "category": null,
+     "set": "ask",
+     "rule": null
+    }
+   ],
+   "amounts": {
+    "?": 1080
+   },
+   "decided": 0,
+   "item_total": 1080,
+   "dominant": null,
+   "label": "ask",
+   "label_rule": null,
+   "shop_level": {
+    "category": null,
+    "set": "ask",
+    "rule": null
+   },
+   "split": null,
+   "ask": {
+    "candidates": null,
+    "suggested": null
+   }
+  },
+  "allocation": {
+   "mode": "inclusive",
+   "parts": [
+    {
+     "category": "food",
+     "amount": 600,
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "category": "daily_goods",
+     "amount": 500,
+     "items": [
+      2
+     ]
+    }
+   ],
+   "main_category": "food",
+   "unallocated": 20,
+   "rate_unknown": [
+    0,
+    1,
+    2
+   ]
+  },
+  "rows": [
+   {
+    "row_id": "rcpt-20261210T100000000-1111aaaa-c1",
+    "category": "food",
+    "amount_jpy": 600
+   },
+   {
+    "row_id": "rcpt-20261210T100000000-1111aaaa-c2",
+    "category": "daily_goods",
+    "amount_jpy": 500
+   }
+  ]
+ },
+ "artifacts": [
+  {
+   "id": "rcpt-20261210T100000000-1111aaaa",
+   "kind": "receipt_photo",
+   "file_sha256": "22a88b9352ce1ea29a3274043a2dffd01182f927feb7d1b2f1ad0a8c6a2de802",
+   "image": "present",
+   "image_w": 600,
+   "image_h": 1200,
+   "orientation": 0,
+   "added_at": "2026-12-10T10:00:00+09:00",
+   "scan_date": "2026-12-10",
+   "purchase_date": "2026-12-10",
+   "time": "09:05",
+   "shop": "テスト商店 本町店",
+   "currency": "JPY",
+   "printed_total": 1100,
+   "tax_8": null,
+   "tax_10": null,
+   "main_category": "food",
+   "itemised": true,
+   "lines": [
+    {
+     "text": "テスト商店",
+     "box": [
+      10,
+      20,
+      300,
+      44
+     ],
+     "row": 0
+    },
+    {
+     "text": "2026年12月10日 9:05",
+     "box": [
+      10,
+      50,
+      300,
+      74
+     ],
+     "row": 1
+    },
+    {
+     "text": "牛乳 ¥300",
+     "box": [
+      10,
+      80,
+      300,
+      104
+     ],
+     "row": 2
+    },
+    {
+     "text": "食パン ¥280",
+     "box": [
+      10,
+      110,
+      300,
+      134
+     ],
+     "row": 3
+    },
+    {
+     "text": "洗剤 ¥500",
+     "box": [
+      10,
+      140,
+      300,
+      164
+     ],
+     "row": 4
+    },
+    {
+     "text": "合計 ¥1,100",
+     "box": [
+      10,
+      170,
+      300,
+      194
+     ],
+     "row": 5
+    },
+    {
+     "text": "カード番号 1234-5678-9012-3456",
+     "box": [
+      10,
+      200,
+      300,
+      224
+     ],
+     "row": 6
+    },
+    {
+     "text": "TEL 03-1234-5678",
+     "box": [
+      10,
+      230,
+      300,
+      254
+     ],
+     "row": 7
+    },
+    {
+     "text": "登録番号 T1234567890123",
+     "box": [
+      10,
+      260,
+      300,
+      284
+     ],
+     "row": 8
+    }
+   ],
+   "sources": {
+    "total": [
+     5
+    ],
+    "shop": [],
+    "date": [
+     1
+    ]
+   },
+   "items": [
+    {
+     "idx": 0,
+     "name": "牛乳",
+     "amount": 300,
+     "qty": null,
+     "tax_rate": null,
+     "category": "food",
+     "origin": "user",
+     "removed": null,
+     "price_lines": [
+      2
+     ],
+     "name_lines": [
+      2
+     ]
+    },
+    {
+     "idx": 1,
+     "name": "食パン",
+     "amount": 280,
+     "qty": null,
+     "tax_rate": null,
+     "category": "food",
+     "origin": "user",
+     "removed": null,
+     "price_lines": [
+      3
+     ],
+     "name_lines": [
+      3
+     ]
+    },
+    {
+     "idx": 2,
+     "name": "洗剤",
+     "amount": 500,
+     "qty": null,
+     "tax_rate": null,
+     "category": "daily_goods",
+     "origin": "user",
+     "removed": null,
+     "price_lines": [
+      4
+     ],
+     "name_lines": [
+      4
+     ]
+    }
+   ],
+   "adjustments": [
+    {
+     "idx": 0,
+     "label": "unallocated",
+     "amount": 20,
+     "tax_rate": null,
+     "item_idx": null,
+     "category": "food",
+     "kind": "unallocated"
+    }
+   ],
+   "rows": [
+    "rcpt-20261210T100000000-1111aaaa-c1",
+    "rcpt-20261210T100000000-1111aaaa-c2"
+   ],
+   "derived": [
+    {
+     "category": "food",
+     "amount": 600
+    },
+    {
+     "category": "daily_goods",
+     "amount": 500
+    }
+   ],
+   "allocation": "rule"
+  }
+ ],
+ "rows": [
+  {
+   "row_id": "rcpt-20261210T100000000-1111aaaa-c1",
+   "purchase_id": "rcpt-20261210T100000000-1111aaaa",
+   "date": "2026-12-10",
+   "category": "food",
+   "currency": "JPY",
+   "amount_original": 600,
+   "amount_jpy": 600,
+   "fx_rate": null,
+   "payment_method": "cash",
+   "payment_parts": null,
+   "store": "テスト商店 本町店",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [
+    {
+     "type": "same_purchase",
+     "row": "rcpt-20261210T100000000-1111aaaa-c2"
+    }
+   ],
+   "source": "receipt",
+   "event_id": "rcpt-20261210T100000000-1111aaaa",
+   "flag": null,
+   "state": "live",
+   "file_sha256": "22a88b9352ce1ea29a3274043a2dffd01182f927feb7d1b2f1ad0a8c6a2de802",
+   "artifact_id": "rcpt-20261210T100000000-1111aaaa"
+  },
+  {
+   "row_id": "rcpt-20261210T100000000-1111aaaa-c2",
+   "purchase_id": "rcpt-20261210T100000000-1111aaaa",
+   "date": "2026-12-10",
+   "category": "daily_goods",
+   "currency": "JPY",
+   "amount_original": 500,
+   "amount_jpy": 500,
+   "fx_rate": null,
+   "payment_method": "cash",
+   "payment_parts": null,
+   "store": "テスト商店 本町店",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [
+    {
+     "type": "same_purchase",
+     "row": "rcpt-20261210T100000000-1111aaaa-c1"
+    }
+   ],
+   "source": "receipt",
+   "event_id": "rcpt-20261210T100000000-1111aaaa",
+   "flag": null,
+   "state": "live",
+   "file_sha256": "22a88b9352ce1ea29a3274043a2dffd01182f927feb7d1b2f1ad0a8c6a2de802",
+   "artifact_id": "rcpt-20261210T100000000-1111aaaa"
+  }
+ ],
+ "orientation_bad": {
+  "rc": 2,
+  "error": {
+   "code": "invalid_input",
+   "message": "receipt.image.orientation must be 0, 90, 180 or 270",
+   "status": 2
+  }
+ },
+ "artifact_check": [],
+ "_build_id": {
+  "name": "pass15g",
+  "source_hash": "d41fa45e9b4a7af7"
+ }
+}

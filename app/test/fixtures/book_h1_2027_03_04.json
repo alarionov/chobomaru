@@ -1,0 +1,867 @@
+{
+ "category_set": {
+  "id": "household-v1",
+  "categories": [
+   {
+    "id": "food",
+    "label": "食費",
+    "parent": null
+   },
+   {
+    "id": "treats",
+    "label": "嗜好品",
+    "parent": null
+   },
+   {
+    "id": "dining_out",
+    "label": "外食費",
+    "parent": null
+   },
+   {
+    "id": "daily_goods",
+    "label": "日用雑貨",
+    "parent": null
+   },
+   {
+    "id": "hobbies",
+    "label": "趣味娯楽",
+    "parent": null
+   },
+   {
+    "id": "beauty",
+    "label": "美容理容",
+    "parent": null
+   },
+   {
+    "id": "clothing",
+    "label": "被服費",
+    "parent": null
+   },
+   {
+    "id": "leisure",
+    "label": "レジャー",
+    "parent": null
+   },
+   {
+    "id": "medical",
+    "label": "医療費",
+    "parent": null
+   },
+   {
+    "id": "social",
+    "label": "交際費",
+    "parent": null
+   },
+   {
+    "id": "transport",
+    "label": "交通費",
+    "parent": null
+   },
+   {
+    "id": "other",
+    "label": "その他",
+    "parent": null
+   },
+   {
+    "id": "children",
+    "label": "子供",
+    "parent": null
+   }
+  ]
+ },
+ "payment_methods": [
+  {
+   "id": "cash",
+   "class": "cash",
+   "label": "現金"
+  },
+  {
+   "id": "suica",
+   "class": "transit_ic",
+   "name": "Suica",
+   "label": "Suica"
+  },
+  {
+   "id": "paypay",
+   "class": "qr",
+   "name": "PayPay",
+   "label": "PayPay"
+  },
+  {
+   "id": "card-jcb",
+   "class": "credit_card",
+   "brand": "JCB",
+   "label": "JCBカード"
+  },
+  {
+   "id": "voucher",
+   "class": "voucher",
+   "label": "商品券"
+  }
+ ],
+ "ledger": [
+  {
+   "row_id": "e00643",
+   "purchase_id": "e00643",
+   "date": "2027-03-01",
+   "category": "social",
+   "currency": "JPY",
+   "amount_original": 5900,
+   "amount_jpy": 5900,
+   "fx_rate": null,
+   "payment_method": "cash",
+   "payment_parts": null,
+   "store": "会社 飲み会",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [],
+   "source": "manual",
+   "event_id": "e00643",
+   "flag": null
+  },
+  {
+   "row_id": "e00090",
+   "purchase_id": "e00090",
+   "date": "2027-03-02",
+   "category": "food",
+   "currency": "JPY",
+   "amount_original": 369,
+   "amount_jpy": 369,
+   "fx_rate": null,
+   "payment_method": "suica",
+   "payment_parts": null,
+   "store": "セブン-イレブン 浦和北口店",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [],
+   "source": "receipt",
+   "event_id": "e00090",
+   "flag": null
+  },
+  {
+   "row_id": "e00661",
+   "purchase_id": "e00661",
+   "date": "2027-03-25",
+   "category": "other",
+   "currency": "JPY",
+   "amount_original": 3278,
+   "amount_jpy": 3278,
+   "fx_rate": null,
+   "payment_method": "card-jcb",
+   "payment_parts": null,
+   "store": "スマホ代",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [],
+   "source": "fixed",
+   "event_id": "e00661",
+   "flag": null
+  },
+  {
+   "row_id": "e00091",
+   "purchase_id": "e00091",
+   "date": "2027-03-02",
+   "category": "hobbies",
+   "currency": "JPY",
+   "amount_original": 1187,
+   "amount_jpy": 1187,
+   "fx_rate": null,
+   "payment_method": "card-jcb",
+   "payment_parts": null,
+   "store": "パルコブックセンター新所沢 池袋東口本店",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [],
+   "source": "receipt",
+   "event_id": "e00091",
+   "flag": null
+  },
+  {
+   "row_id": "e00092",
+   "purchase_id": "e00092",
+   "date": "2027-03-05",
+   "category": "regular",
+   "currency": "JPY",
+   "amount_original": 178,
+   "amount_jpy": 178,
+   "fx_rate": null,
+   "payment_method": "suica",
+   "payment_parts": null,
+   "store": "セイコーマート北23条 高円寺北口店",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [],
+   "source": "receipt",
+   "event_id": "e00092",
+   "flag": null
+  },
+  {
+   "row_id": "e00093",
+   "purchase_id": "e00093",
+   "date": "2027-03-05",
+   "category": "regular",
+   "currency": "JPY",
+   "amount_original": 118,
+   "amount_jpy": 118,
+   "fx_rate": null,
+   "payment_method": "paypay",
+   "payment_parts": null,
+   "store": "セイコーマート北23条 高円寺北口店",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [],
+   "source": "receipt",
+   "event_id": "e00093",
+   "flag": null
+  },
+  {
+   "row_id": "e00094",
+   "purchase_id": "e00094",
+   "date": "2027-03-05",
+   "category": "dining_out",
+   "currency": "JPY",
+   "amount_original": 2142,
+   "amount_jpy": 2142,
+   "fx_rate": null,
+   "payment_method": "card-jcb",
+   "payment_parts": null,
+   "store": "MOS 浦和東店",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [],
+   "source": "receipt",
+   "event_id": "e00094",
+   "flag": null
+  },
+  {
+   "row_id": "e00095",
+   "purchase_id": "e00095",
+   "date": "2027-03-05",
+   "category": "dining_out",
+   "currency": "JPY",
+   "amount_original": 904,
+   "amount_jpy": 904,
+   "fx_rate": null,
+   "payment_method": "card-jcb",
+   "payment_parts": null,
+   "store": "GRANDUO 中野南口店",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [],
+   "source": "receipt",
+   "event_id": "e00095",
+   "flag": null
+  },
+  {
+   "row_id": "e00096",
+   "purchase_id": "e00096",
+   "date": "2027-03-05",
+   "category": "food",
+   "currency": "JPY",
+   "amount_original": 742,
+   "amount_jpy": 742,
+   "fx_rate": null,
+   "payment_method": "cash",
+   "payment_parts": null,
+   "store": "newstyle 立川駅前店",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [],
+   "source": "receipt",
+   "event_id": "e00096",
+   "flag": null
+  },
+  {
+   "row_id": "e00097",
+   "purchase_id": "e00097",
+   "date": "2027-03-06",
+   "category": "regular",
+   "currency": "JPY",
+   "amount_original": 233,
+   "amount_jpy": 233,
+   "fx_rate": null,
+   "payment_method": "suica",
+   "payment_parts": null,
+   "store": "セイコーマート北23条 高円寺北口店",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [],
+   "source": "receipt",
+   "event_id": "e00097",
+   "flag": null
+  },
+  {
+   "row_id": "e00098",
+   "purchase_id": "e00098",
+   "date": "2027-03-07",
+   "category": "daily_goods",
+   "currency": "JPY",
+   "amount_original": 83,
+   "amount_jpy": 83,
+   "fx_rate": null,
+   "payment_method": "paypay",
+   "payment_parts": null,
+   "store": "コクミン 練馬東店",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [],
+   "source": "receipt",
+   "event_id": "e00098",
+   "flag": null
+  },
+  {
+   "row_id": "e00099",
+   "purchase_id": "e00099",
+   "date": "2027-03-09",
+   "category": "dining_out",
+   "currency": "JPY",
+   "amount_original": 898,
+   "amount_jpy": 898,
+   "fx_rate": null,
+   "payment_method": "card-jcb",
+   "payment_parts": null,
+   "store": "MOS 浦和東店",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [],
+   "source": "receipt",
+   "event_id": "e00099",
+   "flag": null
+  },
+  {
+   "row_id": "e00689-2",
+   "purchase_id": "e00689-2",
+   "date": "2027-04-01",
+   "category": "daily_goods",
+   "currency": "JPY",
+   "amount_original": 710,
+   "amount_jpy": 710,
+   "fx_rate": null,
+   "payment_method": "cash",
+   "payment_parts": null,
+   "store": "日用雑貨の店2",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [],
+   "source": "import",
+   "event_id": "e00689/2",
+   "flag": null
+  },
+  {
+   "row_id": "e00133",
+   "purchase_id": "e00133",
+   "date": "2027-04-02",
+   "category": "food",
+   "currency": "JPY",
+   "amount_original": 1610,
+   "amount_jpy": 1610,
+   "fx_rate": null,
+   "payment_method": "suica",
+   "payment_parts": null,
+   "store": "セブン-イレブン 浦和北口店",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [],
+   "source": "receipt",
+   "event_id": "e00133",
+   "flag": null
+  },
+  {
+   "row_id": "e00647",
+   "purchase_id": "e00647",
+   "date": "2027-04-03",
+   "category": "social",
+   "currency": "JPY",
+   "amount_original": 4900,
+   "amount_jpy": 4900,
+   "fx_rate": null,
+   "payment_method": "cash",
+   "payment_parts": null,
+   "store": "会社 飲み会",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [],
+   "source": "manual",
+   "event_id": "e00647",
+   "flag": null
+  },
+  {
+   "row_id": "e00662",
+   "purchase_id": "e00662",
+   "date": "2027-04-25",
+   "category": "other",
+   "currency": "JPY",
+   "amount_original": 3278,
+   "amount_jpy": 3278,
+   "fx_rate": null,
+   "payment_method": "card-jcb",
+   "payment_parts": null,
+   "store": "スマホ代",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [],
+   "source": "fixed",
+   "event_id": "e00662",
+   "flag": null
+  },
+  {
+   "row_id": "e00134",
+   "purchase_id": "e00134",
+   "date": "2027-04-02",
+   "category": "dining_out",
+   "currency": "JPY",
+   "amount_original": 2816,
+   "amount_jpy": 2816,
+   "fx_rate": null,
+   "payment_method": "paypay",
+   "payment_parts": null,
+   "store": "MOS 浦和東店",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [],
+   "source": "receipt",
+   "event_id": "e00134",
+   "flag": null
+  },
+  {
+   "row_id": "e00135",
+   "purchase_id": "e00135",
+   "date": "2027-04-03",
+   "category": "food",
+   "currency": "JPY",
+   "amount_original": 1114,
+   "amount_jpy": 1114,
+   "fx_rate": null,
+   "payment_method": "paypay",
+   "payment_parts": null,
+   "store": "セブン-イレブン 浦和北口店",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [],
+   "source": "receipt",
+   "event_id": "e00135",
+   "flag": null
+  },
+  {
+   "row_id": "e00136",
+   "purchase_id": "e00136",
+   "date": "2027-04-03",
+   "category": "food",
+   "currency": "JPY",
+   "amount_original": 930,
+   "amount_jpy": 930,
+   "fx_rate": null,
+   "payment_method": "suica",
+   "payment_parts": null,
+   "store": "MINISTOP 浦和本店",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [],
+   "source": "receipt",
+   "event_id": "e00136",
+   "flag": null
+  },
+  {
+   "row_id": "e00137",
+   "purchase_id": "e00137",
+   "date": "2027-04-04",
+   "category": "regular",
+   "currency": "JPY",
+   "amount_original": 635,
+   "amount_jpy": 635,
+   "fx_rate": null,
+   "payment_method": "paypay",
+   "payment_parts": null,
+   "store": "セイコーマート北23条 高円寺北口店",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [],
+   "source": "receipt",
+   "event_id": "e00137",
+   "flag": null
+  },
+  {
+   "row_id": "e00138-1",
+   "purchase_id": "e00138",
+   "date": "2027-04-04",
+   "category": "treats",
+   "currency": "JPY",
+   "amount_original": 704,
+   "amount_jpy": 704,
+   "fx_rate": null,
+   "payment_method": "suica",
+   "payment_parts": null,
+   "store": "カフェドクリエ 浦和南口店",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [
+    {
+     "type": "same_purchase",
+     "row": "e00138-2"
+    }
+   ],
+   "source": "receipt",
+   "event_id": "e00138",
+   "flag": null
+  },
+  {
+   "row_id": "e00138-2",
+   "purchase_id": "e00138",
+   "date": "2027-04-04",
+   "category": "other",
+   "currency": "JPY",
+   "amount_original": 676,
+   "amount_jpy": 676,
+   "fx_rate": null,
+   "payment_method": "suica",
+   "payment_parts": null,
+   "store": "カフェドクリエ 浦和南口店",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [
+    {
+     "type": "same_purchase",
+     "row": "e00138-1"
+    }
+   ],
+   "source": "receipt",
+   "event_id": "e00138",
+   "flag": null
+  },
+  {
+   "row_id": "e00139",
+   "purchase_id": "e00139",
+   "date": "2027-04-04",
+   "category": "clothing",
+   "currency": "JPY",
+   "amount_original": 915,
+   "amount_jpy": 915,
+   "fx_rate": null,
+   "payment_method": "card-jcb",
+   "payment_parts": null,
+   "store": "ユニクロ 浦和北口店",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [],
+   "source": "receipt",
+   "event_id": "e00139",
+   "flag": null
+  },
+  {
+   "row_id": "e00140",
+   "purchase_id": "e00140",
+   "date": "2027-04-05",
+   "category": "regular",
+   "currency": "JPY",
+   "amount_original": 829,
+   "amount_jpy": 829,
+   "fx_rate": null,
+   "payment_method": "cash",
+   "payment_parts": null,
+   "store": "セイコーマート北23条 高円寺北口店",
+   "claim": false,
+   "note": "",
+   "status": "posted",
+   "links": [],
+   "source": "receipt",
+   "event_id": "e00140",
+   "flag": null
+  }
+ ],
+ "periods": {
+  "2027-03": {
+   "kind": "month",
+   "start": "2027-03-01",
+   "end": "2027-03-31",
+   "total": 63965,
+   "refunds": 0,
+   "claim_total": 0,
+   "pending": {
+    "rows": 0,
+    "amount": 0
+   },
+   "by_category": {
+    "treats": {
+     "actual": 6644,
+     "budget": null,
+     "remaining": null,
+     "over": false
+    },
+    "dining_out": {
+     "actual": 28390,
+     "budget": 25000,
+     "remaining": -3390,
+     "over": true
+    },
+    "hobbies": {
+     "actual": 1187,
+     "budget": 8000,
+     "remaining": 6813,
+     "over": false
+    },
+    "clothing": {
+     "actual": 3422,
+     "budget": null,
+     "remaining": null,
+     "over": false
+    },
+    "social": {
+     "actual": 9720,
+     "budget": null,
+     "remaining": null,
+     "over": false
+    },
+    "other": {
+     "actual": 3278,
+     "budget": null,
+     "remaining": null,
+     "over": false
+    },
+    "food": {
+     "actual": 2568,
+     "budget": 30000,
+     "remaining": 27432,
+     "over": false
+    },
+    "daily_goods": {
+     "actual": 3332,
+     "budget": 5000,
+     "remaining": 1668,
+     "over": false
+    },
+    "regular": {
+     "actual": 5424,
+     "budget": null,
+     "remaining": null,
+     "over": false
+    }
+   },
+   "budget_total": 68000,
+   "budgeted_actual": 35477,
+   "over": false,
+   "over_categories": [
+    "dining_out"
+   ],
+   "by_payment_method": {
+    "cash": 16183,
+    "suica": 19565,
+    "paypay": 15349,
+    "card-jcb": 12868
+   },
+   "by_source": {
+    "receipt": 50967,
+    "manual": 9720,
+    "import": 0,
+    "fixed": 3278
+   },
+   "top_shops": [
+    {
+     "store": "mister 浦和東店",
+     "amount": 14976,
+     "rows": 5
+    },
+    {
+     "store": "会社 飲み会",
+     "amount": 9720,
+     "rows": 2
+    },
+    {
+     "store": "MOS 浦和東店",
+     "amount": 8014,
+     "rows": 4
+    },
+    {
+     "store": "GRANDUO 中野南口店",
+     "amount": 6572,
+     "rows": 5
+    },
+    {
+     "store": "セイコーマート北23条 高円寺北口店",
+     "amount": 5424,
+     "rows": 15
+    }
+   ],
+   "rows": 46,
+   "flagged": 0,
+   "deleted_duplicates": 0,
+   "rejected": 0,
+   "by_group": {
+    "living": {
+     "members": [
+      "living",
+      "food",
+      "daily_goods",
+      "regular"
+     ],
+     "actual": 11324,
+     "budget": 35000,
+     "remaining": 23676,
+     "over": false
+    }
+   },
+   "yoy": null
+  },
+  "2027-04": {
+   "kind": "month",
+   "start": "2027-04-01",
+   "end": "2027-04-30",
+   "total": 118874,
+   "refunds": 0,
+   "claim_total": 5490,
+   "pending": {
+    "rows": 0,
+    "amount": 0
+   },
+   "by_category": {
+    "treats": {
+     "actual": 7117,
+     "budget": null,
+     "remaining": null,
+     "over": false
+    },
+    "dining_out": {
+     "actual": 51798,
+     "budget": 25000,
+     "remaining": -26798,
+     "over": true
+    },
+    "hobbies": {
+     "actual": 9208,
+     "budget": 8000,
+     "remaining": -1208,
+     "over": true
+    },
+    "clothing": {
+     "actual": 2049,
+     "budget": null,
+     "remaining": null,
+     "over": false
+    },
+    "social": {
+     "actual": 4900,
+     "budget": null,
+     "remaining": null,
+     "over": false
+    },
+    "transport": {
+     "actual": 5490,
+     "budget": null,
+     "remaining": null,
+     "over": false
+    },
+    "other": {
+     "actual": 3954,
+     "budget": null,
+     "remaining": null,
+     "over": false
+    },
+    "food": {
+     "actual": 23430,
+     "budget": 30000,
+     "remaining": 6570,
+     "over": false
+    },
+    "daily_goods": {
+     "actual": 4689,
+     "budget": 5000,
+     "remaining": 311,
+     "over": false
+    },
+    "regular": {
+     "actual": 6239,
+     "budget": null,
+     "remaining": null,
+     "over": false
+    }
+   },
+   "budget_total": 68000,
+   "budgeted_actual": 89125,
+   "over": true,
+   "over_categories": [
+    "dining_out",
+    "hobbies"
+   ],
+   "by_payment_method": {
+    "cash": 23727,
+    "suica": 20400,
+    "paypay": 35988,
+    "card-jcb": 38759
+   },
+   "by_source": {
+    "receipt": 83820,
+    "manual": 14066,
+    "import": 10010,
+    "fixed": 10978
+   },
+   "top_shops": [
+    {
+     "store": "MOS 浦和東店",
+     "amount": 15765,
+     "rows": 6
+    },
+    {
+     "store": "mister 浦和東店",
+     "amount": 14393,
+     "rows": 7
+    },
+    {
+     "store": "カフェドクリエ 浦和南口店",
+     "amount": 12245,
+     "rows": 6
+    },
+    {
+     "store": "THECITY 武蔵小杉駅前店",
+     "amount": 8557,
+     "rows": 5
+    },
+    {
+     "store": "GRANDUO 中野南口店",
+     "amount": 7929,
+     "rows": 6
+    }
+   ],
+   "rows": 75,
+   "flagged": 2,
+   "deleted_duplicates": 1,
+   "rejected": 2,
+   "by_group": {
+    "living": {
+     "members": [
+      "living",
+      "food",
+      "daily_goods",
+      "regular"
+     ],
+     "actual": 34358,
+     "budget": 35000,
+     "remaining": 642,
+     "over": false
+    }
+   },
+   "yoy": null
+  }
+ }
+}

@@ -1,0 +1,168 @@
+{
+  "@@locale": "en",
+  "chatTitle": "Chat",
+  "chatEmpty": "Ask about your household book.\nFor example: “How much did I spend on food this month?”",
+  "chatInputHint": "Message",
+  "chatAnswerHint": "Answer the question",
+  "chatSend": "Send",
+  "chatStop": "Stop",
+  "chatThinking": "Thinking… {seconds} s",
+  "@chatThinking": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "chatWorking": "Working…",
+  "chatStopped": "Stopped.",
+  "chatConfirm": "Confirm",
+  "chatCancel": "Cancel",
+  "chatConfirmHint": "Nothing changes until you tap Confirm.",
+  "chatAwaitingConfirm": "Tap Confirm or Cancel on the card first.",
+  "chatStateDone": "Saved",
+  "chatStateLookedUp": "Looked up",
+  "chatStateApplying": "Saving…",
+  "chatStateDeclined": "Cancelled. Nothing was changed.",
+  "chatStateFailed": "Could not do this: {detail}",
+  "@chatStateFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "chatToolPeriod": "Look up totals",
+  "chatToolAppStatus": "Check the app status",
+  "chatFieldProcessing": "Being read",
+  "chatFieldWaitingReview": "Waiting for review",
+  "chatFieldSavedToday": "Saved today",
+  "chatToolManual": "Add a purchase",
+  "chatToolRuleAdd": "New category rule",
+  "chatToolRuleRemove": "Remove a category rule",
+  "chatToolOther": "Action: {name}",
+  "@chatToolOther": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "chatFieldPeriod": "Period",
+  "chatFieldTotal": "Total",
+  "chatFieldDate": "Date",
+  "chatFieldAmount": "Amount",
+  "chatFieldCategory": "Category",
+  "chatFieldStore": "Shop",
+  "chatFieldPayment": "Payment",
+  "chatFieldNote": "Note",
+  "chatFieldRule": "Rule",
+  "chatFieldWhy": "Why",
+  "chatFieldNewCategory": "New category",
+  "chatPeriodRange": "{from} – {to}",
+  "@chatPeriodRange": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "chatPastNone": "No past purchases change. The rule applies from now on.",
+  "chatPastApply": "{count, plural, =1{Also re-file 1 past purchase} other{Also re-file {count} past purchases}}",
+  "@chatPastApply": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatPastApplyHint": "Off: only new receipts follow the rule.",
+  "chatPayCash": "Cash",
+  "chatPayCard": "Credit card",
+  "chatPayQr": "QR payment",
+  "chatPayEmoney": "E-money",
+  "chatPossibleDuplicate": "This looks like a purchase that is already in the book. Check it in Book.",
+  "chatNotAvailable": "Chat is not available: {detail}",
+  "@chatNotAvailable": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNoEngine": "the model runtime is not running",
+  "chatModelError": "The model could not answer. Please try again.",
+  "chatParseError": "The model's reply could not be read. Please try rewording your message.",
+  "chatRawJson": "Raw JSON",
+  "chatDevStats": "{tokens} tokens · {tps} tok/s · prompt {prompt} · cached {cached} · state restored: {restored}",
+  "@chatDevStats": {
+    "placeholders": {
+      "tokens": {
+        "type": "int"
+      },
+      "tps": {
+        "type": "String"
+      },
+      "prompt": {
+        "type": "int"
+      },
+      "cached": {
+        "type": "int"
+      },
+      "restored": {
+        "type": "String"
+      }
+    }
+  },
+  "chatLoadingModel": "Loading model… {seconds} s",
+  "@chatLoadingModel": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "chatGettingReady": "Getting chat ready…",
+  "chatNoModel": "The model file is not on this device yet. See the Settings tab for where to put it.",
+  "chatDevProfile": "sampling {sample}% · decode {decode}%",
+  "@chatDevProfile": {
+    "placeholders": {
+      "sample": {
+        "type": "String"
+      },
+      "decode": {
+        "type": "String"
+      }
+    }
+  },
+  "chatTitleExperimental": "Chat (Experimental)",
+  "chatEmptyExperimental": "Experimental: ask about your household book, record a purchase or change how purchases are filed. The assistant can look up totals and propose changes; nothing is saved until you tap Confirm, and it can make mistakes.",
+  "chatStatusPending": "Not saved yet — confirm above",
+  "chatStatusSaved": "Saved",
+  "chatStatusCancelled": "Cancelled",
+  "chatStatusNotSaved": "Not saved",
+  "chatNeedDetail": "I need more detail: {detail}",
+  "@chatNeedDetail": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "chatProblemAmount": "the amount in yen",
+  "chatProblemCategory": "which category",
+  "chatProblemDate": "the date",
+  "chatProblemPeriod": "which period (e.g. this month)",
+  "chatProblemMonth": "which month",
+  "chatProblemYear": "which year",
+  "chatProblemCondition": "which items or shops this is about",
+  "chatProblemRuleOp": "whether to add or remove the rule",
+  "chatProblemPayment": "how you paid",
+  "chatProblemOther": "what you would like to do",
+  "chatListSeparator": ", ",
+  "chatPossibleDuplicateCounted": "Counted. It may repeat a purchase already in the book: Book > Find duplicates can tidy it.",
+  "chatFieldPast": "Past purchases"
+}

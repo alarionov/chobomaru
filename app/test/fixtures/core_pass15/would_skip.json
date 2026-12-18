@@ -1,0 +1,146 @@
+{
+ "propose": {
+  "op": "add",
+  "valid": true,
+  "problems": [],
+  "rule": {
+   "rule_id": "u1",
+   "classifier": "household",
+   "conditions": {
+    "shop": "パン屋こむぎ"
+   },
+   "scope": null,
+   "action": {
+    "category": "other"
+   },
+   "origin": "chat",
+   "created": "2026-12-13",
+   "explanation": ""
+  },
+  "explanation": "店「パン屋 こむぎ」 → その他（今後）",
+  "needs_category": null,
+  "would_change": [
+   {
+    "row_id": "rcpt-20261209T100000000-cdcd0008",
+    "from": "food",
+    "to": "other"
+   }
+  ],
+  "would_skip": {
+   "user": 1,
+   "import": 1,
+   "migrated": 0,
+   "split_receipts": 0
+  },
+  "would_skip_purchases": {
+   "user": 1,
+   "import": 1,
+   "migrated": 0,
+   "split_receipts": 0
+  },
+  "split_purchases": 0
+ },
+ "propose_include_user": {
+  "op": "add",
+  "valid": true,
+  "problems": [],
+  "rule": {
+   "rule_id": "u1",
+   "classifier": "household",
+   "conditions": {
+    "shop": "パン屋こむぎ"
+   },
+   "scope": null,
+   "action": {
+    "category": "other"
+   },
+   "origin": "chat",
+   "created": "2026-12-13",
+   "explanation": ""
+  },
+  "explanation": "店「パン屋 こむぎ」 → その他（今後）",
+  "needs_category": null,
+  "would_change": [
+   {
+    "row_id": "skip-import-3",
+    "from": "food",
+    "to": "other"
+   },
+   {
+    "row_id": "skip-manual",
+    "from": "food",
+    "to": "other"
+   },
+   {
+    "row_id": "rcpt-20261209T100000000-cdcd0008",
+    "from": "food",
+    "to": "other"
+   }
+  ],
+  "would_skip": {
+   "user": 0,
+   "import": 0,
+   "migrated": 0,
+   "split_receipts": 0
+  },
+  "would_skip_purchases": {
+   "user": 0,
+   "import": 0,
+   "migrated": 0,
+   "split_receipts": 0
+  },
+  "split_purchases": 0
+ },
+ "apply_to_past": {
+  "event_id": "skip-rule-2",
+  "outcome": "applied",
+  "would_change": [
+   {
+    "row_id": "rcpt-20261209T100000000-cdcd0008",
+    "from": "food",
+    "to": "other"
+   }
+  ],
+  "would_skip": {
+   "user": 1,
+   "import": 1,
+   "migrated": 0,
+   "split_receipts": 0
+  },
+  "would_skip_purchases": {
+   "user": 1,
+   "import": 1,
+   "migrated": 0,
+   "split_receipts": 0
+  },
+  "split_purchases": 0,
+  "skipped": {
+   "user": 1,
+   "migrated": 0,
+   "import": 1
+  },
+  "skipped_user": 1,
+  "decisions_needed": []
+ },
+ "rows_after": [
+  {
+   "row_id": "skip-import-3",
+   "category": "food",
+   "source": "import"
+  },
+  {
+   "row_id": "skip-manual",
+   "category": "food",
+   "source": "manual"
+  },
+  {
+   "row_id": "rcpt-20261209T100000000-cdcd0008",
+   "category": "other",
+   "source": "receipt"
+  }
+ ],
+ "_build_id": {
+  "name": "pass15g",
+  "source_hash": "d41fa45e9b4a7af7"
+ }
+}

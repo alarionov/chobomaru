@@ -1,0 +1,244 @@
+{
+  "@@locale": "en",
+  "settingsTitle": "Settings",
+  "settingsModel": "Model",
+  "settingsModelPresent": "Model file found ({size})",
+  "@settingsModelPresent": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsModelMissing": "Model file missing",
+  "settingsModelWhere": "Copy {file} to:\n{path}",
+  "@settingsModelWhere": {
+    "placeholders": {
+      "file": {
+        "type": "String"
+      },
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsModelLoaded": "Loaded",
+  "settingsModelNotLoaded": "Not loaded",
+  "settingsModelLoading": "Loading…",
+  "settingsLoad": "Load model",
+  "settingsRecheck": "Check again",
+  "settingsLoadFailed": "Could not load the model: {detail}",
+  "@settingsLoadFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsData": "Data",
+  "settingsExport": "Save the data set as a file on this phone",
+  "settingsExported": "Saved on this phone: {path} ({size})",
+  "@settingsExported": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsFailed": "Failed: {detail}",
+  "@settingsFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsBookUnavailable": "The book is not open.",
+  "settingsResetBook": "Reset book",
+  "settingsResetBookTitle": "Reset book?",
+  "settingsResetBookBody": "The book could not be opened. Reset deletes book.sqlite (test data). Backups in book/ are kept.",
+  "settingsDeveloper": "Developer",
+  "settingsDeveloperSubtitle": "Show timings, memory and raw data",
+  "settingsDevSection": "Developer settings",
+  "settingsGpuMetal": "Use graphics chip (Metal)",
+  "settingsGpuGeneric": "GPU offload (ignored on this device)",
+  "settingsAppliesNextLoad": "Applies the next time the model is loaded.",
+  "settingsGpuLayers": "n_gpu_layers (advanced)",
+  "settingsThreads": "n_threads",
+  "settingsCtx": "n_ctx",
+  "settingsSave": "Save settings",
+  "settingsSaved": "Settings saved",
+  "settingsErrInteger": "Enter a whole number",
+  "settingsErrPositive": "Enter a positive whole number",
+  "settingsErrComposing": "Finish typing first",
+  "settingsFixFields": "Fix the marked fields",
+  "settingsMemory": "Memory",
+  "settingsLoadInfo": "Model load",
+  "settingsSha": "Model sha256",
+  "settingsCore": "Core",
+  "settingsOcr": "Text reading (OCR)",
+  "settingsBook": "Book",
+  "settingsMemoryWarnings": "Memory warnings",
+  "settingsAppearance": "Language and appearance",
+  "settingsLanguage": "Language",
+  "settingsSystem": "System",
+  "settingsLangJa": "日本語",
+  "settingsLangEn": "English",
+  "settingsTheme": "Theme",
+  "settingsThemeLight": "Light",
+  "settingsThemeDark": "Dark",
+  "settingsWorking": "Working…",
+  "settingsWipe": "Delete all receipts and data",
+  "settingsWipeBlocked": "Not available while a receipt is being read.",
+  "settingsWipeTitle": "Delete receipts and data?",
+  "settingsWipeWill": "This deletes:",
+  "settingsWipeFolders": "{count} receipt folders, including their images",
+  "@settingsWipeFolders": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsWipeStats": "stats.json (rebuilt empty)",
+  "settingsWipeBookRows": "The household book with {count} rows",
+  "@settingsWipeBookRows": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsWipeBookClosed": "The household book (not open)",
+  "settingsWipeBackups": "{count} book backups in book/",
+  "@settingsWipeBackups": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsWipeBookPhotos": "{count} receipt photos of the book",
+  "@settingsWipeBookPhotos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsWipeQueue": "{count} unfinished receipts",
+  "@settingsWipeQueue": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsWipeKeeps": "This stays: the model file, the saved prompt states (models/states) and settings.json.",
+  "settingsWipeDataset": "Receipt folders (data set)",
+  "settingsWipeBook": "Household book",
+  "settingsWipeExportFirst": "Save a copy first",
+  "settingsWipeExported": "Exported: {files}",
+  "@settingsWipeExported": {
+    "placeholders": {
+      "files": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsWipeContinue": "Delete…",
+  "settingsWipeConfirm": "Delete",
+  "settingsWipeConfirmHint": "Tap Delete to confirm. This cannot be undone.",
+  "settingsWipeDone": "Done: {count} receipts",
+  "@settingsWipeDone": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsExtractFormat": "Extract output format",
+  "settingsExtractFormatAuto": "Auto",
+  "settingsExtractFormatNow": "Auto: bare when an adapter is loaded, else fenced. Next receipt: {format}.",
+  "@settingsExtractFormatNow": {
+    "placeholders": {
+      "format": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsStaysOnPhone": "Stays on this iPhone. Nothing is uploaded.",
+  "settingsOcrJoinRows": "OCR: join lines by row (experimental)",
+  "settingsOcrJoinRowsSubtitle": "The lines of one OCR row go to the model as one line. Next receipt.",
+  "settingsPhotos": "Receipt photos",
+  "settingsKeepPhotos": "Keep receipt photos",
+  "settingsKeepPhotosOn": "The photo of each new scan stays on this phone.",
+  "settingsKeepPhotosOff": "New scans keep only the read text. Turning this off does not delete photos already kept; use Delete all photos below.",
+  "settingsPhotosUsed": "Photos on this phone: {count} ({size})",
+  "@settingsPhotosUsed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsDeletePhotos": "Delete all photos, keep the book",
+  "settingsDeletePhotosTitle": "Delete all {count} photos?",
+  "@settingsDeletePhotosTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsDeletePhotosBody": "{size} will be freed. The scans, the read text and the book stay; receipts are then shown as drawings of the read text. This cannot be undone.",
+  "@settingsDeletePhotosBody": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsDeletePhotosConfirm": "Delete photos",
+  "settingsDeletePhotosDone": "{count} photos deleted. The book is unchanged.",
+  "@settingsDeletePhotosDone": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsDeletePhotosNone": "No photos are kept on this phone.",
+  "settingsCategories": "Categories and budgets",
+  "settingsRules": "Rules",
+  "settingsRulesSubtitle": "\"Always file this as that\": see and delete your rules",
+  "rulesTitle": "Rules",
+  "rulesIntro": "New purchases are filed by these rules. Deleting a rule does not change purchases already in the book.",
+  "rulesKindItem": "Item rule",
+  "rulesKindShop": "Shop rule",
+  "rulesOnlyAt": "only at {shop}",
+  "@rulesOnlyAt": {
+    "placeholders": {
+      "shop": {
+        "type": "String"
+      }
+    }
+  },
+  "rulesEmpty": "No rules yet",
+  "rulesEmptyHint": "When you change an item's category on the review screen, the app asks whether to always file it that way. Your answers show up here.",
+  "rulesDelete": "Delete rule",
+  "rulesDeleteTitle": "Delete this rule?",
+  "rulesDeleteBody": "New purchases will no longer be filed by this rule. Purchases already in the book keep their category.",
+  "rulesDeleteConfirm": "Delete",
+  "rulesDeleted": "Rule deleted.",
+  "rulesDeleteFailed": "The rule could not be deleted.",
+  "rulesLoadFailed": "The rules could not be read.",
+  "settingsOfferItemRules": "Suggest a rule when I change an item's category",
+  "settingsOfferItemRulesSubtitle": "Off: only that receipt changes."
+}

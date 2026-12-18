@@ -1,0 +1,31 @@
+{
+  "budgetsTitle": "Budgets",
+  "budgetsEdit": "Edit budgets",
+  "budgetsSettingsSubtitle": "A monthly budget for each category",
+  "budgetsTotal": "Total monthly budget",
+  "budgetsFixedNote": "Fixed costs are not listed here. Set them under Summary → Fixed.",
+  "budgetsNone": "No budget",
+  "budgetsClearFor": "Clear the budget for {name}",
+  "@budgetsClearFor": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "budgetsSaved": "Budgets saved.",
+  "budgetsLoadFailed": "Could not read your budgets.",
+  "budgetsNoCategories": "There are no categories to budget yet.",
+  "budgetsDiscardTitle": "Discard your changes?",
+  "budgetsDiscardBody": "The budgets you typed have not been saved.",
+  "budgetsKeepEditing": "Keep editing",
+  "budgetsDiscard": "Discard",
+  "budgetsGroupOther": "{name} (other)",
+  "@budgetsGroupOther": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  }
+}

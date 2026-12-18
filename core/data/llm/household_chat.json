@@ -1,0 +1,286 @@
+{
+ "about": "The app's household-book chat (chobo_chat_turn / chobo_mode_prepare {\"template\": \"household\"}). $CATEGORY_IDS (a whole value, or an element of an enum list) is replaced by the caller's category ids (live tree, pre-order), $CATEGORY_LIST by 'id=label, ...'; {today} / {weekday} in user_prefix by the turn's date, {reply_hint} by reply_hints[the turn's reply_language] (absent or unknown: empty; ja is empty on purpose: a Japanese hint cost tool accuracy, 27 -> 25 of 35). Written in the style of the eval harness's tool suite (short English system prompt, strict rules, flat arguments, enums with id=label descriptions). result_drop: arguments removed from the model's calls (category new = the contract leaves category out). get_app_status (2026-12-12): read-only, answered by the app with {scanning, model, tasks}; the rule that only saved receipts are in the book is in strict_prompt (measured better there than in the tool description on base E2B: existing 56 cases 42 vs 39 of 56, new 16 cases 13 vs 11; +72 prompt tokens).",
+ "system": "You are Chobo, an offline assistant for a household budget book (家計簿) in Japan. Call a tool when the user asks about spending, totals or budgets, tells you about a purchase to record, or asks to change how purchases are filed from now on. Do not call a tool for greetings, thanks, small talk or requests unrelated to the household book. To fix a single purchase, do not call a tool: tell the user to edit it on the record screen. Never guess amounts or totals. Amounts are integer yen. Give dates as YYYY-MM-DD; convert relative dates (yesterday, 昨日) using today's date. Reply in the user's language, in one to three short sentences.",
+ "strict_prompt": "\n\nRules: When the message gives everything a tool needs, call the tool at once; do not ask for confirmation. Ask the user only by calling ask_user, never in plain text. Route every question about spending, totals or budgets to get_period_summary; do not answer it from memory. To correct one purchase that is already recorded, do not call any tool (not even ask_user): reply that it can be edited on the record screen. Only receipts with state saved are in the book; say the others are waiting for the user's review.",
+ "user_prefix": "Today is {today} ({weekday}).{reply_hint}\n",
+ "reply_hints": {
+  "en": " Reply in English.",
+  "ja": ""
+ },
+ "max_tokens": 512,
+ "tool_choice": null,
+ "tools": [
+  {
+   "type": "function",
+   "function": {
+    "name": "get_period_summary",
+    "description": "Look up the household book's totals for a period: spending per category, budget and top shops.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "period": {
+       "type": "string",
+       "enum": [
+        "this_month",
+        "last_month",
+        "month",
+        "this_year",
+        "last_year",
+        "year"
+       ],
+       "description": "month and year need the month or year argument."
+      },
+      "month": {
+       "type": "string",
+       "pattern": "^[0-9]{4}-[0-9]{2}$",
+       "description": "YYYY-MM, for period=month (e.g. 10月 → 2026-10 this year)."
+      },
+      "year": {
+       "type": "integer",
+       "minimum": 2000,
+       "maximum": 2100,
+       "description": "For period=year."
+      },
+      "category": {
+       "type": "string",
+       "enum": "$CATEGORY_IDS",
+       "description": "Only this category, if the user names one."
+      }
+     },
+     "required": [
+      "period"
+     ],
+     "additionalProperties": false
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "get_app_status",
+    "description": "Read what the app is doing now: receipt scans (processing, waiting for review, saved), the model, running imports or exports.",
+    "parameters": {
+     "type": "object",
+     "properties": {},
+     "additionalProperties": false
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "add_manual_entry",
+    "description": "Record one purchase the user tells you about, only when the user said the amount (no receipt). Amount is the tax-inclusive amount paid, in whole yen. The app shows it to the user before saving.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "date": {
+       "type": "string",
+       "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+       "description": "Purchase date, YYYY-MM-DD."
+      },
+      "amount": {
+       "type": "integer",
+       "minimum": 1,
+       "description": "Amount paid in yen, tax included, as the user said it."
+      },
+      "category": {
+       "type": "string",
+       "enum": "$CATEGORY_IDS",
+       "description": "Category: $CATEGORY_LIST. If unclear, call ask_user."
+      },
+      "store": {
+       "type": "string",
+       "maxLength": 60,
+       "description": "Shop name as the user wrote it."
+      },
+      "payment_method": {
+       "type": "string",
+       "enum": [
+        "cash",
+        "card",
+        "qr",
+        "emoney"
+       ]
+      },
+      "note": {
+       "type": "string",
+       "maxLength": 100
+      }
+     },
+     "required": [
+      "date",
+      "amount",
+      "category"
+     ],
+     "additionalProperties": false
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "propose_category_rule",
+    "description": "Propose ONE rule for how purchases are filed from now on (the user confirms it). Give at least one condition: item_type for a kind of item, item_word for a product word, shop for a named shop, shop_type for a kind of shop. op=remove undoes a rule.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "op": {
+       "type": "string",
+       "enum": [
+        "add",
+        "remove"
+       ]
+      },
+      "item_word": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 40,
+       "description": "A word on receipt item names, as the user wrote it."
+      },
+      "item_type": {
+       "type": "string",
+       "enum": [
+        "non_alcoholic",
+        "cooking_alcohol",
+        "alcohol",
+        "tobacco",
+        "medicine",
+        "baby",
+        "coffee",
+        "sweets_snacks"
+       ],
+       "description": "non_alcoholic: soft drinks; cooking_alcohol: cooking sake/mirin; alcohol: beer, wine, sake; tobacco; medicine; baby: diapers, formula; coffee; sweets_snacks: sweets and snacks."
+      },
+      "shop": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 60,
+       "description": "A shop name (e.g. セブンイレブン), as the user wrote it."
+      },
+      "shop_type": {
+       "type": "string",
+       "enum": [
+        "convenience",
+        "supermarket",
+        "drugstore",
+        "department_store",
+        "restaurant_cafe",
+        "bakery",
+        "hundred_yen",
+        "home_center",
+        "electronics",
+        "bookshop",
+        "clothing",
+        "hobby_venue",
+        "leisure",
+        "hotel",
+        "beauty_salon",
+        "personal_care",
+        "fuel_station",
+        "parking",
+        "taxi",
+        "rail_bus_air",
+        "sweets_gift",
+        "liquor_shop",
+        "food_shop"
+       ]
+      },
+      "tax_rate": {
+       "type": "integer",
+       "enum": [
+        8,
+        10
+       ],
+       "description": "8 = reduced rate (food and drink), 10 = standard."
+      },
+      "amount_min": {
+       "type": "integer",
+       "minimum": 0,
+       "description": "Receipt total at least this many yen."
+      },
+      "amount_max": {
+       "type": "integer",
+       "minimum": 0,
+       "description": "Receipt total at most this many yen."
+      },
+      "category": {
+       "type": "string",
+       "enum": [
+        "$CATEGORY_IDS",
+        "new"
+       ],
+       "description": "Target category: $CATEGORY_LIST; new = a category that does not exist yet (then give new_category_label)."
+      },
+      "new_category_label": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 30,
+       "description": "With category=new: the label of the category to create."
+      },
+      "new_category_parent": {
+       "type": "string",
+       "enum": "$CATEGORY_IDS",
+       "description": "Group for the new category, if the user says."
+      },
+      "valid_from": {
+       "type": "string",
+       "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+       "description": "First purchase date the rule applies to, if the user says (YYYY-MM-DD)."
+      },
+      "explanation": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 120,
+       "description": "One short sentence in the user's language, shown with the proposal."
+      }
+     },
+     "required": [
+      "op",
+      "category",
+      "explanation"
+     ],
+     "additionalProperties": false
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "ask_user",
+    "description": "Ask the user for information that the request needs but does not give: the amount of a purchase to record, which purchases or category a rule is about, or the period. Do not guess. Not for fixing one existing purchase.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "question": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 200
+      },
+      "missing": {
+       "type": "string",
+       "enum": [
+        "amount",
+        "date",
+        "category",
+        "shop",
+        "item",
+        "period",
+        "other"
+       ]
+      }
+     },
+     "required": [
+      "question"
+     ],
+     "additionalProperties": false
+    }
+   }
+  }
+ ],
+ "result_drop": {
+  "propose_category_rule": {
+   "category": "new"
+  }
+ }
+}

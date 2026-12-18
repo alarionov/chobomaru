@@ -1,0 +1,115 @@
+{
+  "catTitle": "Categories",
+  "catSettingsSubtitle": "Add, rename or delete categories",
+  "catIntro": "Tap a category to rename or delete it.",
+  "catYours": "Your categories",
+  "catFixedNote": "Fixed costs are set under Summary → Fixed. They have no budget here.",
+  "catLoadFailed": "Could not read your categories.",
+  "catAdd": "Add a category",
+  "catAddTitle": "New category",
+  "catName": "Name",
+  "catGroup": "Group",
+  "catGroupNone": "No group",
+  "catAddConfirm": "Add",
+  "catAdded": "Added {name}.",
+  "@catAdded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "catErrName": "Type a name.",
+  "catErrSameName": "There is already a category with this name.",
+  "catAddRefused": "This category could not be added. Please try again.",
+  "catRename": "Rename",
+  "catRenameTitle": "Rename {name}",
+  "@catRenameTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "catRenameConfirm": "Save",
+  "catRenamed": "Renamed to {name}.",
+  "@catRenamed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "catDelete": "Delete",
+  "catDeleteTitle": "Delete {name}?",
+  "@catDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "catDeleteMoveTo": "Move its entries to",
+  "catDeleteCounting": "Counting entries…",
+  "catDeleteCount": "{count, plural, =0{No entries are filed under it.} =1{1 entry will move to {target}.} other{{count} entries will move to {target}.}}",
+  "@catDeleteCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "catDeleteRules": "Its rules and its budget go with it: rules file into the new category, the budget is removed.",
+  "catDeleteConfirm": "Delete",
+  "catDeleted": "{count, plural, =0{Deleted {name}.} =1{Deleted {name}. 1 entry moved.} other{Deleted {name}. {count} entries moved.}}",
+  "@catDeleted": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "catNoTarget": "Add another category first: the entries need somewhere to go.",
+  "catBudgetNone": "No budget",
+  "catRules": "Rules",
+  "catRulesSubtitle": "\"Always file this as that\": see and delete your rules",
+  "catClose": "Close",
+  "catFailed": "That did not work. Nothing was changed.",
+  "catUndo": "Undo",
+  "catUndone": "Undone.",
+  "catUndoFailed": "Could not undo.",
+  "budgetSheetTitle": "Budget for {name}",
+  "@budgetSheetTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "budgetFrom": "From {month} on. Earlier months keep their budget.",
+  "@budgetFrom": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "budgetAmount": "Monthly budget",
+  "budgetSave": "Save",
+  "budgetClear": "Clear",
+  "budgetClose": "Close",
+  "budgetErrAmount": "Type an amount, or tap Clear for no budget.",
+  "budgetSaved": "Budget saved.",
+  "budgetCleared": "Budget cleared.",
+  "budgetFixed": "This is a fixed cost. Set it under Summary → Fixed.",
+  "budgetCantClear": "Clearing a budget is not possible yet. The budget was left as it was.",
+  "budgetSet": "— Set",
+  "budgetEmpty": "No budgets yet. Set a monthly budget per category to see what is left.",
+  "budgetEmptyButton": "Set budgets"
+}

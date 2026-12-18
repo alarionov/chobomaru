@@ -1,0 +1,8 @@
+/* libchobo.so on Android: export only the C ABI (chobo_*). Everything else, notably the statically
+   linked libc++/libc++abi and llama.cpp/ggml/sqlite symbols pulled in by --whole-archive, stays private. */
+{
+  global:
+    chobo_*;
+  local:
+    *;
+};

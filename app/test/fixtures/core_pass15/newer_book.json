@@ -1,0 +1,35 @@
+{
+ "schema_latest": 10,
+ "file_schema": 11,
+ "sha256_before": "102f4c8c1cc0cf32b7e88182cfbb936cd59d809b2398962be3487e4b568b0643",
+ "app_open": {
+  "rc": 2,
+  "error": {
+   "code": "schema_too_new",
+   "message": "database schema 11 is newer than this core (10)",
+   "status": 2
+  }
+ },
+ "plain_open": {
+  "rc": 2,
+  "error": {
+   "code": "schema_too_new",
+   "message": "database schema 11 is newer than this core (10)",
+   "status": 2
+  }
+ },
+ "schema_target": {
+  "rc": 2,
+  "error": {
+   "code": "schema_too_new",
+   "message": "database schema 11 is newer than this core (10)",
+   "status": 2
+  }
+ },
+ "sha256_after": "102f4c8c1cc0cf32b7e88182cfbb936cd59d809b2398962be3487e4b568b0643",
+ "unchanged": true,
+ "_build_id": {
+  "name": "pass15g",
+  "source_hash": "d41fa45e9b4a7af7"
+ }
+}

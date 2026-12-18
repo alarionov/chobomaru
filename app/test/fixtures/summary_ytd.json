@@ -1,0 +1,145 @@
+{
+ "kind": "year_to_date",
+ "start": "2027-01-01",
+ "end": "2027-12-31",
+ "as_of": "2027-08-11",
+ "total": 511988,
+ "refunds": -2819,
+ "claim_total": 22650,
+ "pending": {
+  "rows": 0,
+  "amount": 0
+ },
+ "by_category": {
+  "treats": {
+   "actual": 36606,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  },
+  "dining_out": {
+   "actual": 190831,
+   "budget": 190000,
+   "remaining": -831,
+   "over": true
+  },
+  "hobbies": {
+   "actual": 45024,
+   "budget": 64000,
+   "remaining": 18976,
+   "over": false
+  },
+  "clothing": {
+   "actual": 18470,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  },
+  "medical": {
+   "actual": 770,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  },
+  "social": {
+   "actual": 34750,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  },
+  "transport": {
+   "actual": 22650,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  },
+  "other": {
+   "actual": 25619,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  },
+  "food": {
+   "actual": 57067,
+   "budget": 240000,
+   "remaining": 182933,
+   "over": false
+  },
+  "daily_goods": {
+   "actual": 24668,
+   "budget": 40000,
+   "remaining": 15332,
+   "over": false
+  },
+  "regular": {
+   "actual": 55533,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  }
+ },
+ "budget_total": 534000,
+ "budgeted_actual": 317590,
+ "over": false,
+ "over_categories": [
+  "dining_out"
+ ],
+ "by_payment_method": {
+  "cash": 77786,
+  "suica": 113631,
+  "paypay": 148084,
+  "card-jcb": 172487
+ },
+ "by_source": {
+  "receipt": 388599,
+  "manual": 59633,
+  "import": 10010,
+  "fixed": 53746
+ },
+ "top_shops": [
+  {
+   "store": "mister 浦和東店",
+   "amount": 71066,
+   "rows": 46
+  },
+  {
+   "store": "MOS 浦和東店",
+   "amount": 60185,
+   "rows": 40
+  },
+  {
+   "store": "セイコーマート北23条 高円寺北口店",
+   "amount": 55684,
+   "rows": 100
+  },
+  {
+   "store": "会社 飲み会",
+   "amount": 34750,
+   "rows": 8
+  },
+  {
+   "store": "カフェドクリエ 浦和南口店",
+   "amount": 34347,
+   "rows": 25
+  }
+ ],
+ "rows": 413,
+ "flagged": 3,
+ "deleted_duplicates": 1,
+ "rejected": 4,
+ "by_group": {
+  "living": {
+   "members": [
+    "living",
+    "food",
+    "daily_goods",
+    "regular"
+   ],
+   "actual": 137268,
+   "budget": 280000,
+   "remaining": 142732,
+   "over": false
+  }
+ },
+ "yoy": null
+}

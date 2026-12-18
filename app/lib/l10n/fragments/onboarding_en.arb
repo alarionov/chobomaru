@@ -1,0 +1,101 @@
+{
+  "@@locale": "en",
+  "onboardingSkip": "Skip",
+  "onboardingNext": "Next",
+  "onboardingStart": "Start",
+  "onboardingStep": "{n} of {total}",
+  "@onboardingStep": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingWelcomeLine": "A household book from your receipts",
+  "onboardingStaysTitle": "Everything stays on this iPhone",
+  "onboardingStaysBody": "Your receipts, photos and book are kept on this iPhone only. {app} does not send them anywhere and has no account.",
+  "@onboardingStaysBody": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingModelTitle": "Your receipts, filled in for you",
+  "onboardingModelBody": "It reads the shop, the items and the total from the photo and fills them in for you, right here on this iPhone.",
+  "onboardingModelOptional": "This is optional. Without it, the app still reads the photo and you type what is missing.",
+  "onboardingModelSize": "Size: {size}",
+  "@onboardingModelSize": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingModelReady": "It is ready on this iPhone.",
+  "onboardingModelLater": "You can add it later in Settings.",
+  "onboardingModelSettings": "Open model settings",
+  "onboardingModelImport": "Load from file",
+  "onboardingDownload": "Download",
+  "onboardingDownloadWifi": "Use Wi-Fi: the download is {size}.",
+  "@onboardingDownloadWifi": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingDownloadNotAvailable": "Downloading is not available in this build. You can import the model from Files instead.",
+  "onboardingDownloadNoSpace": "Not enough free space on this iPhone for the model.",
+  "onboardingDownloadFailed": "The download stopped: {detail}",
+  "@onboardingDownloadFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingDownloadProgress": "{done} of {total}",
+  "@onboardingDownloadProgress": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingPause": "Pause",
+  "onboardingResume": "Resume",
+  "onboardingCancel": "Cancel",
+  "aboutTitle": "About",
+  "aboutIntro": "Introduction",
+  "aboutIntroSubtitle": "The first-launch screens again",
+  "aboutLicenses": "Licences",
+  "aboutLicensesSubtitle": "Open-source software and the AI model",
+  "modelBundledTitle": "AI model (included in the app)",
+  "modelBundledIncluded": "Included in the app · {size}",
+  "@modelBundledIncluded": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "modelBundledMissing": "The AI model that comes with the app was not found. Reinstall the app to restore it.",
+  "modelDeleteBodyStore": "This deletes from this phone:\n• the AI model ({model}, {size})\n• its checksum file\n• the saved prompt states\n\nYour receipts, their photos and the book stay.\n\nTo use AI again, import the model again ({size}) with “Import model from Files”.",
+  "@modelDeleteBodyStore": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  }
+}

@@ -1,0 +1,304 @@
+{
+ "check_names_v3b": [
+  "schema_valid",
+  "items_sum_to_subtotals",
+  "tax_consistent",
+  "parts_sum_to_total",
+  "date_plausible",
+  "registration_format",
+  "items_plausible",
+  "values_printed",
+  "adjustments_valid",
+  "tax_null_allowed",
+  "no_review_reason",
+  "values_on_lines"
+ ],
+ "generated_by": "tools/spec/extract_checks_spec.py",
+ "patterns": {
+  "AMOUNT_ONLY": {
+   "flags": "",
+   "pattern": "^[¥\\\\]?-?\\d[\\d,]*円?\\)?$"
+  },
+  "AMOUNT_ONLY_ROW": {
+   "flags": "",
+   "pattern": "(?:[¥\\\\#]?-?[\\d,.]+円?\\)?\\s*)+"
+  },
+  "AMOUNT_TOKEN": {
+   "flags": "",
+   "pattern": "(?<![0-9])[0-9]{1,3}(?:[,.][0-9]{3})+(?![0-9])|[0-9]+"
+  },
+  "AMT": {
+   "flags": "",
+   "pattern": "(?<![\\d.,])\\d{1,3}(?:[,.]\\d{3})+(?!\\d)|(?<![\\d.,])\\d+(?!\\d)"
+  },
+  "BASE_ROW": {
+   "flags": "",
+   "pattern": "対象|对象|小計|内訳|本体|課税|税抜|税込|%|計"
+  },
+  "DISC_PCT": {
+   "flags": "",
+   "pattern": "\\d+(?:\\.\\d+)?%"
+  },
+  "DISC_WORD": {
+   "flags": "",
+   "pattern": "値引|割引|引き|[0-9]%?引|クーポン|ポイント|OFF|off|券|セット|まとめ|端数|ディスカウント"
+  },
+  "MARK_IN": {
+   "flags": "",
+   "pattern": "\\d(?:円)?\\)?内$"
+  },
+  "MARK_OUT": {
+   "flags": "",
+   "pattern": "\\d(?:円)?\\)?外$"
+  },
+  "MONEY": {
+   "flags": "",
+   "pattern": "[¥\\\\]-?\\d|\\d円|\\d-?\\)?$"
+  },
+  "NEG_MARK": {
+   "flags": "",
+   "pattern": "[-ー−▲△]\\s*[¥\\\\]?\\s*\\d|\\d[\\d,]*\\s*-$|値引|割引"
+  },
+  "NON_TAXABLE": {
+   "flags": "",
+   "pattern": "非課税|不課税|軽油(?:引取)?税|印紙(?!税申告)"
+  },
+  "NON_TAXABLE_MARK": {
+   "flags": "",
+   "pattern": "\\d非$|(?<![\\d.])0(?:\\.0+)?%"
+  },
+  "NOTE": {
+   "flags": "",
+   "pattern": "軽減|注|印は|対象|税務署"
+  },
+  "NOT_DISC": {
+   "flags": "",
+   "pattern": "税|小計|合計|対象|預|釣|現計|残高|支払|計|点数|今回|累計|残|有効"
+  },
+  "NOT_ITEM_ROW": {
+   "flags": "",
+   "pattern": "税|稅|合計|小計|対象|对象|お?預|釣|現計|残高|支払|内訳|本体"
+  },
+  "NOT_TAX_WORDS": {
+   "flags": "",
+   "pattern": "税込|税抜|税率|課税|印紙税|税務署?|免税|税\\d+(?:\\.\\d+)?%対象|軽油(?:引取)?税"
+  },
+  "PCT": {
+   "flags": "",
+   "pattern": "\\d+(?:\\.\\d+)?%"
+  },
+  "PRE_TAX_ROW": {
+   "flags": "",
+   "pattern": "小計|税抜|抜|外税|本体|内訳"
+  },
+  "QTY_LINE_V2": {
+   "flags": "",
+   "pattern": "^\\s*(?:[0-9０-９]+\\s*(?:コ|個|点|枚|本)?\\s*(?:[×xX@＠]|[*＊]\\s*[0-9０-９])|[×xX]\\s*[0-9０-９]+\\s*$)"
+  },
+  "RATE_IN_LINE": {
+   "flags": "",
+   "pattern": "(?<![\\d.])(8|10)(?:\\.0+)?%"
+  },
+  "REG_FULL": {
+   "flags": "",
+   "pattern": "T[0-9]{13}"
+  },
+  "REVIEW_SEP": {
+   "flags": "",
+   "pattern": "[,.]"
+  },
+  "REVIEW_WS": {
+   "flags": "",
+   "pattern": "\\s+"
+  },
+  "ROW_PCT": {
+   "flags": "",
+   "pattern": "\\d+(?:\\.\\d+)?\\s*%"
+  },
+  "SEP_CHARS": {
+   "flags": "",
+   "pattern": "[,.]"
+  },
+  "SPACED_SEP": {
+   "flags": "",
+   "pattern": "(?<=\\d)\\s*([,.])\\s*(?=\\d{3}(?!\\d))"
+  },
+  "TAX_ROW": {
+   "flags": "",
+   "pattern": "税|稅|%"
+  },
+  "TOTAL_ROW": {
+   "flags": "",
+   "pattern": "合|計|請求|決済|支払|領収|クレジット|現金|IC|QR|Pay|pay|ペイ|電子マネー"
+  },
+  "TOTAL_ROW_FIND": {
+   "flags": "",
+   "pattern": "合計|お買上計|合\\d*計"
+  },
+  "WS": {
+   "flags": "",
+   "pattern": "\\s+"
+  }
+ },
+ "rates": [
+  8,
+  10
+ ],
+ "reading_items_include_tax": {
+  "I1": true,
+  "I2": false,
+  "I3": false,
+  "I4": true
+ },
+ "receipt_schema_v3": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+   "adjustments": {
+    "items": {
+     "additionalProperties": false,
+     "properties": {
+      "amount": {
+       "minimum": 1,
+       "type": "integer"
+      },
+      "label": {
+       "maxLength": 40,
+       "minLength": 1,
+       "type": "string"
+      },
+      "tax_rate": {
+       "enum": [
+        8,
+        10,
+        null
+       ]
+      }
+     },
+     "required": [
+      "label",
+      "amount",
+      "tax_rate"
+     ],
+     "type": "object"
+    },
+    "maxItems": 20,
+    "type": "array"
+   },
+   "date_text": {
+    "maxLength": 40,
+    "minLength": 1,
+    "type": [
+     "string",
+     "null"
+    ]
+   },
+   "items": {
+    "items": {
+     "additionalProperties": false,
+     "properties": {
+      "amount": {
+       "minimum": 0,
+       "type": "integer"
+      },
+      "name": {
+       "maxLength": 80,
+       "minLength": 1,
+       "type": "string"
+      },
+      "tax_rate": {
+       "enum": [
+        8,
+        10
+       ],
+       "type": "integer"
+      }
+     },
+     "required": [
+      "name",
+      "amount",
+      "tax_rate"
+     ],
+     "type": "object"
+    },
+    "maxItems": 80,
+    "minItems": 1,
+    "type": "array"
+   },
+   "merchant": {
+    "maxLength": 80,
+    "minLength": 1,
+    "type": "string"
+   },
+   "registration_number": {
+    "pattern": "^T[0-9]{13}$",
+    "type": [
+     "string",
+     "null"
+    ]
+   },
+   "subtotal_10": {
+    "minimum": 0,
+    "type": "integer"
+   },
+   "subtotal_8": {
+    "minimum": 0,
+    "type": "integer"
+   },
+   "tax_10": {
+    "minimum": 0,
+    "type": [
+     "integer",
+     "null"
+    ]
+   },
+   "tax_8": {
+    "minimum": 0,
+    "type": [
+     "integer",
+     "null"
+    ]
+   },
+   "total": {
+    "minimum": 0,
+    "type": "integer"
+   }
+  },
+  "required": [
+   "merchant",
+   "date_text",
+   "registration_number",
+   "items",
+   "adjustments",
+   "subtotal_8",
+   "tax_8",
+   "subtotal_10",
+   "tax_10",
+   "total"
+  ],
+  "title": "receipt",
+  "type": "object"
+ },
+ "receipt_schema_v3_sha256": "bf0070b8371de5f741e5718663dfb47e8992df4b3c8d03eb1e47f7df4b852604",
+ "reference": {
+  "checks": "d9fe68c7a65127c177bf2894c7ff00c7c1294c0137aba87009bb3e436c43e359",
+  "checks_v3": "474744d6128f86f42b98cfef885d4ae60537a3ef79df01b8b1ca0306e7af7d5b",
+  "review": "c907f7a07ce05465b2cca13c78a4224db0e8158744e416e70e7d25f57ead0cdc",
+  "tax": "7bbadee93497c51e617b0eb51fdb20e2e4c748abddcb3a03c944b0c7507ee3a3"
+ },
+ "review_reasons": [
+  "non_taxable",
+  "mixed_inclusive_exclusive"
+ ],
+ "rounding_modes": [
+  "floor",
+  "half_up",
+  "ceil"
+ ],
+ "tax_readings": [
+  "I1",
+  "I2",
+  "I3",
+  "I4"
+ ]
+}

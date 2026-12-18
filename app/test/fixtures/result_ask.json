@@ -1,0 +1,63 @@
+{
+ "decision": "ask",
+ "reasons": [
+  "check:items_sum_to_subtotals"
+ ],
+ "date_iso": "2026-03-31",
+ "date_flagged": false,
+ "json_valid": true,
+ "receipt": {
+  "adjustments": [],
+  "items": [
+   {
+    "amount": 420,
+    "name": "クロワッサン",
+    "tax_rate": 8
+   }
+  ],
+  "merchant": "パン工房こむぎ",
+  "registration_number": "T1627718491056",
+  "subtotal_10": 0,
+  "subtotal_8": 680,
+  "tax_10": 0,
+  "tax_8": 50,
+  "total": 680
+ },
+ "adapter": null,
+ "adapter_applied": false,
+ "adapter_sha256": null,
+ "model_sha256": "740185b21d22ceb83a11c3aa62ad5842ef32c70f6096d756bbee85a1e4ec34b8",
+ "core_version": "0.1.0",
+ "spec_hash": "e786f4c91655e5a80de8d5ac3c794e4d3ddb91bf80d4fdf1e7beab84fdc62668",
+ "llama_build": "b13132",
+ "check": {
+  "checks": {
+   "adjustments_valid": true,
+   "date_plausible": true,
+   "items_plausible": true,
+   "items_sum_to_subtotals": false,
+   "no_review_reason": true,
+   "parts_sum_to_total": true,
+   "registration_format": true,
+   "schema_valid": true,
+   "tax_consistent": true,
+   "tax_null_allowed": true,
+   "values_on_lines": true,
+   "values_printed": true
+  },
+  "review_reason": null
+ },
+ "model": {
+  "usage": {
+   "cached_tokens": 0,
+   "completion_tokens": 196,
+   "prompt_tokens": 588
+  },
+  "timings": {
+   "gen_ms": 54070.5095,
+   "prompt_ms": 6432.2438
+  },
+  "finish_reason": "stop",
+  "state_restored": false
+ }
+}

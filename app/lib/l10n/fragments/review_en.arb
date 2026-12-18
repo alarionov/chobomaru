@@ -1,0 +1,355 @@
+{
+  "@@locale": "en",
+  "reviewTitle": "Review",
+  "reviewLooksRight": "Looks right",
+  "reviewPleaseCheck": "Please check: {what}",
+  "@reviewPleaseCheck": {
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewTotalMissing": "The total could not be read.",
+  "reviewDateMissing": "The date could not be read.",
+  "reviewShopMissing": "The shop name could not be read.",
+  "reviewDetails": "Details",
+  "reviewTax": "Tax",
+  "reviewTaxOnly": "{rate}% tax {tax}",
+  "@reviewTaxOnly": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      },
+      "tax": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewTaxLine": "{rate}%: {subtotal} (tax {tax})",
+  "@reviewTaxLine": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      },
+      "subtotal": {
+        "type": "String"
+      },
+      "tax": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewRetake": "Retake",
+  "reviewNotSavedTitle": "Not saved",
+  "reviewNotSavedBody": "Nothing was added to the book.",
+  "notReceiptTitle": "This does not look like a receipt",
+  "notReceiptBody": "It was not read: {why}. Take the photo again, or enter the purchase by hand.",
+  "@notReceiptBody": {
+    "placeholders": {
+      "why": {
+        "type": "String"
+      }
+    }
+  },
+  "notReceiptTooFewLines": "almost no text was found",
+  "notReceiptNoAmount": "no amounts were found",
+  "notReceiptNoTotal": "no total was found",
+  "notReceiptManual": "Enter manually",
+  "notReceiptNoBook": "The household book is not open.",
+  "reviewSplitTitle": "Split by category",
+  "reviewSplitNote": "Saved as one row per category. The largest part is the main category.",
+  "reviewItemCategory": "Category of this item",
+  "reviewSuggested": "Suggested",
+  "reviewSplitUnallocated": "{amount} not matched to items, counted under {category}",
+  "@reviewSplitUnallocated": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewSplitRefused": "This receipt cannot be split by category, so it is saved as one row in the main category.",
+  "reviewRuleOffer": "Always file '{item}' as {category}?",
+  "@reviewRuleOffer": {
+    "placeholders": {
+      "item": {
+        "type": "String"
+      },
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewRuleTitle": "Next time",
+  "reviewRuleOnlyAt": "Only at {shop}",
+  "@reviewRuleOnlyAt": {
+    "placeholders": {
+      "shop": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewRulePast": "{count, plural, =1{Also change 1 past purchase} other{Also change {count} past purchases}}",
+  "@reviewRulePast": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewRulePastHint": "Off: only new receipts follow the rule.",
+  "reviewRulePastNone": "No past purchases would change.",
+  "reviewRuleProblem": "This rule cannot be added: {problem}",
+  "@reviewRuleProblem": {
+    "placeholders": {
+      "problem": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewRuleNeedsCategory": "this category is not in the book",
+  "reviewRuleConfirm": "Confirm",
+  "reviewRuleSaved": "From now on '{item}' is filed as {category}.",
+  "@reviewRuleSaved": {
+    "placeholders": {
+      "item": {
+        "type": "String"
+      },
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewRuleSavedPast": "{count, plural, =1{Rule added; 1 past purchase changed.} other{Rule added; {count} past purchases changed.}}",
+  "@reviewRuleSavedPast": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewRuleFailed": "The rule was not added: {error}",
+  "@reviewRuleFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewSplitRateAssumed": "{item}: tax rate not printed, {rate}% assumed (the receipt's only rate)",
+  "@reviewSplitRateAssumed": {
+    "placeholders": {
+      "item": {
+        "type": "String"
+      },
+      "rate": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewSplitRateUnknown": "Tax rate not read for {items}: split by amount",
+  "@reviewSplitRateUnknown": {
+    "placeholders": {
+      "items": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewDateWeekday": "The printed weekday does not match this date.",
+  "reviewDateAfterScan": "This date is after the day the photo was taken.",
+  "reviewDateTooOld": "This date is more than {days} days before the photo.",
+  "@reviewDateTooOld": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewDateEngines": "Read two ways: the dates differ.",
+  "reviewDateAmbiguous": "The date can be read in more than one way.",
+  "reviewDateConflict": "The receipt shows different dates.",
+  "reviewDateNone": "No date was found on the receipt.",
+  "reviewDateNoYear": "The year is not printed on the receipt.",
+  "reviewUseDate": "Use {date}",
+  "@reviewUseDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewSuspectQtyToken": "Looks like a quantity mark, not a price.",
+  "reviewSuspectAltQuantity": "Read two ways: here it may be a quantity mark, not a price.",
+  "reviewSuspectAltDifferent": "Read two ways: the digits here differ.",
+  "reviewSuspectNoPriceFormat": "Printed without ¥ or a comma, unlike the other prices.",
+  "reviewSuspectReused": "This price is printed {printed, plural, =1{once} other{{printed} times}} but used {used} times.",
+  "@reviewSuspectReused": {
+    "placeholders": {
+      "printed": {
+        "type": "int"
+      },
+      "used": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewSuspectNotPrinted": "Not found on the receipt.",
+  "reviewSuspectSummaryLine": "Looks like a subtotal, total, tax, discount or payment line, not an item.",
+  "reviewSuspectFixesSum": "Without it, the items add up to the printed figure.",
+  "reviewSuspectOther": "Marked by the check ({code}).",
+  "@reviewSuspectOther": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewRemoveMarked": "{count, plural, =1{Remove 1 marked item…} other{Remove {count} marked items…}}",
+  "@reviewRemoveMarked": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewRemoveMarkedTitle": "Remove these items?",
+  "reviewRemoveMarkedBody": "The total stays as printed. You can undo this.",
+  "reviewRemoveMarkedSum": "Items add up to {before} → {after}",
+  "@reviewRemoveMarkedSum": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewRemoveMarkedTotal": "Printed total: {amount}",
+  "@reviewRemoveMarkedTotal": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewRemoveMarkedSubtotal": "Printed subtotal: {amount}",
+  "@reviewRemoveMarkedSubtotal": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewRemoveMarkedConfirm": "{count, plural, =1{Remove 1 item} other{Remove {count} items}}",
+  "@reviewRemoveMarkedConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewItemsRemoved": "{count, plural, =1{1 item removed.} other{{count} items removed.}}",
+  "@reviewItemsRemoved": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewItemsUndo": "Undo",
+  "reviewShowOnReceipt": "Show on receipt",
+  "reviewSourceTitle": "Where this item was read",
+  "reviewSourcePrice": "Price",
+  "reviewSourceName": "Name",
+  "reviewSourceNoPhoto": "The photo is not kept on this phone. The lines read:",
+  "reviewSourceLine": "{label}: {text}",
+  "@reviewSourceLine": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewSourceClose": "Close",
+  "reviewItemDelete": "Remove this item",
+  "ruleLeftAsFiled": "{count, plural, =1{1 purchase you filed yourself was left as it is.} other{{count} purchases you filed yourself were left as they are.}}",
+  "@ruleLeftAsFiled": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ruleLeftImported": "{count, plural, =1{1 imported purchase was left as it is.} other{{count} imported purchases were left as they are.}}",
+  "@ruleLeftImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ruleLeftMigrated": "{count, plural, =1{1 purchase from before the book update was left as it is.} other{{count} purchases from before the book update were left as they are.}}",
+  "@ruleLeftMigrated": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ruleLeftOther": "{count, plural, =1{1 other purchase was left as it is.} other{{count} other purchases were left as they are.}}",
+  "@ruleLeftOther": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ruleStaysUser": "{count, plural, =1{1 purchase you filed yourself stays as it is.} other{{count} purchases you filed yourself stay as they are.}}",
+  "@ruleStaysUser": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ruleStaysImported": "{count, plural, =1{1 imported purchase stays as it is.} other{{count} imported purchases stay as they are.}}",
+  "@ruleStaysImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ruleStaysMigrated": "{count, plural, =1{1 purchase from before the book update stays as it is.} other{{count} purchases from before the book update stay as they are.}}",
+  "@ruleStaysMigrated": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ruleStaysSplit": "{count, plural, =1{1 receipt split across categories stays as it is.} other{{count} receipts split across categories stay as they are.}}",
+  "@ruleStaysSplit": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ruleLeftSplit": "{count, plural, =1{1 receipt split across categories was left as it is.} other{{count} receipts split across categories were left as they are.}}",
+  "@ruleLeftSplit": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

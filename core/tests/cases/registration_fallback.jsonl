@@ -1,0 +1,29 @@
+{"name": "n0_plain", "lines": ["スーパーA", "登録番号 T8291417776317", "合計 ¥198"], "expect": {"number": "T8291417776317", "line": 1, "candidates": [{"number": "T8291417776317", "line": 1, "anchor": "T", "check_digit": true}]}}
+{"name": "n0_t_only", "lines": ["スーパーA", "T8291417776317", "合計 ¥198"], "expect": {"number": "T8291417776317", "line": 1, "candidates": [{"number": "T8291417776317", "line": 1, "anchor": "T", "check_digit": true}]}}
+{"name": "n0_spaces_inside", "lines": ["スーパーA", "登録番号 T8291 4177 76317"], "expect": {"number": "T8291417776317", "line": 1, "candidates": [{"number": "T8291417776317", "line": 1, "anchor": "T", "check_digit": true}]}}
+{"name": "n0_fullwidth", "lines": ["スーパーA", "登録番号：Ｔ８２９１４１７７７６３１７"], "expect": {"number": "T8291417776317", "line": 1, "candidates": [{"number": "T8291417776317", "line": 1, "anchor": "T", "check_digit": true}]}}
+{"name": "n1_hyphens", "lines": ["スーパーA", "登録番号 T8-2914-1777-6317"], "expect": {"number": "T8291417776317", "line": 1, "candidates": [{"number": "T8291417776317", "line": 1, "anchor": "T", "check_digit": true}]}}
+{"name": "n1_long_dash_and_choon", "lines": ["スーパーA", "T8—2914ー1777ｰ6317"], "expect": {"number": "T8291417776317", "line": 1, "candidates": [{"number": "T8291417776317", "line": 1, "anchor": "T", "check_digit": true}]}}
+{"name": "n1_dots", "lines": ["スーパーA", "T8.2914.1777.6317"], "expect": {"number": "T8291417776317", "line": 1, "candidates": [{"number": "T8291417776317", "line": 1, "anchor": "T", "check_digit": true}]}}
+{"name": "n1_double_separator_rejected", "lines": ["スーパーA", "T8--291417776317"], "expect": {"number": null, "line": null, "candidates": []}}
+{"name": "n2_misread_1", "lines": ["スーパーA", "登録番号:18291417776317"], "expect": {"number": "T8291417776317", "line": 1, "candidates": [{"number": "T8291417776317", "line": 1, "anchor": "keyword", "check_digit": true}]}}
+{"name": "n2_misread_7_fullwidth", "lines": ["スーパーA", "登録番号 ７8291417776317"], "expect": {"number": "T8291417776317", "line": 1, "candidates": [{"number": "T8291417776317", "line": 1, "anchor": "keyword", "check_digit": true}]}}
+{"name": "n2_misread_postmark", "lines": ["スーパーA", "登録番号 〒8291417776317"], "expect": {"number": "T8291417776317", "line": 1, "candidates": [{"number": "T8291417776317", "line": 1, "anchor": "keyword", "check_digit": true}]}}
+{"name": "n2_misread_halfwidth_a", "lines": ["スーパーA", "登録No. ｱ8291417776317"], "expect": {"number": "T8291417776317", "line": 1, "candidates": [{"number": "T8291417776317", "line": 1, "anchor": "keyword", "check_digit": true}]}}
+{"name": "n2_keyword_without_t", "lines": ["スーパーA", "登録番号 8291417776317"], "expect": {"number": "T8291417776317", "line": 1, "candidates": [{"number": "T8291417776317", "line": 1, "anchor": "keyword", "check_digit": true}]}}
+{"name": "n2_keyword_without_t_starts_with_1", "lines": ["スーパーA", "登録番号 1295289264969"], "expect": {"number": "T1295289264969", "line": 1, "candidates": [{"number": "T1295289264969", "line": 1, "anchor": "keyword", "check_digit": true}]}}
+{"name": "n2_misread_1_before_number_starting_with_1", "lines": ["スーパーA", "登録番号 11295289264969"], "expect": {"number": "T1295289264969", "line": 1, "candidates": [{"number": "T1295289264969", "line": 1, "anchor": "keyword", "check_digit": true}]}}
+{"name": "n2_invoice_keyword", "lines": ["スーパーA", "インボイス番号:8291417776317"], "expect": {"number": "T8291417776317", "line": 1, "candidates": [{"number": "T8291417776317", "line": 1, "anchor": "keyword", "check_digit": true}]}}
+{"name": "n2_no_letter_before_t", "lines": ["スーパーA", "登録NoT8291417776317"], "expect": {"number": "T8291417776317", "line": 1, "candidates": [{"number": "T8291417776317", "line": 1, "anchor": "T", "check_digit": true}]}}
+{"name": "n2_misread_without_keyword_rejected", "lines": ["スーパーA", "電話 18291417776317"], "expect": {"number": null, "line": null, "candidates": []}}
+{"name": "barcode_rejected", "lines": ["スーパーA", "9341672110684", "合計 ¥198"], "expect": {"number": null, "line": null, "candidates": []}}
+{"name": "barcode_with_real_number", "lines": ["スーパーA", "T8291417776317", "*9341672110684*"], "expect": {"number": "T8291417776317", "line": 1, "candidates": [{"number": "T8291417776317", "line": 1, "anchor": "T", "check_digit": true}]}}
+{"name": "letter_before_t_rejected", "lines": ["スーパーA", "ABT8291417776317"], "expect": {"number": null, "line": null, "candidates": []}}
+{"name": "fourteen_digits_rejected", "lines": ["スーパーA", "T82914177763175"], "expect": {"number": null, "line": null, "candidates": []}}
+{"name": "two_valid_candidates", "lines": ["スーパーA", "登録番号 T8291417776317", "本部 T6011524493909"], "expect": {"number": null, "line": null, "candidates": [{"number": "T8291417776317", "line": 1, "anchor": "T", "check_digit": true}, {"number": "T6011524493909", "line": 2, "anchor": "T", "check_digit": true}]}}
+{"name": "same_number_twice", "lines": ["スーパーA", "登録番号 T8291417776317", "T8-2914-1777-6317"], "expect": {"number": "T8291417776317", "line": 1, "candidates": [{"number": "T8291417776317", "line": 1, "anchor": "T", "check_digit": true}]}}
+{"name": "wrong_check_digit", "lines": ["スーパーA", "登録番号 T9291417776317"], "expect": {"number": null, "line": null, "candidates": [{"number": "T9291417776317", "line": 1, "anchor": "T", "check_digit": false}]}}
+{"name": "wrong_and_valid", "lines": ["スーパーA", "登録番号 T6398259791907", "T7945807302157"], "expect": {"number": "T6398259791907", "line": 1, "candidates": [{"number": "T6398259791907", "line": 1, "anchor": "T", "check_digit": true}, {"number": "T7945807302157", "line": 2, "anchor": "T", "check_digit": false}]}}
+{"name": "split_over_lines_not_found", "lines": ["スーパーA", "登録番号 T", "8291417776317"], "expect": {"number": null, "line": null, "candidates": []}}
+{"name": "no_number", "lines": ["スーパーA", "牛乳 198", "合計 ¥198"], "expect": {"number": null, "line": null, "candidates": []}}
+{"name": "empty", "lines": [], "expect": {"number": null, "line": null, "candidates": []}}

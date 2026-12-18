@@ -1,0 +1,101 @@
+{
+  "@@locale": "en",
+  "packsTitle": "AI model",
+  "packsNotDownloaded": "To read receipts with AI, download the AI model ({size}). Wi-Fi is recommended. Meanwhile you can still add entries by hand and use the Book, Summary and Export.",
+  "@packsNotDownloaded": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "packsDownload": "Download",
+  "packsDownloadingStarting": "Downloading the AI model…",
+  "packsPaused": "The download is paused. iOS continues it when a connection is available.",
+  "packsVerifying": "Checking the AI model…",
+  "packsFailed": "The AI model could not be downloaded.",
+  "packsVerifyFailed": "The downloaded AI model is not correct. Delete it and download it again.",
+  "packsTryAgain": "Try again",
+  "packsDeleteAndRetry": "Delete and download again",
+  "packsErrorDetail": "Details: {error}",
+  "@packsErrorDetail": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "packsReady": "AI reading is ready.",
+  "packsReadyOk": "OK",
+  "packsSaved": "Saved on this iPhone · {size}",
+  "@packsSaved": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "packsDelete": "Delete AI model",
+  "packsDeleteBody": "Frees {size}. Using AI again needs the {size} download.",
+  "@packsDeleteBody": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "packsDeleted": "The AI model has been deleted.",
+  "packsAfterSubscribe": "You can download the AI model after subscribing.",
+  "packsNotify": "Notify me when the download finishes",
+  "packsNotifySubtitle": "Off unless you turn it on. iOS asks for permission when you do.",
+  "packsNotifyDenied": "Notifications for this app are off in the iOS Settings app.",
+  "packsDiagTitle": "Pack diagnostics",
+  "packsDiagCopy": "Copy diagnostics",
+  "packsDiagCopied": "Diagnostics copied.",
+  "packsBeforeSubscribe": "Reading receipts with AI needs the AI model, which you download after subscribing (about {size}, Wi-Fi recommended). Adding entries by hand works without it.",
+  "@packsBeforeSubscribe": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "packsNoNetwork": "Cannot connect to the internet. Connect to Wi-Fi or another network, then try again.",
+  "packsInterrupted": "The download stopped before it finished. Try again.",
+  "packsNoSpace": "Not enough free space. The AI model needs about {need} free, and {free} is free now. Free about {more}, then try again.",
+  "@packsNoSpace": {
+    "placeholders": {
+      "need": {
+        "type": "String"
+      },
+      "free": {
+        "type": "String"
+      },
+      "more": {
+        "type": "String"
+      }
+    }
+  },
+  "packsNoSpaceSystem": "Not enough free space for the AI model. Free some space on this iPhone, then try again.",
+  "packsUnavailable": "The AI model is not available for this version of the app. Please update the app.",
+  "packsCancelled": "The download was cancelled.",
+  "packsUsage": "AI model files on this iPhone: {size}",
+  "@packsUsage": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "packsProgressSize": "{done} downloaded",
+  "@packsProgressSize": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      }
+    }
+  },
+  "packsKeepOpen": "Keep the app open until the download finishes. If you leave the app, the download may start again from the beginning.",
+  "packsRestarting": "Downloading again from the start…",
+  "packsUnfinished": "The download did not finish."
+}

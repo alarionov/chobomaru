@@ -1,0 +1,136 @@
+{
+ "kind": "quarter",
+ "start": "2027-01-01",
+ "end": "2027-03-31",
+ "total": 168736,
+ "refunds": -1327,
+ "claim_total": 13110,
+ "pending": {
+  "rows": 0,
+  "amount": 0
+ },
+ "by_category": {
+  "treats": {
+   "actual": 18311,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  },
+  "dining_out": {
+   "actual": 61840,
+   "budget": 75000,
+   "remaining": 13160,
+   "over": false
+  },
+  "hobbies": {
+   "actual": 2886,
+   "budget": 24000,
+   "remaining": 21114,
+   "over": false
+  },
+  "clothing": {
+   "actual": 3989,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  },
+  "social": {
+   "actual": 19060,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  },
+  "transport": {
+   "actual": 13110,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  },
+  "other": {
+   "actual": 9834,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  },
+  "food": {
+   "actual": 12125,
+   "budget": 90000,
+   "remaining": 77875,
+   "over": false
+  },
+  "daily_goods": {
+   "actual": 13558,
+   "budget": 15000,
+   "remaining": 1442,
+   "over": false
+  },
+  "regular": {
+   "actual": 14023,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  }
+ },
+ "budget_total": 204000,
+ "budgeted_actual": 90409,
+ "over": false,
+ "over_categories": [],
+ "by_payment_method": {
+  "cash": 31983,
+  "suica": 37991,
+  "paypay": 52107,
+  "card-jcb": 46655
+ },
+ "by_source": {
+  "receipt": 128059,
+  "manual": 30843,
+  "import": 0,
+  "fixed": 9834
+ },
+ "top_shops": [
+  {
+   "store": "mister 浦和東店",
+   "amount": 24329,
+   "rows": 11
+  },
+  {
+   "store": "MOS 浦和東店",
+   "amount": 24237,
+   "rows": 17
+  },
+  {
+   "store": "会社 飲み会",
+   "amount": 19060,
+   "rows": 4
+  },
+  {
+   "store": "セイコーマート北23条 高円寺北口店",
+   "amount": 14023,
+   "rows": 34
+  },
+  {
+   "store": "コクミン 練馬東店",
+   "amount": 13558,
+   "rows": 6
+  }
+ ],
+ "rows": 144,
+ "flagged": 0,
+ "deleted_duplicates": 0,
+ "rejected": 1,
+ "by_group": {
+  "living": {
+   "members": [
+    "living",
+    "food",
+    "daily_goods",
+    "regular"
+   ],
+   "actual": 39706,
+   "budget": 105000,
+   "remaining": 65294,
+   "over": false
+  }
+ },
+ "yoy": null
+}

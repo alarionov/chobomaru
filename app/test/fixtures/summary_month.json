@@ -1,0 +1,185 @@
+{
+ "kind": "month",
+ "start": "2027-03-01",
+ "end": "2027-03-31",
+ "total": 63965,
+ "refunds": 0,
+ "claim_total": 0,
+ "pending": {
+  "rows": 0,
+  "amount": 0
+ },
+ "by_category": {
+  "treats": {
+   "actual": 6644,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  },
+  "dining_out": {
+   "actual": 28390,
+   "budget": 25000,
+   "remaining": -3390,
+   "over": true
+  },
+  "hobbies": {
+   "actual": 1187,
+   "budget": 8000,
+   "remaining": 6813,
+   "over": false
+  },
+  "clothing": {
+   "actual": 3422,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  },
+  "social": {
+   "actual": 9720,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  },
+  "other": {
+   "actual": 3278,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  },
+  "food": {
+   "actual": 2568,
+   "budget": 30000,
+   "remaining": 27432,
+   "over": false
+  },
+  "daily_goods": {
+   "actual": 3332,
+   "budget": 5000,
+   "remaining": 1668,
+   "over": false
+  },
+  "regular": {
+   "actual": 5424,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  }
+ },
+ "variable_by_category": {
+  "treats": {
+   "actual": 6644,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  },
+  "dining_out": {
+   "actual": 28390,
+   "budget": 25000,
+   "remaining": -3390,
+   "over": true
+  },
+  "hobbies": {
+   "actual": 1187,
+   "budget": 8000,
+   "remaining": 6813,
+   "over": false
+  },
+  "clothing": {
+   "actual": 3422,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  },
+  "social": {
+   "actual": 9720,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  },
+  "food": {
+   "actual": 2568,
+   "budget": 30000,
+   "remaining": 27432,
+   "over": false
+  },
+  "daily_goods": {
+   "actual": 3332,
+   "budget": 5000,
+   "remaining": 1668,
+   "over": false
+  },
+  "regular": {
+   "actual": 5424,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  }
+ },
+ "budget_total": 68000,
+ "budgeted_actual": 35477,
+ "variable_budget": 68000,
+ "variable_actual": 60687,
+ "variable_remaining": 7313,
+ "over": false,
+ "over_categories": [
+  "dining_out"
+ ],
+ "by_payment_method": {
+  "cash": 16183,
+  "suica": 19565,
+  "paypay": 15349,
+  "card-jcb": 12868
+ },
+ "by_source": {
+  "receipt": 50967,
+  "manual": 9720,
+  "import": 0,
+  "fixed": 3278
+ },
+ "top_shops": [
+  {
+   "store": "mister 浦和東店",
+   "amount": 14976,
+   "rows": 5
+  },
+  {
+   "store": "会社 飲み会",
+   "amount": 9720,
+   "rows": 2
+  },
+  {
+   "store": "MOS 浦和東店",
+   "amount": 8014,
+   "rows": 4
+  },
+  {
+   "store": "GRANDUO 中野南口店",
+   "amount": 6572,
+   "rows": 5
+  },
+  {
+   "store": "セイコーマート北23条 高円寺北口店",
+   "amount": 5424,
+   "rows": 15
+  }
+ ],
+ "rows": 46,
+ "flagged": 0,
+ "deleted_duplicates": 0,
+ "rejected": 0,
+ "by_group": {
+  "living": {
+   "members": [
+    "living",
+    "food",
+    "daily_goods",
+    "regular"
+   ],
+   "actual": 11324,
+   "budget": 35000,
+   "remaining": 23676,
+   "over": false
+  }
+ },
+ "yoy": null
+}

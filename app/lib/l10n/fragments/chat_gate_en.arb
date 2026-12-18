@@ -1,0 +1,14 @@
+{
+  "@@locale": "en",
+  "chatExperimental": "Experimental",
+  "chatExplainPurpose": "The AI model reads your receipts and answers questions about your own records, right on this iPhone. Nothing leaves the phone.",
+  "chatExplainSize": "The AI model is {size}. Wi-Fi is recommended for the download.",
+  "@chatExplainSize": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "chatExperimentalNote": "Chat is experimental. It answers questions about your own records only and gives no financial, tax or legal advice. Answers may be wrong, so check figures in the Book."
+}

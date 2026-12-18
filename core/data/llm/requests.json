@@ -1,0 +1,564 @@
+{
+ "generated_by": "tools/spec/extract_llm_spec.py",
+ "reference": {
+  "client": "40221aa95fb1e566e527ab67167ab22f0b3d062b7bc340b3b9ca29f4326239c9",
+  "extract_suite": "4d37f97d2d5d0a64fb5368b2c7b58c46352d9a33502719241e72c1ad594ff496",
+  "tools_suite": "7e4f36c83a3461f0e429b677d887d07fd7221ba375786a5120ad5410a938dfa5"
+ },
+ "request": {
+  "model": "local",
+  "seed": 42,
+  "temperature": 0,
+  "enable_thinking": false
+ },
+ "extract": {
+  "prompt": "v3b",
+  "date_mode": "parser",
+  "system": {
+   "model": "Extract the Japanese receipt OCR text into JSON matching the schema. Copy values as printed; never compute, correct or invent a value.\n- Amounts: integer yen; OCR may show ¥ as \\ and full-width digits.\n- date_text: copy the date exactly as printed, without the time (e.g. 令和8年5月11日, R8年05月11日(月), 2026/05/11(月)). Do not convert era years or reformat the date. null if not printed.\n- registration_number: T + 13 digits (登録番号), or null.\n- items: each purchased line; name without marks; amount = the line amount. tax_rate 8 if the line has the reduced-rate mark, else 10. Marks: ※ * ＊ [*] 軽 ◆ ◎ § R 外8 内8 or an 8% column, before or after the name or price, or on the name line above; the legend (e.g. ※印は軽減税率対象) names the mark. Quantity and unit-price lines are not items.\n- adjustments: only discount lines above 合計 with a minus amount (値引, 割引, クーポン, ポイント値引, セット値引, 端数値引): label, amount without the minus sign, tax_rate if shown, else null. Most receipts have none: []. A tax, 対象, 小計, 合計, payment or points line is never an adjustment.\n- subtotal_8 / subtotal_10: the amount on the 8% / 10% 対象 line (else the line naming that rate with an amount, e.g. 合計(税込10%)), as printed; 0 if the rate is absent.\n- tax_8 / tax_10: the tax amount printed for that rate. 0 if the rate does not appear on the receipt. null only if the rate's 対象 amount is printed but no tax amount.\n- total: the 合計; never お預り, お預り合計, 現計, 残高 or お釣り.",
+   "parser": "Extract the Japanese receipt OCR text into JSON matching the schema. Copy values as printed; never compute, correct or invent a value.\n- Amounts: integer yen; OCR may show ¥ as \\ and full-width digits.\n- registration_number: T + 13 digits (登録番号), or null.\n- items: each purchased line; name without marks; amount = the line amount. tax_rate 8 if the line has the reduced-rate mark, else 10. Marks: ※ * ＊ [*] 軽 ◆ ◎ § R 外8 内8 or an 8% column, before or after the name or price, or on the name line above; the legend (e.g. ※印は軽減税率対象) names the mark. Quantity and unit-price lines are not items.\n- adjustments: only discount lines above 合計 with a minus amount (値引, 割引, クーポン, ポイント値引, セット値引, 端数値引): label, amount without the minus sign, tax_rate if shown, else null. Most receipts have none: []. A tax, 対象, 小計, 合計, payment or points line is never an adjustment.\n- subtotal_8 / subtotal_10: the amount on the 8% / 10% 対象 line (else the line naming that rate with an amount, e.g. 合計(税込10%)), as printed; 0 if the rate is absent.\n- tax_8 / tax_10: the tax amount printed for that rate. 0 if the rate does not appear on the receipt. null only if the rate's 対象 amount is printed but no tax amount.\n- total: the 合計; never お預り, お預り合計, 現計, 残高 or お釣り."
+  },
+  "user_prefix": "OCR text:\n",
+  "schema": {
+   "model": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "receipt",
+    "type": "object",
+    "properties": {
+     "merchant": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+     },
+     "date_text": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "minLength": 1,
+      "maxLength": 40
+     },
+     "registration_number": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "pattern": "^T[0-9]{13}$"
+     },
+     "items": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 80,
+      "items": {
+       "type": "object",
+       "properties": {
+        "name": {
+         "type": "string",
+         "minLength": 1,
+         "maxLength": 80
+        },
+        "amount": {
+         "type": "integer",
+         "minimum": 0
+        },
+        "tax_rate": {
+         "type": "integer",
+         "enum": [
+          8,
+          10
+         ]
+        }
+       },
+       "required": [
+        "name",
+        "amount",
+        "tax_rate"
+       ],
+       "additionalProperties": false
+      }
+     },
+     "adjustments": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+       "type": "object",
+       "properties": {
+        "label": {
+         "type": "string",
+         "minLength": 1,
+         "maxLength": 40
+        },
+        "amount": {
+         "type": "integer",
+         "minimum": 1
+        },
+        "tax_rate": {
+         "enum": [
+          8,
+          10,
+          null
+         ]
+        }
+       },
+       "required": [
+        "label",
+        "amount",
+        "tax_rate"
+       ],
+       "additionalProperties": false
+      }
+     },
+     "subtotal_8": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "tax_8": {
+      "type": [
+       "integer",
+       "null"
+      ],
+      "minimum": 0
+     },
+     "subtotal_10": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "tax_10": {
+      "type": [
+       "integer",
+       "null"
+      ],
+      "minimum": 0
+     },
+     "total": {
+      "type": "integer",
+      "minimum": 0
+     }
+    },
+    "required": [
+     "merchant",
+     "date_text",
+     "registration_number",
+     "items",
+     "adjustments",
+     "subtotal_8",
+     "tax_8",
+     "subtotal_10",
+     "tax_10",
+     "total"
+    ],
+    "additionalProperties": false
+   },
+   "parser": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "receipt",
+    "type": "object",
+    "properties": {
+     "merchant": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+     },
+     "registration_number": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "pattern": "^T[0-9]{13}$"
+     },
+     "items": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 80,
+      "items": {
+       "type": "object",
+       "properties": {
+        "name": {
+         "type": "string",
+         "minLength": 1,
+         "maxLength": 80
+        },
+        "amount": {
+         "type": "integer",
+         "minimum": 0
+        },
+        "tax_rate": {
+         "type": "integer",
+         "enum": [
+          8,
+          10
+         ]
+        }
+       },
+       "required": [
+        "name",
+        "amount",
+        "tax_rate"
+       ],
+       "additionalProperties": false
+      }
+     },
+     "adjustments": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+       "type": "object",
+       "properties": {
+        "label": {
+         "type": "string",
+         "minLength": 1,
+         "maxLength": 40
+        },
+        "amount": {
+         "type": "integer",
+         "minimum": 1
+        },
+        "tax_rate": {
+         "enum": [
+          8,
+          10,
+          null
+         ]
+        }
+       },
+       "required": [
+        "label",
+        "amount",
+        "tax_rate"
+       ],
+       "additionalProperties": false
+      }
+     },
+     "subtotal_8": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "tax_8": {
+      "type": [
+       "integer",
+       "null"
+      ],
+      "minimum": 0
+     },
+     "subtotal_10": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "tax_10": {
+      "type": [
+       "integer",
+       "null"
+      ],
+      "minimum": 0
+     },
+     "total": {
+      "type": "integer",
+      "minimum": 0
+     }
+    },
+    "required": [
+     "merchant",
+     "registration_number",
+     "items",
+     "adjustments",
+     "subtotal_8",
+     "tax_8",
+     "subtotal_10",
+     "tax_10",
+     "total"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "max_tokens": 2048
+ },
+ "date_choice": {
+  "system": "You read the OCR text of a Japanese receipt. More than one date is printed on it. Choose the date of the purchase (the date the receipt was issued), not an expiry, campaign, return-deadline or previous-visit date. Reply with JSON only: {\"choice\": one of the candidates exactly as listed, or \"none\" if none of them is the purchase date}.",
+  "max_tokens": 64
+ },
+ "chat": {
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "record_expense",
+     "description": "Record a business expense (経費). Amount is the tax-inclusive amount paid, in whole yen.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "date": {
+        "type": "string",
+        "minLength": 6,
+        "maxLength": 40,
+        "description": "Date paid. Either YYYY-MM-DD, or the date exactly as the user wrote it, e.g. 令和8年2月10日, R8.2.10, 2026年2月10日, Reiwa 8, February 10. Never convert era years (令和/平成) yourself; the app converts them. Relative dates (yesterday, 昨日) must be given as YYYY-MM-DD."
+       },
+       "amount": {
+        "type": "integer",
+        "minimum": 1,
+        "description": "Amount paid in yen, tax included."
+       },
+       "category": {
+        "type": "string",
+        "enum": [
+         "purchases",
+         "taxes_dues",
+         "shipping",
+         "utilities",
+         "travel",
+         "communication",
+         "advertising",
+         "entertainment",
+         "meetings",
+         "insurance",
+         "repairs",
+         "supplies",
+         "books",
+         "welfare",
+         "wages",
+         "outsourcing",
+         "fees",
+         "rent",
+         "misc",
+         "private"
+        ],
+        "description": "Account: purchases=仕入高, taxes_dues=租税公課, shipping=荷造運賃, utilities=水道光熱費, travel=旅費交通費, communication=通信費, advertising=広告宣伝費, entertainment=接待交際費, meetings=会議費, insurance=損害保険料, repairs=修繕費, supplies=消耗品費, books=新聞図書費, welfare=福利厚生費, wages=給料賃金, outsourcing=外注工賃, fees=支払手数料, rent=地代家賃, misc=雑費, private=事業主貸/対象外 (personal). If unclear, call ask_user."
+       },
+       "tax_rate": {
+        "type": "integer",
+        "enum": [
+         0,
+         8,
+         10
+        ],
+        "description": "Consumption tax rate in percent; 8 is the reduced rate (軽減税率)."
+       },
+       "payee": {
+        "type": "string",
+        "maxLength": 80,
+        "description": "Who was paid."
+       },
+       "description": {
+        "type": "string",
+        "maxLength": 200
+       }
+      },
+      "required": [
+       "date",
+       "amount",
+       "category"
+      ],
+      "additionalProperties": false
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "record_income",
+     "description": "Record income received (収入). Amount is the gross amount before withholding tax.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "date": {
+        "type": "string",
+        "minLength": 6,
+        "maxLength": 40,
+        "description": "Date received. Either YYYY-MM-DD, or the date exactly as the user wrote it, e.g. 令和8年2月10日, R8.2.10, 2026年2月10日, Reiwa 8, February 10. Never convert era years (令和/平成) yourself; the app converts them. Relative dates (yesterday, 昨日) must be given as YYYY-MM-DD."
+       },
+       "amount": {
+        "type": "integer",
+        "minimum": 1,
+        "description": "Gross amount in yen, before withholding."
+       },
+       "income_type": {
+        "type": "string",
+        "enum": [
+         "business",
+         "miscellaneous",
+         "salary",
+         "real_estate",
+         "dividend"
+        ],
+        "description": "business=事業所得, miscellaneous=雑所得, salary=給与所得, real_estate=不動産所得, dividend=配当所得."
+       },
+       "payer": {
+        "type": "string",
+        "maxLength": 80
+       },
+       "withholding_tax": {
+        "type": "integer",
+        "minimum": 0,
+        "description": "源泉徴収税額 in yen, if any."
+       }
+      },
+      "required": [
+       "date",
+       "amount",
+       "income_type"
+      ],
+      "additionalProperties": false
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "categorize_item",
+     "description": "Change the expense category of an entry that is already recorded, identified by its entry number shown in the app.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "entry_id": {
+        "type": "integer",
+        "minimum": 1
+       },
+       "category": {
+        "type": "string",
+        "enum": [
+         "purchases",
+         "taxes_dues",
+         "shipping",
+         "utilities",
+         "travel",
+         "communication",
+         "advertising",
+         "entertainment",
+         "meetings",
+         "insurance",
+         "repairs",
+         "supplies",
+         "books",
+         "welfare",
+         "wages",
+         "outsourcing",
+         "fees",
+         "rent",
+         "misc",
+         "private"
+        ],
+        "description": "Accounts as in record_expense."
+       }
+      },
+      "required": [
+       "entry_id",
+       "category"
+      ],
+      "additionalProperties": false
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "lookup_tax_rule",
+     "description": "Look up an explanation of a Japanese income tax rule from the app's offline reference. Use for questions about how a rule works.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "topic": {
+        "type": "string",
+        "enum": [
+         "medical_expense_deduction",
+         "furusato_nozei",
+         "blue_return",
+         "reduced_tax_rate",
+         "invoice_system",
+         "basic_deduction",
+         "social_insurance_deduction",
+         "life_insurance_deduction",
+         "depreciation",
+         "filing_deadline",
+         "withholding_tax"
+        ]
+       },
+       "tax_year": {
+        "type": "integer",
+        "minimum": 2019,
+        "maximum": 2030
+       }
+      },
+      "required": [
+       "topic"
+      ],
+      "additionalProperties": false
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "set_deduction",
+     "description": "Set the total amount paid for an income deduction (所得控除) for a tax year. Amount is what was paid; the app computes the deductible amount.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "deduction_type": {
+        "type": "string",
+        "enum": [
+         "medical_expenses",
+         "furusato_nozei",
+         "social_insurance",
+         "life_insurance",
+         "earthquake_insurance",
+         "small_business_mutual_aid",
+         "donation"
+        ],
+        "description": "medical_expenses=医療費控除, furusato_nozei=ふるさと納税(寄附金控除), social_insurance=社会保険料控除, life_insurance=生命保険料控除, earthquake_insurance=地震保険料控除, small_business_mutual_aid=小規模企業共済等掛金控除 (incl. iDeCo), donation=other 寄附金控除."
+       },
+       "amount": {
+        "type": "integer",
+        "minimum": 1,
+        "description": "Total paid in yen for the year."
+       },
+       "tax_year": {
+        "type": "integer",
+        "minimum": 2019,
+        "maximum": 2030
+       }
+      },
+      "required": [
+       "deduction_type",
+       "amount",
+       "tax_year"
+      ],
+      "additionalProperties": false
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "ask_user",
+     "description": "Ask the user for information that is required to complete their request but is missing. Do not guess missing amounts or dates.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "question": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200
+       },
+       "missing": {
+        "type": "string",
+        "enum": [
+         "amount",
+         "date",
+         "category",
+         "tax_year",
+         "other"
+        ]
+       }
+      },
+      "required": [
+       "question"
+      ],
+      "additionalProperties": false
+     }
+    }
+   }
+  ],
+  "strict_prompt": "\n\nRules: When the message gives everything a tool needs, call the tool at once; do not ask for confirmation. Ask the user only by calling ask_user, never in plain text. Route every question about a tax rule to lookup_tax_rule; do not answer it from memory.",
+  "max_tokens": 512,
+  "tool_choice": null
+ }
+}

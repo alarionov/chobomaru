@@ -1,0 +1,104 @@
+{
+  "@@locale": "en",
+  "correctionTitle": "Correct / save",
+  "correctionMerchant": "Shop",
+  "correctionDate": "Date (YYYY-MM-DD)",
+  "correctionTotal": "Total (¥)",
+  "correctionRegistration": "Registration number (T + 13 digits)",
+  "correctionCategory": "Category",
+  "correctionPayment": "Payment",
+  "correctionItems": "Items ({count})",
+  "@correctionItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "correctionItemName": "Name",
+  "correctionItemYen": "¥",
+  "correctionItemTax": "%",
+  "correctionAddItem": "Add item",
+  "correctionSave": "Save",
+  "correctionDiscard": "Discard",
+  "correctionErrWholeYen": "whole yen amount",
+  "correctionErrDate": "date YYYY-MM-DD",
+  "correctionErrRegistration": "T + 13 digits, or empty",
+  "correctionErrYen": "yen",
+  "correctionErrPercent": "%",
+  "correctionErrRequired": "required",
+  "correctionErrComposing": "finish typing first",
+  "correctionFixFields": "Fix the marked fields",
+  "correctionNotSavedTitle": "Not saved to the book",
+  "correctionNotSavedBody": "The household book is not open ({detail}).",
+  "@correctionNotSavedBody": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "correctionSaveFailedTitle": "Could not save to the book",
+  "correctionSavedTitle": "Saved",
+  "correctionSavedBody": "Added to the book: {shop} {total} on {date}.",
+  "@correctionSavedBody": {
+    "placeholders": {
+      "shop": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "correctionDupTitle": "Possible duplicate",
+  "correctionDupBody": "{shop} {total} on {date} looks like an earlier purchase:\n{oldShop} {oldTotal} on {oldDate}.\n\nIt is held (not counted) until you choose.",
+  "@correctionDupBody": {
+    "placeholders": {
+      "shop": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      },
+      "oldShop": {
+        "type": "String"
+      },
+      "oldTotal": {
+        "type": "String"
+      },
+      "oldDate": {
+        "type": "String"
+      }
+    }
+  },
+  "correctionDupDrop": "Drop",
+  "correctionDupKeep": "Keep",
+  "correctionKeptTitle": "Kept",
+  "correctionKeptBody": "Added to the book, marked as a possible duplicate.",
+  "correctionDroppedTitle": "Dropped",
+  "correctionDroppedBody": "Not added to the book.",
+  "correctionDecisionFailedTitle": "Decision failed",
+  "correctionDecisionFailedBody": "The receipt stays held (not counted). Decide it later on the Book page.\n{detail}",
+  "@correctionDecisionFailedBody": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "correctionOutcomeTitle": "Book: {outcome}",
+  "@correctionOutcomeTitle": {
+    "placeholders": {
+      "outcome": {
+        "type": "String"
+      }
+    }
+  }
+}

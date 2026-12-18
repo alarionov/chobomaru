@@ -1,0 +1,57 @@
+{
+  "@@locale": "en",
+  "shellTabScan": "Scan",
+  "shellTabBook": "Book",
+  "shellTabSummary": "Summary",
+  "shellTabChat": "Chat",
+  "shellTabSettings": "Settings",
+  "shellOk": "OK",
+  "shellCancel": "Cancel",
+  "shellBookOldSchema": "Your book was from an older version; it was saved as {file} and a new book was started.",
+  "@shellBookOldSchema": {
+    "placeholders": {
+      "file": {
+        "type": "String"
+      }
+    }
+  },
+  "shellGpuFallback": "Graphics chip failed; using CPU",
+  "keyboardDone": "Done",
+  "keyboardHide": "Hide the keyboard",
+  "shellBookMigrated": "Your book was updated to the new format. A copy of the old one was kept on this phone.",
+  "shellBookUpdating": "Updating your book…",
+  "shellBookUpdatingHint": "This happens once after an app update. Book, Summary and Scan open when it is done.",
+  "shellBookUpdatingPercent": "{percent}% done",
+  "@shellBookUpdatingPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "shellBookUpdateFailed": "Your book could not be updated. It was kept as it was, and a copy from before the update is saved as {file}.",
+  "@shellBookUpdateFailed": {
+    "placeholders": {
+      "file": {
+        "type": "String"
+      }
+    }
+  },
+  "shellBookUpdateFailedNoCopy": "Your book could not be updated. It was kept as it was.",
+  "shellStorageFull": "Your phone is out of storage, so nothing was saved. Free up some space, then try again.",
+  "@shellStorageFull": {
+    "description": "Any write failed because the device storage is full (ENOSPC). Plain: nothing was changed."
+  },
+  "shellBookUpdatingStep": "Updating from version {from} to version {to}.",
+  "@shellBookUpdatingStep": {
+    "placeholders": {
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
+  },
+  "shellNewerBook": "This book was made by a newer version of the app. Update the app to open it. Your data is unchanged."
+}

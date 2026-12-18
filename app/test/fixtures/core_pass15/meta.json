@@ -1,0 +1,23 @@
+{
+ "core": {
+  "checks_reference_sha256": {
+   "checks": "d9fe68c7a65127c177bf2894c7ff00c7c1294c0137aba87009bb3e436c43e359",
+   "checks_v3": "474744d6128f86f42b98cfef885d4ae60537a3ef79df01b8b1ca0306e7af7d5b",
+   "review": "c907f7a07ce05465b2cca13c78a4224db0e8158744e416e70e7d25f57ead0cdc",
+   "tax": "7bbadee93497c51e617b0eb51fdb20e2e4c748abddcb3a03c944b0c7507ee3a3"
+  },
+  "core": "0.1.0",
+  "dates_reference_sha256": "11d793ae552ed73eff4aebbb688da0352b54919164c6deafcb86bf8c58e637eb",
+  "llama_build": null,
+  "ort": null,
+  "spec_hash": "c5b826e698a37160cd2abb24275fa8e3ebc32fe60851a7f5929c56b2a2165516",
+  "unicode": "15.0.0"
+ },
+ "snapshot": "pass15g",
+ "build_id": {
+  "name": "pass15g",
+  "source_hash": "d41fa45e9b4a7af7"
+ },
+ "source_hash": "d41fa45e9b4a7af7",
+ "source": "python binding, invented data (tool/core_pass15/record.sh, record.py)"
+}

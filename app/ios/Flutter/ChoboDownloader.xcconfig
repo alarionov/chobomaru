@@ -1,0 +1,20 @@
+// The ChoboDownloader extension (store-packs builds only; added to the project by tools/ios/pack-extension.rb).
+// Generated.xcconfig gives FLUTTER_BUILD_NAME / FLUTTER_BUILD_NUMBER, so the extension's version and build equal the
+// app's (App Store validation requires it). Nothing of chobo_native.xcconfig (the core is not linked here).
+#include "Generated.xcconfig"
+PRODUCT_NAME = $(TARGET_NAME)
+PRODUCT_BUNDLE_IDENTIFIER = ai.kmgn.chobomaru.downloader
+MARKETING_VERSION = $(FLUTTER_BUILD_NAME)
+CURRENT_PROJECT_VERSION = $(FLUTTER_BUILD_NUMBER)
+INFOPLIST_FILE = ChoboDownloader/Info.plist
+GENERATE_INFOPLIST_FILE = YES
+INFOPLIST_KEY_CFBundleDisplayName = ChoboDownloader
+CODE_SIGN_ENTITLEMENTS = ChoboDownloader/ChoboDownloader.entitlements
+CODE_SIGN_STYLE = Automatic
+IPHONEOS_DEPLOYMENT_TARGET = 26.4
+TARGETED_DEVICE_FAMILY = 1
+SDKROOT = iphoneos
+SWIFT_VERSION = 5.0
+SKIP_INSTALL = YES
+APPLICATION_EXTENSION_API_ONLY = YES
+LD_RUNPATH_SEARCH_PATHS = $(inherited) @executable_path/Frameworks @executable_path/../../Frameworks

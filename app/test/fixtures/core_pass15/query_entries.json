@@ -1,0 +1,207 @@
+{
+ "row_page1": {
+  "level": "row",
+  "entries": [
+   {
+    "row_id": "rcpt-20261207T120000000-dddd0004",
+    "artifact_id": "rcpt-20261207T120000000-dddd0004",
+    "date": "2026-12-07",
+    "shop": "喫茶 ひなた",
+    "amount": 450,
+    "category": "dining_out",
+    "payment_method": "cash",
+    "source": "receipt_photo",
+    "state": "counted",
+    "origin": "rule",
+    "items_n": 1,
+    "split": false,
+    "note": "",
+    "status": "posted",
+    "currency": "JPY"
+   },
+   {
+    "row_id": "rcpt-20261207T090000000-cccc0003",
+    "artifact_id": "rcpt-20261207T090000000-cccc0003",
+    "date": "2026-12-07",
+    "shop": "喫茶 ひなた",
+    "amount": 450,
+    "category": "dining_out",
+    "payment_method": "cash",
+    "source": "receipt_photo",
+    "state": "counted",
+    "origin": "rule",
+    "items_n": 1,
+    "split": false,
+    "note": "",
+    "status": "posted",
+    "currency": "JPY"
+   },
+   {
+    "row_id": "manual-2",
+    "artifact_id": "manual-2",
+    "date": "2026-12-06",
+    "shop": "八百屋",
+    "amount": 640,
+    "category": "food",
+    "payment_method": "cash",
+    "source": "manual",
+    "state": "counted",
+    "origin": "user",
+    "items_n": 1,
+    "split": false,
+    "note": "",
+    "status": "posted",
+    "currency": "JPY"
+   }
+  ],
+  "totals": {
+   "count": 7,
+   "amount": 5420,
+   "pending": {
+    "count": 0,
+    "amount": 0
+   },
+   "other_currencies": []
+  },
+  "next": "5b22726f777c646174655f64657363222c3634302c22323032362d31322d3036222c342c305d"
+ },
+ "row_page2": {
+  "level": "row",
+  "entries": [
+   {
+    "row_id": "manual-1",
+    "artifact_id": "manual-1",
+    "date": "2026-12-06",
+    "shop": "八百屋",
+    "amount": 640,
+    "category": "food",
+    "payment_method": "cash",
+    "source": "manual",
+    "state": "counted",
+    "origin": "user",
+    "items_n": 1,
+    "split": false,
+    "note": "",
+    "status": "posted",
+    "currency": "JPY"
+   },
+   {
+    "row_id": "rcpt-20261205T160000000-bbbb0002",
+    "artifact_id": "rcpt-20261205T160000000-bbbb0002",
+    "date": "2026-12-05",
+    "shop": "テスト商店 本町店",
+    "amount": 1080,
+    "category": "food",
+    "payment_method": "cash",
+    "source": "receipt_photo",
+    "state": "counted",
+    "origin": "rule",
+    "items_n": 3,
+    "split": false,
+    "note": "",
+    "status": "posted",
+    "currency": "JPY"
+   },
+   {
+    "row_id": "rcpt-20261205T150000000-aaaa0001",
+    "artifact_id": "rcpt-20261205T150000000-aaaa0001",
+    "date": "2026-12-05",
+    "shop": "テスト商店 本町店",
+    "amount": 1080,
+    "category": "food",
+    "payment_method": "cash",
+    "source": "receipt_photo",
+    "state": "counted",
+    "origin": "rule",
+    "items_n": 3,
+    "split": false,
+    "note": "",
+    "status": "posted",
+    "currency": "JPY"
+   }
+  ],
+  "totals": {
+   "count": 7,
+   "amount": 5420,
+   "pending": {
+    "count": 0,
+    "amount": 0
+   },
+   "other_currencies": []
+  },
+  "next": "5b22726f777c646174655f64657363222c313038302c22323032362d31322d3035222c322c305d"
+ },
+ "item_level": {
+  "level": "item",
+  "entries": [
+   {
+    "artifact_id": "rcpt-20261205T143200000-aaaa0001",
+    "idx": 2,
+    "name": "洗剤",
+    "amount": 500,
+    "category": "food",
+    "origin": "user",
+    "date": "2026-12-05",
+    "shop": "テスト商店 本町店",
+    "row_id": "rcpt-20261205T143200000-aaaa0001",
+    "state": "counted",
+    "status": "posted",
+    "currency": "JPY"
+   },
+   {
+    "artifact_id": "rcpt-20261205T143200000-aaaa0001",
+    "idx": 1,
+    "name": "食パン",
+    "amount": 280,
+    "category": "food",
+    "origin": "user",
+    "date": "2026-12-05",
+    "shop": "テスト商店 本町店",
+    "row_id": "rcpt-20261205T143200000-aaaa0001",
+    "state": "counted",
+    "status": "posted",
+    "currency": "JPY"
+   },
+   {
+    "artifact_id": "rcpt-20261205T143200000-aaaa0001",
+    "idx": 0,
+    "name": "牛乳",
+    "amount": 300,
+    "category": "food",
+    "origin": "user",
+    "date": "2026-12-05",
+    "shop": "テスト商店 本町店",
+    "row_id": "rcpt-20261205T143200000-aaaa0001",
+    "state": "counted",
+    "status": "posted",
+    "currency": "JPY"
+   }
+  ],
+  "totals": {
+   "count": 3,
+   "amount": 1080,
+   "adjustments": 0,
+   "unallocated": 0,
+   "pending": {
+    "count": 0,
+    "amount": 0,
+    "adjustments": 0,
+    "unallocated": 0
+   },
+   "other_currencies": []
+  },
+  "next": null
+ },
+ "unsupported": {
+  "rc": 2,
+  "error": {
+   "code": "unsupported",
+   "message": "query_entries: group_by is not supported yet",
+   "status": 2
+  }
+ },
+ "_build_id": {
+  "name": "pass15g",
+  "source_hash": "d41fa45e9b4a7af7"
+ }
+}

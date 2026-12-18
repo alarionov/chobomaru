@@ -1,0 +1,7 @@
+{
+  "@@locale": "ja",
+  "chatExperimental": "試験版",
+  "chatExplainPurpose": "AIモデルは、このiPhoneの中でレシートを読み取り、あなたの記録についての質問に答えます。データがiPhoneの外に出ることはありません。",
+  "chatExplainSize": "AIモデルのサイズは{size}です。ダウンロードにはWi-Fiをおすすめします。",
+  "chatExperimentalNote": "チャットは試験版です。あなた自身の記録についての質問にだけ答え、お金・税金・法律の助言はしません。答えが間違っていることがあるので、金額は家計簿で確かめてください。"
+}

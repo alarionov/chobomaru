@@ -1,0 +1,215 @@
+{
+  "bookPrevMonth": "前の月",
+  "bookNextMonth": "次の月",
+  "bookPickMonth": "月を選ぶ",
+  "bookPrevYear": "前の年",
+  "bookNextYear": "次の年",
+  "bookTotal": "合計",
+  "bookRefunds": "返金",
+  "bookColDate": "日付",
+  "bookColShop": "店舗",
+  "bookColCategory": "カテゴリ",
+  "bookColPayment": "支払方法",
+  "bookColAmount": "金額",
+  "bookSourceReceipt": "レシート",
+  "bookSourceManual": "手入力",
+  "bookSourceImport": "取込",
+  "bookSourceFixed": "固定費",
+  "bookEmptyMonth": "この月の記録はありません。",
+  "bookNoBook": "帳簿がありません",
+  "bookNoBookHint": "帳簿を開けませんでした。設定を確認するか、アプリを再起動してください。",
+  "bookRetry": "再試行",
+  "bookPossibleDuplicate": "重複の可能性",
+  "bookKeep": "残す",
+  "bookDrop": "捨てる",
+  "bookKeptSnack": "残しました。",
+  "bookDroppedSnack": "捨てました。",
+  "bookDetailTitle": "記録",
+  "bookFieldStatus": "状態",
+  "bookStatusPosted": "確定",
+  "bookStatusPending": "未確定",
+  "bookFieldSource": "入力元",
+  "bookFieldClaim": "請求",
+  "bookYes": "はい",
+  "bookFieldNote": "メモ",
+  "bookReceiptImage": "レシート写真",
+  "bookNoReceiptImage": "この記録にはレシート写真がありません。",
+  "bookEdit": "編集",
+  "bookEditUnavailable": "編集はまだできません。削除して入力し直してください。",
+  "bookDelete": "削除",
+  "bookDeleted": "削除しました。",
+  "bookUndo": "元に戻す",
+  "bookUndone": "元に戻しました。",
+  "bookAddEntry": "記録を追加",
+  "bookAmountHelp": "整数の円。返金はマイナスで入力。",
+  "bookAmountRequired": "金額を入力してください。",
+  "bookAmountInvalid": "0以外の整数の円で入力してください。",
+  "bookCategoryRequired": "カテゴリを選んでください。",
+  "bookPaymentRequired": "支払方法を選んでください。",
+  "bookSave": "保存",
+  "bookSaved": "保存しました。",
+  "bookNotSavedTitle": "保存されませんでした",
+  "bookMonthShort": "{month}月",
+  "@bookMonthShort": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "bookPendingRows": "未確定（{count}件）",
+  "@bookPendingRows": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bookLoadFailed": "帳簿を読み込めませんでした：{error}",
+  "@bookLoadFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "bookActionFailed": "失敗しました：{error}",
+  "@bookActionFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "bookUndoFailed": "元に戻せませんでした：{error}",
+  "@bookUndoFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "bookSaveFailed": "保存できませんでした：{error}",
+  "@bookSaveFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "bookRejectedBody": "記録は追加されませんでした（理由：{outcome}）。",
+  "@bookRejectedBody": {
+    "placeholders": {
+      "outcome": {
+        "type": "String"
+      }
+    }
+  },
+  "bookEditTitle": "記録を編集",
+  "bookEdited": "変更を保存しました。",
+  "bookEditUnsupportedTitle": "この記録は編集できません",
+  "bookEditUnsupportedMixed": "複数の支払方法で払った記録です。このような記録の編集にはまだ対応していません。削除して入力し直してください。",
+  "bookEditUnsupportedForeign": "外貨の記録です。このような記録の編集にはまだ対応していません。削除して入力し直してください。",
+  "bookPaymentMixed": "複数",
+  "bookNotConverted": "ほかに {amounts}（円に換算していません）",
+  "dupMenuItem": "重複を探す",
+  "dupTitle": "重複を探す",
+  "dupUnavailable": "重複を探すのは、家計簿の更新が終わってから使えます。何も変更していません。",
+  "dupLoadFailed": "重複を探せませんでした：{error}",
+  "@dupLoadFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "dupNone": "重複は見つかりませんでした。",
+  "dupExactTitle": "まったく同じレシート",
+  "dupExactHint": "同じレシートが2回以上保存されています。",
+  "dupSavedTimes": "{n}回保存",
+  "@dupSavedTimes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dupRemoveExtra": "余分な{n}件を削除（最初の1件を残す）…",
+  "@dupRemoveExtra": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dupExactSheetTitle": "余分な重複を削除しますか？",
+  "dupKeepsEarliest": "各レシートの最初に保存した1件は家計簿に残ります。次を削除します：",
+  "dupSameSheetTitle": "同じレシートとして、ほかを削除しますか？",
+  "dupKeeps": "家計簿に残す：{entry}。次を削除します：",
+  "@dupKeeps": {
+    "placeholders": {
+      "entry": {
+        "type": "String"
+      }
+    }
+  },
+  "dupLeaving": "合計から −{amount}",
+  "@dupLeaving": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "dupRemoveN": "{n}件を削除",
+  "@dupRemoveN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dupRemoved": "{n}件を削除しました。",
+  "@dupRemoved": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dupContentTitle": "内容が同じ",
+  "dupContentHint": "店名・日付・合計・品目が同じで、写真が異なるレシートです。",
+  "dupReceiptN": "レシート{n}",
+  "@dupReceiptN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dupMatch": "一致",
+  "dupSame": "同じ",
+  "dupDiffers": "異なる",
+  "dupFieldItems": "品目",
+  "dupFieldPhoto": "写真",
+  "dupActionSame": "同じレシート",
+  "dupActionSeparate": "別々の買い物",
+  "dupActionLater": "あとで",
+  "dupSameLeaves": "同じレシートなら：合計から −{amount}",
+  "@dupSameLeaves": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "dupSeparateDone": "別々の買い物として記録しました。今後は表示しません。",
+  "dupLaterDone": "次回まで表示しません。",
+  "bookItemsTitle": "品目",
+  "bookItemsHint": "品目をタップすると、別の分類に移せます。変わるのはこのレシートだけです。",
+  "bookItemMoveTitle": "{name}（{amount}）の移動先:",
+  "bookItemMoved": "{amount}: {from} → {to}",
+  "bookItemUnchanged": "変更はありません。",
+  "bookItemMoveUndone": "品目を元の分類に戻しました。",
+  "bookChangedInBook": "帳簿で変更"
+}

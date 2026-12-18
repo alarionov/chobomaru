@@ -1,0 +1,134 @@
+{
+  "@@locale": "ja",
+  "summaryTitle": "集計",
+  "summaryKindMonth": "月",
+  "summaryKindQuarter": "四半期",
+  "summaryKindYtd": "年初来",
+  "summaryKindYear": "年",
+  "summaryPeriodQuarter": "{year}年 第{n}四半期",
+  "@summaryPeriodQuarter": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "summaryPeriodYear": "{year}年",
+  "@summaryPeriodYear": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "summaryPeriodYtd": "{year}年 年初来",
+  "@summaryPeriodYtd": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "summaryPrev": "前の期間",
+  "summaryNext": "次の期間",
+  "summaryEmptyNoBook": "家計簿がまだ開かれていません。",
+  "summaryNoData": "この期間の記録はありません。",
+  "summaryLoadError": "集計を読み込めませんでした。",
+  "summaryRetry": "再試行",
+  "summaryLabelTotal": "合計",
+  "summaryLabelRefunds": "返金",
+  "summaryLabelPending": "保留中",
+  "summaryLabelRows": "件数",
+  "summaryLabelShop": "店",
+  "summaryLabelAmount": "金額",
+  "summaryLabelGroups": "グループ",
+  "summaryDonutOther": "その他",
+  "summaryBlockCategory": "カテゴリ別",
+  "summaryBlockBudget": "予算と実績",
+  "summaryBlockPayment": "支払方法別",
+  "summaryBlockSource": "入力元別",
+  "summaryBlockTrend": "月ごとの推移",
+  "summaryBlockShops": "よく行った店",
+  "summaryOverBy": "{amount} 超過",
+  "@summaryOverBy": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "summaryUnsupported": "未対応のブロックです: {type}",
+  "@summaryUnsupported": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "summaryMonthN": "{n}月",
+  "@summaryMonthN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "summarySourceReceipt": "レシート",
+  "summarySourceManual": "手入力",
+  "summarySourceImport": "取り込み",
+  "summarySourceFixed": "固定費",
+  "summaryPagesLabel": "集計のページ",
+  "summaryPageBudget": "予算",
+  "summaryPageFixed": "固定費",
+  "summaryPagePayment": "支払方法",
+  "summaryPageCharts": "グラフ",
+  "summaryBlockVariable": "やりくり費",
+  "summaryLabelVariableTotal": "合計",
+  "summaryBlockSpending": "支出計",
+  "summaryBlockFixed": "固定費",
+  "summaryBlockForeign": "外貨の固定費",
+  "summaryLabelSubtotal": "小計",
+  "summaryLabelCategory": "費目",
+  "summaryLabelBudget": "予算",
+  "summaryLabelActual": "実績",
+  "summaryLabelRemaining": "残り",
+  "summaryLabelItem": "項目",
+  "summaryLabelPaymentMethod": "支払方法",
+  "summaryNoFixed": "固定費はまだありません。",
+  "fixedAdd": "固定費を追加",
+  "fixedManage": "固定費を編集",
+  "fixedListTitle": "固定費",
+  "fixedNewTitle": "固定費を追加",
+  "fixedEditTitle": "固定費を編集",
+  "fixedLabel": "名前",
+  "fixedAmount": "毎月の金額",
+  "fixedCurrency": "通貨",
+  "fixedDay": "支払日（毎月）",
+  "fixedCategory": "費目",
+  "fixedPayment": "支払方法",
+  "fixedFrom": "開始月",
+  "fixedTo": "終了月",
+  "fixedHasEnd": "終了月を決める",
+  "fixedSave": "保存",
+  "fixedCancel": "キャンセル",
+  "fixedDelete": "削除",
+  "fixedEdit": "編集",
+  "fixedPrevMonth": "前の月",
+  "fixedNextMonth": "次の月",
+  "fixedDeleteTitle": "「{label}」を削除しますか？",
+  "fixedDeleteBody": "毎月の予算から外れます。",
+  "fixedInUse": "この固定費には家計簿の記録があるため削除できません。終了月を設定するか、先にその記録を削除してください。",
+  "fixedOverlap": "この費目には予算も設定されています。支出計の予算に二重に数えられるので、固定費には専用の費目を使ってください。",
+  "fixedErrLabel": "名前を入力してください。",
+  "fixedErrAmount": "金額を入力してください。",
+  "fixedErrDay": "1〜31の日を入力してください。",
+  "fixedErrTo": "終了月は開始月より前にできません。",
+  "fixedErrChoose": "選んでください。",
+  "fixedSaveError": "保存できませんでした：{detail}",
+  "fixedLoadError": "固定費を読み込めませんでした。",
+  "fixedRowSummary": "{amount}・毎月{day}日・{from}〜{to}",
+  "fixedOpenEnded": "終了なし"
+}

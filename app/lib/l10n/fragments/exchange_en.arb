@@ -1,0 +1,477 @@
+{
+  "@@locale": "en",
+  "exchangeExport": "Export",
+  "exchangeImport": "Import",
+  "exchangeHint": "You choose where the file goes, in Files. Nothing is uploaded.",
+  "exchangeExportTitle": "Export the book",
+  "exchangeKindBook": "Book and settings (.chobo.zip)",
+  "exchangeKindBookHint": "This app can import it again. The sheet inside opens in a spreadsheet.",
+  "exchangeKindCsv": "Sheet only (.csv)",
+  "exchangeKindCsvHint": "For a spreadsheet app. This app cannot import it back.",
+  "exchangeWithPassword": "With password",
+  "exchangePasswordNote": "Only this app can open a password-protected file.",
+  "exchangeContinue": "Continue",
+  "exchangeSetPasswordTitle": "Set a password",
+  "exchangePassword": "Password",
+  "exchangePasswordAgain": "Password again",
+  "exchangeShowPassword": "Show password",
+  "exchangeHidePassword": "Hide password",
+  "exchangeTooShort": "At least {n} characters.",
+  "@exchangeTooShort": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeMismatch": "The two passwords are different.",
+  "exchangeStrengthFair": "Strength: fair. Longer is stronger.",
+  "exchangeStrengthGood": "Strength: good.",
+  "exchangeStrengthStrong": "Strength: strong.",
+  "exchangeForgetTitle": "Keep this password safe",
+  "exchangeForgetBody": "If you forget this password, nobody can open the file: not you, not this app, not anyone. It cannot be recovered or reset.",
+  "exchangeForgetOk": "I understand, save",
+  "exchangeSaved": "{name}: Saved",
+  "@exchangeSaved": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeOpenPasswordTitle": "This file has a password",
+  "exchangeWrongPassword": "Wrong password, or the file is damaged. Try again.",
+  "exchangeOpen": "Open",
+  "exchangeNotABook": "This is not a book file from this app.",
+  "exchangeNewer": "This file was made by a newer version of this app. Update the app, then import it.",
+  "exchangeDamaged": "This file is damaged and cannot be imported.",
+  "exchangeProtectedUnsupported": "This file has a password. This version of the app cannot open password-protected files yet.",
+  "exchangeEmptyPassword": "Enter the password.",
+  "exchangeInvalidPassword": "This password contains characters that cannot be used. Type it again.",
+  "exchangeNoMemory": "Not enough memory for the password step. Close other apps and try again.",
+  "exchangeFileAccess": "Could not read or write the temporary file. Check the free space and try again.",
+  "exchangeContainerFailed": "The password step could not finish. Try again.",
+  "exchangeFailed": "Could not finish: {detail}",
+  "@exchangeFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeNoBook": "The book is not open.",
+  "exchangePreviewTitle": "Check before importing",
+  "exchangePreviewFile": "File made {date} (app version {version})",
+  "@exchangePreviewFile": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangePreviewRows": "Rows to add: {n}",
+  "@exchangePreviewRows": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangePreviewDates": "Dates: {from} to {to}",
+  "@exchangePreviewDates": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangePreviewTotal": "Total: {amount}",
+  "@exchangePreviewTotal": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangePreviewDuplicates": "Marked as possible duplicates in the file: {n}",
+  "@exchangePreviewDuplicates": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangePreviewHeld": "Rows set aside (unknown category or payment method): {n}",
+  "@exchangePreviewHeld": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangePreviewSameFile": "This file was already imported into this book. No rows would be added.",
+  "exchangePreviewSettings": "Settings added or updated: {categories} categories, {rules} rules, {budgets} budgets, {methods} payment methods, {fixed} fixed costs.",
+  "@exchangePreviewSettings": {
+    "placeholders": {
+      "categories": {
+        "type": "int"
+      },
+      "rules": {
+        "type": "int"
+      },
+      "budgets": {
+        "type": "int"
+      },
+      "methods": {
+        "type": "int"
+      },
+      "fixed": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangePreviewForeign": "plus {currency} {amount}, not converted",
+  "@exchangePreviewForeign": {
+    "placeholders": {
+      "currency": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangePreviewKeeps": "Nothing in this book is removed.",
+  "exchangePreviewNoDetails": "{n, plural, =1{1 row will be restored without its details.} other{{n} rows will be restored without their details.}}",
+  "@exchangePreviewNoDetails": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangePreviewRephoto": "A receipt photographed again after a restore is not recognised as a duplicate.",
+  "exchangeNoPhotos": "Receipt photos are not included in the file.",
+  "exchangeConfirm": "Import",
+  "exchangeImported": "Imported {n} rows.",
+  "@exchangeImported": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeUndo": "Undo",
+  "exchangeUndone": "Import undone.",
+  "exchangeReceiptText": "Text read from receipts",
+  "exchangeTextMasked": "Hide private numbers",
+  "exchangeTextMaskedHint": "Numbers such as card or phone numbers are hidden.",
+  "exchangeTextFull": "All text",
+  "exchangeTextFullHint": "As it was read, card and phone numbers included.",
+  "exchangeTextNone": "No text",
+  "exchangeTextNoneHint": "The read text is left out. Your purchases are exported as usual.",
+  "exchangePreviewMarkedHint": "They come back marked. You decide on each one in the Book. Every other row is added.",
+  "exchangeNotImported": "{n, plural, =1{1 entry was not imported.} other{{n} entries were not imported.}}",
+  "@exchangeNotImported": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeNotImportedTitle": "Import finished",
+  "exchangeNotImportedRest": "Everything else in the file was imported.",
+  "exchangeNotImportedShow": "See the list",
+  "exchangeNotImportedOk": "OK",
+  "exchangeNotImportedListTitle": "Not imported",
+  "exchangeNotImportedListHint": "These entries of the file were left out. Your book has everything else. You can add one by hand if you need it.",
+  "exchangeNotImportedLine": "Line {line} of the sheet",
+  "@exchangeNotImportedLine": {
+    "placeholders": {
+      "line": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeNotImportedPending": "Entry not counted yet (no. {n})",
+  "@exchangeNotImportedPending": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeNotImportedHeld": "Possible duplicate (no. {n})",
+  "@exchangeNotImportedHeld": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeNotImportedEntry": "An entry of the file",
+  "exchangeWhyDate": "The date cannot be read.",
+  "exchangeWhyAmount": "The amount cannot be read.",
+  "exchangeWhyCurrency": "Its currency is not one this book knows.",
+  "exchangeWhyPayment": "Its payment split cannot be read or does not add up.",
+  "exchangeWhyDamaged": "This part of the file is damaged.",
+  "exchangeWhyDoesNotFit": "It does not fit this book (a category, payment method, fixed cost, amount or rate).",
+  "exchangeWhyOther": "It could not be read.",
+  "exchangePreviewNotImported": "{n, plural, =1{1 entry will not be imported.} other{{n} entries will not be imported.}}",
+  "@exchangePreviewNotImported": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeNotImportedDetails": "{n, plural, =1{1 purchase came in without its receipt details.} other{{n} purchases came in without their receipt details.}}",
+  "@exchangeNotImportedDetails": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeNotImportedListHintPreview": "These entries of the file will be left out. Everything else will be imported. You can add one by hand later if you need it.",
+  "exchangeNotImportedLines": "Line details in the file (no. {n})",
+  "@exchangeNotImportedLines": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeNotImportedArtifact": "Receipt details (no. {n})",
+  "@exchangeNotImportedArtifact": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeNotImportedSection": "{section, select, pending{All entries not counted yet} held{All possible duplicates} artifacts{All receipt details} lines{All line details} other{A part of the file}}",
+  "@exchangeNotImportedSection": {
+    "placeholders": {
+      "section": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeWhyClaim": "The claim mark (請求) cannot be read.",
+  "exchangeWhyMissingLine": "Its line is missing from the sheet (the file was cut short or edited).",
+  "exchangeWhyEntryDamaged": "This entry is damaged or incomplete.",
+  "exchangeWhyNotPlaced": "It could not be saved in this book.",
+  "exchangeWhyDuplicate": "It is in the file twice. The first one was used.",
+  "exchangeWhyDetails": "The purchase was imported, but without its receipt details (they do not add up).",
+  "exchangePreviewRefusedNotUpdated": "This file cannot be imported yet: your book has not finished updating. Nothing was saved.",
+  "exchangePreviewRefusedLines": "This file cannot be imported: some of its lines cannot be read. Nothing was saved.",
+  "exchangePreviewRefusedAgain": "This file cannot be imported again right now. Nothing was saved.",
+  "exchangePreviewRefused": "This file cannot be imported into this book. Nothing was saved.",
+  "exchangePreviewClose": "Close",
+  "exchangeSetCategoriesAdded": "{n, plural, =1{1 category added: {names}} other{{n} categories added: {names}}}",
+  "@exchangeSetCategoriesAdded": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeSetCategoryDeleted": "Category {name} is deleted (the file deletes it and this book does not use it).",
+  "@exchangeSetCategoryDeleted": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeSetCategoryDeletedTo": "Category {name} is deleted (the file deletes it and this book does not use it). The file's entries in it go to {target}.",
+  "@exchangeSetCategoryDeletedTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeSetDeleteKeptInUse": "Category {name} was deleted in the file but is used in this book: kept.",
+  "@exchangeSetDeleteKeptInUse": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeSetDeleteKeptNoTarget": "Category {name} was deleted in the file, but {target}, where its entries would go, is not here: kept.",
+  "@exchangeSetDeleteKeptNoTarget": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeSetDeleteNotInBook": "Category {name} was deleted in the file; this book does not have it.",
+  "@exchangeSetDeleteNotInBook": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeSetDeleteKept": "Category {name} was deleted in the file but is kept in this book.",
+  "@exchangeSetDeleteKept": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeSetRowsRefiled": "{n, plural, =1{1 entry already in this book moves to another category.} other{{n} entries already in this book move to another category.}}",
+  "@exchangeSetRowsRefiled": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeSetBudgetsAdded": "{n, plural, =1{1 budget added} other{{n} budgets added}}",
+  "@exchangeSetBudgetsAdded": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeSetBudgetsReplaced": "{n, plural, =1{1 budget replaced} other{{n} budgets replaced}}",
+  "@exchangeSetBudgetsReplaced": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeSetBudgetsRemoved": "{n, plural, =1{1 budget removed} other{{n} budgets removed}}",
+  "@exchangeSetBudgetsRemoved": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeSetPaymentMethodsAdded": "{n, plural, =1{1 payment method added} other{{n} payment methods added}}",
+  "@exchangeSetPaymentMethodsAdded": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeSetFixedItemsAdded": "{n, plural, =1{1 fixed cost added} other{{n} fixed costs added}}",
+  "@exchangeSetFixedItemsAdded": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeSetRulesAdded": "{n, plural, =1{1 rule added} other{{n} rules added}}",
+  "@exchangeSetRulesAdded": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeRefusedTooLarge": "“{file}” is too large or too complex to import. Nothing was changed.",
+  "@exchangeRefusedTooLarge": {
+    "placeholders": {
+      "file": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeRefusedDamaged": "“{file}” is damaged and cannot be imported. Nothing was changed.",
+  "@exchangeRefusedDamaged": {
+    "placeholders": {
+      "file": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeRefusedNewer": "“{file}” was made by a newer version of this app. Update the app, then import it. Nothing was changed.",
+  "@exchangeRefusedNewer": {
+    "placeholders": {
+      "file": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeRefusedNotABook": "“{file}” is not a book file from this app. Nothing was changed.",
+  "@exchangeRefusedNotABook": {
+    "placeholders": {
+      "file": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeExportTooLarge": "This book is too large to save as one file. Nothing was saved.",
+  "exchangePreviewRefusedTooLarge": "This file is too large or too complex to import. Nothing was saved.",
+  "exchangeBigTitle": "A large book",
+  "exchangeBigBody": "This book is larger than this version can read back in one file.",
+  "exchangeExportAnyway": "Export anyway",
+  "exchangeBigPeriodHint": "You can save one part of it per file instead: a year, a half-year or a month.",
+  "exchangeBigFileBody": "This file would be larger than this version can read back in one go.",
+  "exchangeExportPeriod": "Export one period…",
+  "exchangeChoosePeriod": "Which period?",
+  "exchangePeriodYear": "{year}",
+  "@exchangePeriodYear": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangePeriodFirstHalf": "{year}, January–June",
+  "@exchangePeriodFirstHalf": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangePeriodSecondHalf": "{year}, July–December",
+  "@exchangePeriodSecondHalf": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangePeriodItem": "{period}: {n} entries",
+  "@exchangePeriodItem": {
+    "placeholders": {
+      "period": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "exchangeMonthTooLarge": "This month is too large to export in one file in this version.",
+  "exchangeTooLargeForOneFile": "This file is too large to import in one go. Export it by year instead."
+}

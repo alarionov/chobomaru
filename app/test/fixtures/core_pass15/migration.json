@@ -1,0 +1,132 @@
+{
+ "info": {
+  "schema_version": 5,
+  "schema_latest": 10,
+  "schema_opened_from": 5,
+  "sqlite": "3.55.0",
+  "journal_mode": "wal",
+  "book_start": "2026-01-01",
+  "category_set": "household-v1",
+  "rows_live": 3,
+  "rows_held": 0,
+  "intake": 3,
+  "payment_methods": [
+   {
+    "id": "cash",
+    "label": "現金",
+    "class": "cash"
+   },
+   {
+    "id": "card",
+    "label": "クレジットカード",
+    "class": "credit_card"
+   }
+  ],
+  "undo_depth": 4
+ },
+ "status": {
+  "schema_version": 5,
+  "schema_latest": 10,
+  "pending": true,
+  "sources_pending": 0
+ },
+ "artifacts_before": {
+  "rc": 2,
+  "error": {
+   "code": "unsupported",
+   "message": "artifacts need schema 6",
+   "status": 2
+  }
+ },
+ "duplicates_before": {
+  "rc": 2,
+  "error": {
+   "code": "unsupported",
+   "message": "duplicates need schema 8 (run the migration)",
+   "status": 2
+  }
+ },
+ "fill_before": {
+  "rc": 2,
+  "error": {
+   "code": "unsupported",
+   "message": "fill_sources needs schema 6",
+   "status": 2
+  }
+ },
+ "open_backup_written": false,
+ "migrate": {
+  "schema_from": 5,
+  "schema_version": 10,
+  "migrated": true
+ },
+ "backup_written": true,
+ "status_after": {
+  "schema_version": 10,
+  "schema_latest": 10,
+  "pending": false,
+  "sources_pending": 3
+ },
+ "fill1": {
+  "filled": 2,
+  "remaining": 1
+ },
+ "fill2": {
+  "filled": 1,
+  "remaining": 0
+ },
+ "migrate_again": {
+  "schema_from": 10,
+  "schema_version": 10,
+  "migrated": false
+ },
+ "info_after": {
+  "schema_version": 10,
+  "schema_latest": 10,
+  "schema_opened_from": 5,
+  "sqlite": "3.55.0",
+  "journal_mode": "wal",
+  "book_start": "2026-01-01",
+  "category_set": "household-v1",
+  "rows_live": 3,
+  "rows_held": 0,
+  "intake": 3,
+  "payment_methods": [
+   {
+    "id": "cash",
+    "label": "現金",
+    "class": "cash"
+   },
+   {
+    "id": "card",
+    "label": "クレジットカード",
+    "class": "credit_card"
+   }
+  ],
+  "undo_depth": 4
+ },
+ "new_book_status": {
+  "schema_version": 10,
+  "schema_latest": 10,
+  "pending": false,
+  "sources_pending": 0
+ },
+ "new_book_info": {
+  "schema_version": 10,
+  "schema_latest": 10,
+  "schema_opened_from": 0,
+  "sqlite": "3.55.0",
+  "journal_mode": "wal",
+  "book_start": null,
+  "category_set": null,
+  "rows_live": 0,
+  "rows_held": 0,
+  "intake": 0,
+  "payment_methods": [],
+  "undo_depth": 0
+ },
+ "_build_id": {
+  "name": "pass15g",
+  "source_hash": "d41fa45e9b4a7af7"
+ }
+}

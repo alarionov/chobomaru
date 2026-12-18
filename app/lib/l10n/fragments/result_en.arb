@@ -1,0 +1,56 @@
+{
+  "@@locale": "en",
+  "resultTitle": "Receipt",
+  "resultShop": "Shop",
+  "resultDate": "Date",
+  "resultTotal": "Total",
+  "resultItems": "Items",
+  "resultNoItems": "No items were read.",
+  "resultAdjustments": "Discounts and adjustments",
+  "resultNotRead": "Not read",
+  "resultLooksGood": "Looks good",
+  "resultLooksGoodBody": "The amounts on this receipt add up.",
+  "resultPleaseCheck": "Please check",
+  "resultPleaseCheckBody": "A few points on this receipt need a check:",
+  "resultCouldNotRead": "This receipt could not be read.",
+  "resultCorrect": "Correct / save",
+  "resultSaveAsIs": "Save as is",
+  "resultDeveloper": "Developer details",
+  "resultRawJson": "Raw result JSON",
+  "resultBeforeBookStart": "This date is before the book's start ({date}): it will not appear in the summaries.",
+  "@resultBeforeBookStart": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "resultCheckSchemaValid": "The receipt could not be read in the expected form.",
+  "resultCheckItemsSumToSubtotals": "The items do not add up to the subtotal/total.",
+  "resultCheckTaxConsistent": "The tax amounts do not match the 8% / 10% rates.",
+  "resultCheckPartsSumToTotal": "The subtotals, tax and discounts do not add up to the total.",
+  "resultCheckDatePlausible": "The date looks wrong (in the future, or too old).",
+  "resultCheckRegistrationFormat": "The invoice registration number is not T + 13 digits.",
+  "resultCheckItemsPlausible": "The items look wrong (none found, or a quantity line was read as an item).",
+  "resultCheckValuesPrinted": "Some amounts (total, subtotals, tax or discounts) are not printed on the receipt.",
+  "resultCheckAdjustmentsValid": "A discount or adjustment looks wrong.",
+  "resultCheckTaxNullAllowed": "A tax amount printed on the receipt was not read.",
+  "resultCheckNoReviewReason": "The receipt has a tax layout that a person should look at.",
+  "resultCheckValuesOnLines": "The total or tax amounts were not found on their lines of the receipt.",
+  "resultCheckOther": "A check did not pass ({name}).",
+  "@resultCheckOther": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "resultReviewNonTaxable": "It contains non-taxable items.",
+  "resultReviewMixed": "It mixes tax-included and tax-excluded prices.",
+  "resultReasonInvalidJson": "The answer of the reader could not be understood.",
+  "resultReasonNotAnObject": "The answer of the reader was not a receipt.",
+  "resultReasonDateFlagged": "The date could not be read with certainty.",
+  "resultHistoryNote": "Read in an earlier session. Shown as it was read; it is not read or saved again here.",
+  "resultSaved": "Saved in the book",
+  "resultSavedBody": "You saved this receipt. To change it, open it in the Book."
+}

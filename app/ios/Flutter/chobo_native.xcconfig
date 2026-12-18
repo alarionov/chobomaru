@@ -1,0 +1,32 @@
+// Links the chobo core (static: core + SQLite + llama.cpp/ggml, one archive per SDK) into the Runner.
+// Dart finds the C ABI with DynamicLibrary.process(). No -force_load: -u roots exactly the C ABI, so only the
+// archive members it reaches are linked (no cpp-httplib/network code); the exported symbols list makes the
+// 32 chobo_* the only exports; STRIP_STYLE=non-global keeps them for dlsym after the release strip.
+CHOBO_NATIVE_DIR = $(SRCROOT)/native
+CHOBO_ROOTS = -Wl,-u,_chobo_adapter_load -Wl,-u,_chobo_cancel -Wl,-u,_chobo_container -Wl,-u,_chobo_chat_turn -Wl,-u,_chobo_check -Wl,-u,_chobo_close -Wl,-u,_chobo_dates -Wl,-u,_chobo_extract -Wl,-u,_chobo_free -Wl,-u,_chobo_last_error -Wl,-u,_chobo_learn -Wl,-u,_chobo_ledger_apply -Wl,-u,_chobo_ledger_decide -Wl,-u,_chobo_ledger_period -Wl,-u,_chobo_memory_pressure -Wl,-u,_chobo_metrics -Wl,-u,_chobo_mode_prepare -Wl,-u,_chobo_mode_state_export -Wl,-u,_chobo_model_load -Wl,-u,_chobo_model_unload -Wl,-u,_chobo_ocr -Wl,-u,_chobo_open -Wl,-u,_chobo_spec_hash -Wl,-u,_chobo_store_backup -Wl,-u,_chobo_store_close -Wl,-u,_chobo_store_export_csv -Wl,-u,_chobo_store_op -Wl,-u,_chobo_store_open -Wl,-u,_chobo_store_query -Wl,-u,_chobo_store_restore -Wl,-u,_chobo_tax -Wl,-u,_chobo_version
+CHOBO_LDFLAGS = $(CHOBO_ROOTS) -lc++ -framework Metal -framework MetalKit -framework Foundation -framework Accelerate -Wl,-exported_symbols_list,$(CHOBO_NATIVE_DIR)/app_exports.txt $(CHOBO_EXTRA_LDFLAGS)
+CHOBO_EXTRA_LDFLAGS =
+OTHER_LDFLAGS[sdk=iphoneos*] = $(inherited) $(CHOBO_NATIVE_DIR)/iphoneos/libchobo_ios.a $(CHOBO_LDFLAGS)
+OTHER_LDFLAGS[sdk=iphonesimulator*] = $(inherited) $(CHOBO_NATIVE_DIR)/iphonesimulator/libchobo_ios.a $(CHOBO_LDFLAGS)
+STRIP_STYLE = non-global
+EXCLUDED_ARCHS[sdk=iphonesimulator*] = x86_64
+ENABLE_DEBUG_DYLIB = NO
+
+// dev/test app bundle id; tools/ios/install-device.sh overrides it per team in team.xcconfig (included after this
+// file). The STORE id is chosen in Debug/Release.xcconfig (CHOBO_APP_BUNDLE_ID), after team.xcconfig.
+CHOBO_BUNDLE_ID = dev.chobo.choboPoc
+
+// Model delivery, Xcode side. CHOBO_PACKS_BUILD=YES comes from the environment of the store-packs build
+// (tools/ios/upload-testflight.sh PACKS=1, together with --dart-define=CHOBO_MODEL_DELIVERY=packs; no xcconfig defines
+// it, as with CHOBO_STORE_BUILD). Only that mode gets iOS 26.4 (AssetPackManager ensureLocalAvailability(of:
+// requireLatestVersion:) and assetPackIsAvailableLocally are iOS 26.4) and the app group entitlement Background
+// Assets needs. Every other build (store-bundled, dev) keeps 18.0, the value of the project's own settings
+// (test/policy/model_packs_policy_test.dart checks that the two agree), and no entitlements file.
+CHOBO_IOS_MIN_ = 18.0
+CHOBO_IOS_MIN_NO = 18.0
+CHOBO_IOS_MIN_YES = 26.4
+IPHONEOS_DEPLOYMENT_TARGET = $(CHOBO_IOS_MIN_$(CHOBO_PACKS_BUILD))
+CHOBO_PACKS_ENTITLEMENTS_ =
+CHOBO_PACKS_ENTITLEMENTS_NO =
+CHOBO_PACKS_ENTITLEMENTS_YES = Runner/RunnerPacks.entitlements
+CODE_SIGN_ENTITLEMENTS = $(CHOBO_PACKS_ENTITLEMENTS_$(CHOBO_PACKS_BUILD))

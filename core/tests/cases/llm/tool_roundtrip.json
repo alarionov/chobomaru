@@ -1,0 +1,47 @@
+{
+  "about": "Chat requests with the app's own tools and tool results sent back (assistant tool_calls, then role tool messages). tests/test_llm.cpp renders each through the core with tiny-gemma4.gguf (the Gemma 4 chat template) and compares with llama-server's /apply-template for the same body (tools/testmodel/render_reference.py).",
+  "tools": [
+    {"type": "function", "function": {"name": "add_expense", "description": "Add one expense row to the book.",
+      "parameters": {"type": "object", "properties": {
+        "date": {"type": "string", "description": "YYYY-MM-DD"},
+        "amount_jpy": {"type": "integer"},
+        "category": {"type": "string", "enum": ["food", "dining_out", "daily_goods"]},
+        "store": {"type": "string"}},
+        "required": ["date", "amount_jpy", "category"]}}},
+    {"type": "function", "function": {"name": "month_total", "description": "Spending of one month.",
+      "parameters": {"type": "object", "properties": {"month": {"type": "string", "description": "YYYY-MM"}},
+        "required": ["month"]}}}
+  ],
+  "cases": [
+    {"name": "one_call_one_result",
+     "messages": [
+       {"role": "system", "content": "あなたは家計簿アシスタントです。"},
+       {"role": "user", "content": "昨日スーパーで1280円使った"},
+       {"role": "assistant", "content": "", "tool_calls": [
+         {"id": "call_a1", "type": "function", "function": {"name": "add_expense",
+          "arguments": "{\"date\":\"2026-12-11\",\"amount_jpy\":1280,\"category\":\"food\",\"store\":\"スーパー\"}"}}]},
+       {"role": "tool", "tool_call_id": "call_a1", "name": "add_expense", "content": "{\"ok\":true,\"row_id\":\"r-17\"}"}
+     ]},
+    {"name": "two_calls_two_results_then_answer_then_user",
+     "messages": [
+       {"role": "system", "content": "あなたは家計簿アシスタントです。"},
+       {"role": "user", "content": "11月と12月の合計は？"},
+       {"role": "assistant", "content": null, "tool_calls": [
+         {"id": "call_b1", "type": "function", "function": {"name": "month_total", "arguments": "{\"month\":\"2026-11\"}"}},
+         {"id": "call_b2", "type": "function", "function": {"name": "month_total", "arguments": "{\"month\":\"2026-12\"}"}}]},
+       {"role": "tool", "tool_call_id": "call_b1", "name": "month_total", "content": "{\"total\":182340}"},
+       {"role": "tool", "tool_call_id": "call_b2", "name": "month_total", "content": "{\"total\":95120}"},
+       {"role": "assistant", "content": "11月は182,340円、12月は今のところ95,120円です。"},
+       {"role": "user", "content": "ありがとう"}
+     ]},
+    {"name": "result_as_plain_text_without_name",
+     "messages": [
+       {"role": "system", "content": "家計簿"},
+       {"role": "user", "content": "今月は？"},
+       {"role": "assistant", "content": "", "tool_calls": [
+         {"id": "call_c1", "type": "function", "function": {"name": "month_total", "arguments": "{\"month\":\"2026-12\"}"}}]},
+       {"role": "tool", "tool_call_id": "call_c1", "content": "95120"}
+     ]},
+    {"name": "one_call_one_result_thinking_off", "messages": [{"role": "system", "content": "あなたは家計簿アシスタントです。"}, {"role": "user", "content": "昨日スーパーで1280円使った"}, {"role": "assistant", "content": "", "tool_calls": [{"id": "call_a1", "type": "function", "function": {"name": "add_expense", "arguments": "{\"date\":\"2026-12-11\",\"amount_jpy\":1280,\"category\":\"food\",\"store\":\"スーパー\"}"}}]}, {"role": "tool", "tool_call_id": "call_a1", "name": "add_expense", "content": "{\"ok\":true,\"row_id\":\"r-17\"}"}], "chat_template_kwargs": {"enable_thinking": false}}
+  ]
+}

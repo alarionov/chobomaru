@@ -1,0 +1,16 @@
+{
+  "@@locale": "en",
+  "chatFitCategories": "Chat can't start: you have too many categories for the chat ({count}). Reading receipts still works.",
+  "@chatFitCategories": {
+    "description": "The chat prompt does not fit the model's context because of the number of categories.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatFitMessage": "This message is too long for the chat. Please send a shorter one.",
+  "@chatFitMessage": {
+    "description": "The categories fit, but this message (with its tool results) does not fit the model's context."
+  }
+}

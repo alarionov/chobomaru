@@ -1,0 +1,79 @@
+{
+  "@@locale": "en",
+  "subscribeTitle": "Subscription",
+  "subscribeBenefit": "Unlocks the whole app: read receipts with the AI on your iPhone, keep and view your book, and use Chat (Experimental).",
+  "subscribeBenefitNoAi": "AI reading is not available on this iPhone. The subscription lets you keep and view your book, adding entries by hand.",
+  "subscribeKeepData": "Without a subscription, your data stays on this iPhone, and you can export it in Settings.",
+  "subscribePriceLine": "{price} every {period}",
+  "@subscribePriceLine": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      },
+      "period": {
+        "type": "String"
+      }
+    }
+  },
+  "subscribePeriodDay": "{count, plural, =1{day} other{{count} days}}",
+  "@subscribePeriodDay": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "subscribePeriodWeek": "{count, plural, =1{week} other{{count} weeks}}",
+  "@subscribePeriodWeek": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "subscribePeriodMonth": "{count, plural, =1{month} other{{count} months}}",
+  "@subscribePeriodMonth": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "subscribePeriodYear": "{count, plural, =1{year} other{{count} years}}",
+  "@subscribePeriodYear": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "subscribeRenewal": "Renews every {period} until you cancel. Cancel any time in Settings > [your name] > Subscriptions.",
+  "@subscribeRenewal": {
+    "placeholders": {
+      "period": {
+        "type": "String"
+      }
+    }
+  },
+  "subscribeButton": "Subscribe",
+  "subscribeRestore": "Restore purchases",
+  "subscribeTerms": "Terms of Use",
+  "subscribePrivacy": "Privacy Policy",
+  "subscribeEula": "License Agreement (EULA)",
+  "subscribeSettingsLink": "Settings and export",
+  "subscribeChecking": "Checking the subscription…",
+  "subscribeCouldNotCheck": "Could not check the subscription.",
+  "subscribeTryAgain": "Try again",
+  "subscribePending": "Waiting for approval.",
+  "subscribeNotAvailable": "The subscription is not available right now.",
+  "subscribeOffline": "Could not reach the App Store. Check your connection and try again.",
+  "subscribeFailed": "The purchase did not go through. Please try again.",
+  "subscribeRestoreNone": "No subscription was found for this Apple Account.",
+  "subscribeRestoreFailed": "Could not restore purchases. Please try again.",
+  "subscribeExpired": "Your subscription has ended. Your data is still on this iPhone.",
+  "subscribeRevoked": "Your subscription is no longer active. Your data is still on this iPhone.",
+  "subscribeBillingRetry": "Apple could not renew your subscription. Check your payment details in Settings > [your name] > Subscriptions.",
+  "subscribeActive": "Active",
+  "subscribeActiveGrace": "Active. Apple is retrying the payment.",
+  "subscribeInactive": "No active subscription"
+}

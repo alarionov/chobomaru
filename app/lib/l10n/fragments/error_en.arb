@@ -1,0 +1,18 @@
+{
+  "@@locale": "en",
+  "errBookAnswer": "Something went wrong reading the book. Nothing was changed.",
+  "@errBookAnswer": {
+    "description": "The core answered something the app could not read (a malformed document). Plain; never the raw error."
+  },
+  "errReasonBookAnswer": "something went wrong reading the book. Nothing was changed.",
+  "@errReasonBookAnswer": {
+    "description": "The reason after 'Could not …: '. Same meaning as errBookAnswer."
+  },
+  "errReasonStorage": "your phone is out of storage.",
+  "errReasonFile": "a file could not be read or saved.",
+  "errReasonUnexpected": "something went wrong. Please try again.",
+  "@errReasonUnexpected": {
+    "description": "The reason after 'Could not …: ' for any other failure. The raw error text goes to the log only."
+  },
+  "errReasonBookNotUpdated": "your book has not finished updating yet. Nothing was changed."
+}

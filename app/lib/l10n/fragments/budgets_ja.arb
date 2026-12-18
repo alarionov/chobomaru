@@ -1,0 +1,31 @@
+{
+  "budgetsTitle": "予算設定",
+  "budgetsEdit": "予算設定",
+  "budgetsSettingsSubtitle": "カテゴリごとの月の予算",
+  "budgetsTotal": "月の予算の合計",
+  "budgetsFixedNote": "固定費はここには出ません。「集計 → 固定費」で設定します。",
+  "budgetsNone": "予算なし",
+  "budgetsClearFor": "{name}の予算をクリア",
+  "@budgetsClearFor": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "budgetsSaved": "予算を保存しました。",
+  "budgetsLoadFailed": "予算を読み込めませんでした。",
+  "budgetsNoCategories": "予算を設定できるカテゴリがまだありません。",
+  "budgetsDiscardTitle": "変更を破棄しますか？",
+  "budgetsDiscardBody": "入力した予算はまだ保存されていません。",
+  "budgetsKeepEditing": "編集を続ける",
+  "budgetsDiscard": "破棄",
+  "budgetsGroupOther": "{name}（その他）",
+  "@budgetsGroupOther": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  }
+}

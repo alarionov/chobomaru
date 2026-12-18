@@ -1,0 +1,903 @@
+{
+ "split_apply": {
+  "event_id": "rcpt-20261208T100000000-eeee0005",
+  "outcome": "added",
+  "duplicate_of": null,
+  "decisions_needed": [],
+  "classification": {
+   "shop_type": null,
+   "shop_key": "テスト商店本町店",
+   "items": [
+    {
+     "index": 0,
+     "item_type": null,
+     "category": null,
+     "set": "ask",
+     "rule": null
+    },
+    {
+     "index": 1,
+     "item_type": null,
+     "category": null,
+     "set": "ask",
+     "rule": null
+    },
+    {
+     "index": 2,
+     "item_type": null,
+     "category": null,
+     "set": "ask",
+     "rule": null
+    }
+   ],
+   "amounts": {
+    "?": 1080
+   },
+   "decided": 0,
+   "item_total": 1080,
+   "dominant": null,
+   "label": "ask",
+   "label_rule": null,
+   "shop_level": {
+    "category": null,
+    "set": "ask",
+    "rule": null
+   },
+   "split": null,
+   "ask": {
+    "candidates": null,
+    "suggested": null
+   }
+  },
+  "allocation": {
+   "mode": "inclusive",
+   "parts": [
+    {
+     "category": "food",
+     "amount": 580,
+     "items": [
+      0,
+      1
+     ]
+    },
+    {
+     "category": "daily_goods",
+     "amount": 500,
+     "items": [
+      2
+     ]
+    }
+   ],
+   "main_category": "food",
+   "unallocated": 0,
+   "rate_unknown": [
+    0,
+    1,
+    2
+   ]
+  },
+  "rows": [
+   {
+    "row_id": "rcpt-20261208T100000000-eeee0005-c1",
+    "category": "food",
+    "amount_jpy": 580
+   },
+   {
+    "row_id": "rcpt-20261208T100000000-eeee0005-c2",
+    "category": "daily_goods",
+    "amount_jpy": 500
+   }
+  ]
+ },
+ "whole_apply": {
+  "event_id": "rcpt-20261209T100000000-ffff0006",
+  "outcome": "added",
+  "duplicate_of": null,
+  "decisions_needed": [],
+  "classification": {
+   "shop_type": "supermarket",
+   "shop_key": "スーパーみどり",
+   "items": [
+    {
+     "index": 0,
+     "item_type": null,
+     "category": "food",
+     "set": "builtin",
+     "rule": "b-shop-supermarket"
+    },
+    {
+     "index": 1,
+     "item_type": null,
+     "category": "food",
+     "set": "builtin",
+     "rule": "b-shop-supermarket"
+    }
+   ],
+   "amounts": {
+    "food": 700
+   },
+   "decided": 700,
+   "item_total": 700,
+   "dominant": "food",
+   "label": "food",
+   "label_rule": {
+    "set": "builtin",
+    "rule": "b-shop-supermarket"
+   },
+   "shop_level": {
+    "category": "food",
+    "set": "builtin",
+    "rule": "b-shop-supermarket"
+   },
+   "split": null,
+   "ask": null
+  }
+ },
+ "artifacts_before": [
+  {
+   "id": "rcpt-20261208T100000000-eeee0005",
+   "kind": "receipt_photo",
+   "file_sha256": "551b38517b7ce1851796b8ab3d028671ff15965e812d7f2345010764c270a807",
+   "image": "present",
+   "image_w": 600,
+   "image_h": 1200,
+   "orientation": 0,
+   "added_at": "2026-12-08T10:00:00+09:00",
+   "scan_date": "2026-12-08",
+   "purchase_date": "2026-12-08",
+   "time": "14:32",
+   "shop": "テスト商店 本町店",
+   "currency": "JPY",
+   "printed_total": 1080,
+   "tax_8": null,
+   "tax_10": null,
+   "main_category": "food",
+   "itemised": true,
+   "lines": [
+    {
+     "text": "テスト商店 本町店",
+     "box": [
+      10,
+      20,
+      300,
+      44
+     ],
+     "row": 0
+    },
+    {
+     "text": "2026/12/08 14:32",
+     "box": [
+      10,
+      50,
+      300,
+      74
+     ],
+     "row": 1
+    },
+    {
+     "text": "牛乳 ¥300",
+     "box": [
+      10,
+      80,
+      300,
+      104
+     ],
+     "row": 2
+    },
+    {
+     "text": "食パン ¥280",
+     "box": [
+      10,
+      110,
+      300,
+      134
+     ],
+     "row": 3
+    },
+    {
+     "text": "洗剤 ¥500",
+     "box": [
+      10,
+      140,
+      300,
+      164
+     ],
+     "row": 4
+    },
+    {
+     "text": "合計 ¥1080",
+     "box": [
+      10,
+      170,
+      300,
+      194
+     ],
+     "row": 5
+    },
+    {
+     "text": "カード番号 ****-****-****-4321",
+     "box": [
+      10,
+      200,
+      300,
+      224
+     ],
+     "row": 6
+    },
+    {
+     "text": "電話 03-1234-5678",
+     "box": [
+      10,
+      230,
+      300,
+      254
+     ],
+     "row": 7
+    }
+   ],
+   "sources": {
+    "total": [
+     5
+    ],
+    "shop": [
+     0
+    ],
+    "date": []
+   },
+   "items": [
+    {
+     "idx": 0,
+     "name": "牛乳",
+     "amount": 300,
+     "qty": null,
+     "tax_rate": null,
+     "category": "food",
+     "origin": "user",
+     "removed": null,
+     "price_lines": [
+      2
+     ],
+     "name_lines": [
+      2
+     ]
+    },
+    {
+     "idx": 1,
+     "name": "食パン",
+     "amount": 280,
+     "qty": null,
+     "tax_rate": null,
+     "category": "food",
+     "origin": "user",
+     "removed": null,
+     "price_lines": [
+      3
+     ],
+     "name_lines": [
+      3
+     ]
+    },
+    {
+     "idx": 2,
+     "name": "洗剤",
+     "amount": 500,
+     "qty": null,
+     "tax_rate": null,
+     "category": "daily_goods",
+     "origin": "user",
+     "removed": null,
+     "price_lines": [
+      4
+     ],
+     "name_lines": [
+      4
+     ]
+    }
+   ],
+   "adjustments": [],
+   "rows": [
+    "rcpt-20261208T100000000-eeee0005-c1",
+    "rcpt-20261208T100000000-eeee0005-c2"
+   ],
+   "derived": [
+    {
+     "category": "food",
+     "amount": 580
+    },
+    {
+     "category": "daily_goods",
+     "amount": 500
+    }
+   ],
+   "allocation": "rule"
+  },
+  {
+   "id": "rcpt-20261209T100000000-ffff0006",
+   "kind": "receipt_photo",
+   "file_sha256": "7a2ccaf1956ec1e574b7d2c9d63f29e2129f654f6b980410510d9350556d65a1",
+   "image": "present",
+   "image_w": 600,
+   "image_h": 1200,
+   "orientation": 0,
+   "added_at": "2026-12-09T10:00:00+09:00",
+   "scan_date": "2026-12-09",
+   "purchase_date": "2026-12-09",
+   "time": "18:05",
+   "shop": "スーパー みどり",
+   "currency": "JPY",
+   "printed_total": 1200,
+   "tax_8": null,
+   "tax_10": null,
+   "main_category": "food",
+   "itemised": true,
+   "lines": [
+    {
+     "text": "スーパー みどり",
+     "box": [
+      10,
+      20,
+      300,
+      44
+     ],
+     "row": 0
+    },
+    {
+     "text": "2026/12/09 18:05",
+     "box": [
+      10,
+      50,
+      300,
+      74
+     ],
+     "row": 1
+    },
+    {
+     "text": "りんご ¥400",
+     "box": [
+      10,
+      80,
+      300,
+      104
+     ],
+     "row": 2
+    },
+    {
+     "text": "お茶 ¥300",
+     "box": [
+      10,
+      110,
+      300,
+      134
+     ],
+     "row": 3
+    },
+    {
+     "text": "合計 ¥1,200",
+     "box": [
+      10,
+      140,
+      300,
+      164
+     ],
+     "row": 4
+    }
+   ],
+   "sources": {
+    "total": [
+     4
+    ],
+    "shop": [
+     0
+    ],
+    "date": []
+   },
+   "items": [
+    {
+     "idx": 0,
+     "name": "りんご",
+     "amount": 400,
+     "qty": null,
+     "tax_rate": null,
+     "category": "food",
+     "origin": "rule",
+     "removed": null,
+     "price_lines": [
+      2
+     ],
+     "name_lines": [
+      2
+     ]
+    },
+    {
+     "idx": 1,
+     "name": "お茶",
+     "amount": 300,
+     "qty": null,
+     "tax_rate": null,
+     "category": "food",
+     "origin": "rule",
+     "removed": null,
+     "price_lines": [
+      3
+     ],
+     "name_lines": [
+      3
+     ]
+    }
+   ],
+   "adjustments": [
+    {
+     "idx": 0,
+     "label": "unallocated",
+     "amount": 500,
+     "tax_rate": null,
+     "item_idx": null,
+     "category": "food",
+     "kind": "unallocated"
+    }
+   ],
+   "rows": [
+    "rcpt-20261209T100000000-ffff0006"
+   ],
+   "derived": [
+    {
+     "category": "food",
+     "amount": 1200
+    }
+   ],
+   "allocation": "rule"
+  }
+ ],
+ "set_item_category": {
+  "artifact_id": "rcpt-20261209T100000000-ffff0006",
+  "idx": 1,
+  "category": "treats",
+  "moves": [
+   {
+    "from_cat": "food",
+    "to_cat": "treats",
+    "amount": 300
+   }
+  ],
+  "rows": [
+   {
+    "row_id": "rcpt-20261209T100000000-ffff0006",
+    "category": "food",
+    "amount_jpy": 900
+   },
+   {
+    "row_id": "rcpt-20261209T100000000-ffff0006-c1",
+    "category": "treats",
+    "amount_jpy": 300
+   }
+  ],
+  "undo": true
+ },
+ "set_item_category_same": {
+  "artifact_id": "rcpt-20261209T100000000-ffff0006",
+  "idx": 1,
+  "category": "treats",
+  "moves": [],
+  "rows": [
+   {
+    "row_id": "rcpt-20261209T100000000-ffff0006",
+    "category": "food",
+    "amount_jpy": 900
+   },
+   {
+    "row_id": "rcpt-20261209T100000000-ffff0006-c1",
+    "category": "treats",
+    "amount_jpy": 300
+   }
+  ],
+  "undo": false
+ },
+ "set_item_category_bad_idx": {
+  "rc": 2,
+  "error": {
+   "code": "not_found",
+   "message": "no item 9 in artifact rcpt-20261209T100000000-ffff0006",
+   "status": 2
+  }
+ },
+ "set_item_category_bad_cat": {
+  "rc": 2,
+  "error": {
+   "code": "invalid_input",
+   "message": "category 'nope' is not in the active category set",
+   "status": 2
+  }
+ },
+ "artifact_after_set": [
+  {
+   "id": "rcpt-20261209T100000000-ffff0006",
+   "kind": "receipt_photo",
+   "file_sha256": "7a2ccaf1956ec1e574b7d2c9d63f29e2129f654f6b980410510d9350556d65a1",
+   "image": "present",
+   "image_w": 600,
+   "image_h": 1200,
+   "orientation": 0,
+   "added_at": "2026-12-09T10:00:00+09:00",
+   "scan_date": "2026-12-09",
+   "purchase_date": "2026-12-09",
+   "time": "18:05",
+   "shop": "スーパー みどり",
+   "currency": "JPY",
+   "printed_total": 1200,
+   "tax_8": null,
+   "tax_10": null,
+   "main_category": "food",
+   "itemised": true,
+   "lines": [
+    {
+     "text": "スーパー みどり",
+     "box": [
+      10,
+      20,
+      300,
+      44
+     ],
+     "row": 0
+    },
+    {
+     "text": "2026/12/09 18:05",
+     "box": [
+      10,
+      50,
+      300,
+      74
+     ],
+     "row": 1
+    },
+    {
+     "text": "りんご ¥400",
+     "box": [
+      10,
+      80,
+      300,
+      104
+     ],
+     "row": 2
+    },
+    {
+     "text": "お茶 ¥300",
+     "box": [
+      10,
+      110,
+      300,
+      134
+     ],
+     "row": 3
+    },
+    {
+     "text": "合計 ¥1,200",
+     "box": [
+      10,
+      140,
+      300,
+      164
+     ],
+     "row": 4
+    }
+   ],
+   "sources": {
+    "total": [
+     4
+    ],
+    "shop": [
+     0
+    ],
+    "date": []
+   },
+   "items": [
+    {
+     "idx": 0,
+     "name": "りんご",
+     "amount": 400,
+     "qty": null,
+     "tax_rate": null,
+     "category": "food",
+     "origin": "rule",
+     "removed": null,
+     "price_lines": [
+      2
+     ],
+     "name_lines": [
+      2
+     ]
+    },
+    {
+     "idx": 1,
+     "name": "お茶",
+     "amount": 300,
+     "qty": null,
+     "tax_rate": null,
+     "category": "treats",
+     "origin": "user",
+     "removed": null,
+     "price_lines": [
+      3
+     ],
+     "name_lines": [
+      3
+     ]
+    }
+   ],
+   "adjustments": [
+    {
+     "idx": 0,
+     "label": "unallocated",
+     "amount": 500,
+     "tax_rate": null,
+     "item_idx": null,
+     "category": "food",
+     "kind": "unallocated"
+    }
+   ],
+   "rows": [
+    "rcpt-20261209T100000000-ffff0006",
+    "rcpt-20261209T100000000-ffff0006-c1"
+   ],
+   "derived": [
+    {
+     "category": "food",
+     "amount": 900
+    },
+    {
+     "category": "treats",
+     "amount": 300
+    }
+   ],
+   "allocation": "rule"
+  }
+ ],
+ "move_entries": {
+  "moved": 1,
+  "moves": [
+   {
+    "from_cat": "food",
+    "to_cat": "treats",
+    "amount": 300
+   }
+  ],
+  "artifacts": [
+   "rcpt-20261208T100000000-eeee0005"
+  ],
+  "undo": true
+ },
+ "update_row_category": {
+  "event_id": "edit-rcpt-20261208T100000000-eeee0005-c3-1",
+  "row_id": "rcpt-20261208T100000000-eeee0005-c3",
+  "outcome": "applied",
+  "fields": {
+   "category": "other"
+  },
+  "moves": [
+   {
+    "from_cat": "treats",
+    "to_cat": "other",
+    "amount": 300
+   }
+  ]
+ },
+ "undo_list": [
+  {
+   "id": 6,
+   "label": "edit rcpt-20261208T100000000-eeee0005-c3",
+   "at": "2026-12-13T12:02:00+09:00"
+  },
+  {
+   "id": 5,
+   "label": "move 1 to treats",
+   "at": "2026-12-13T12:01:00+09:00"
+  },
+  {
+   "id": 4,
+   "label": "item rcpt-20261209T100000000-ffff0006/1",
+   "at": "2026-12-13T12:00:00+09:00"
+  },
+  {
+   "id": 3,
+   "label": "apply receipt rcpt-20261209T100000000-ffff0006",
+   "at": "2026-12-09T10:00:00+09:00"
+  },
+  {
+   "id": 2,
+   "label": "apply receipt rcpt-20261208T100000000-eeee0005",
+   "at": "2026-12-08T10:00:00+09:00"
+  },
+  {
+   "id": 1,
+   "label": "setup",
+   "at": "2026-12-13T09:00:00+09:00"
+  }
+ ],
+ "propose_rule": {
+  "rc": 0,
+  "answer": {
+   "op": "add",
+   "valid": true,
+   "problems": [],
+   "rule": {
+    "rule_id": "u1",
+    "classifier": "household",
+    "conditions": {
+     "item_word": "お茶"
+    },
+    "scope": null,
+    "action": {
+     "category": "food"
+    },
+    "origin": "review",
+    "created": "2026-12-13",
+    "explanation": ""
+   },
+   "explanation": "品名に「お茶」 → 食費（今後）",
+   "needs_category": null,
+   "would_change": [],
+   "would_skip": {
+    "user": 0,
+    "import": 0,
+    "migrated": 0,
+    "split_receipts": 1
+   },
+   "would_skip_purchases": {
+    "user": 0,
+    "import": 0,
+    "migrated": 0,
+    "split_receipts": 1
+   },
+   "split_purchases": 1,
+   "item_label": "お茶",
+   "item_word": "お茶"
+  }
+ },
+ "apply_to_past": {
+  "event_id": "chat-rule-2",
+  "outcome": "applied",
+  "would_change": [],
+  "would_skip": {
+   "user": 0,
+   "import": 0,
+   "migrated": 0,
+   "split_receipts": 1
+  },
+  "would_skip_purchases": {
+   "user": 0,
+   "import": 0,
+   "migrated": 0,
+   "split_receipts": 1
+  },
+  "split_purchases": 1,
+  "skipped": {
+   "user": 0,
+   "migrated": 0,
+   "import": 0
+  },
+  "skipped_user": 0,
+  "decisions_needed": []
+ },
+ "propose_shop_rule": {
+  "op": "add",
+  "valid": true,
+  "problems": [],
+  "rule": {
+   "rule_id": "u2",
+   "classifier": "household",
+   "conditions": {
+    "shop": "青果こだま"
+   },
+   "scope": null,
+   "action": {
+    "category": "other"
+   },
+   "origin": "chat",
+   "created": "2026-12-13",
+   "explanation": ""
+  },
+  "explanation": "店「青果 こだま」 → その他（今後）",
+  "needs_category": null,
+  "would_change": [
+   {
+    "row_id": "rcpt-20261210T120000000-abab0007",
+    "from": "food",
+    "to": "other"
+   }
+  ],
+  "would_skip": {
+   "user": 1,
+   "import": 0,
+   "migrated": 0,
+   "split_receipts": 0
+  },
+  "would_skip_purchases": {
+   "user": 1,
+   "import": 0,
+   "migrated": 0,
+   "split_receipts": 0
+  },
+  "split_purchases": 0
+ },
+ "propose_rule_split_shop": {
+  "op": "add",
+  "valid": true,
+  "problems": [],
+  "rule": {
+   "rule_id": "u2",
+   "classifier": "household",
+   "conditions": {
+    "shop": "テスト商店本町店"
+   },
+   "scope": null,
+   "action": {
+    "category": "other"
+   },
+   "origin": "chat",
+   "created": "2026-12-13",
+   "explanation": ""
+  },
+  "explanation": "店「テスト商店 本町店」 → その他（今後）",
+  "needs_category": null,
+  "would_change": [],
+  "would_skip": {
+   "user": 0,
+   "import": 0,
+   "migrated": 0,
+   "split_receipts": 2
+  },
+  "would_skip_purchases": {
+   "user": 0,
+   "import": 0,
+   "migrated": 0,
+   "split_receipts": 1
+  },
+  "split_purchases": 1
+ },
+ "apply_to_past_shop": {
+  "event_id": "chat-rule-4",
+  "outcome": "applied",
+  "would_change": [
+   {
+    "row_id": "rcpt-20261210T120000000-abab0007",
+    "from": "food",
+    "to": "other"
+   }
+  ],
+  "would_skip": {
+   "user": 1,
+   "import": 0,
+   "migrated": 0,
+   "split_receipts": 0
+  },
+  "would_skip_purchases": {
+   "user": 1,
+   "import": 0,
+   "migrated": 0,
+   "split_receipts": 0
+  },
+  "split_purchases": 0,
+  "skipped": {
+   "user": 1,
+   "migrated": 0,
+   "import": 0
+  },
+  "skipped_user": 1,
+  "decisions_needed": []
+ },
+ "rows_after_rule": [
+  {
+   "row_id": "manual-shop",
+   "category": "food",
+   "amount_jpy": 640
+  },
+  {
+   "row_id": "rcpt-20261210T120000000-abab0007",
+   "category": "other",
+   "amount_jpy": 500
+  }
+ ],
+ "_build_id": {
+  "name": "pass15g",
+  "source_hash": "d41fa45e9b4a7af7"
+ }
+}

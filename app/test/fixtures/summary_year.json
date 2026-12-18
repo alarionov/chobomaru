@@ -1,0 +1,144 @@
+{
+ "kind": "year",
+ "start": "2027-01-01",
+ "end": "2027-12-31",
+ "total": 847766,
+ "refunds": -2819,
+ "claim_total": 26580,
+ "pending": {
+  "rows": 2,
+  "amount": 1919
+ },
+ "by_category": {
+  "treats": {
+   "actual": 68188,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  },
+  "dining_out": {
+   "actual": 308853,
+   "budget": 270000,
+   "remaining": -38853,
+   "over": true
+  },
+  "hobbies": {
+   "actual": 90488,
+   "budget": 96000,
+   "remaining": 5512,
+   "over": false
+  },
+  "clothing": {
+   "actual": 25987,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  },
+  "medical": {
+   "actual": 1308,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  },
+  "social": {
+   "actual": 65830,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  },
+  "transport": {
+   "actual": 26580,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  },
+  "other": {
+   "actual": 43648,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  },
+  "food": {
+   "actual": 93083,
+   "budget": 360000,
+   "remaining": 266917,
+   "over": false
+  },
+  "daily_goods": {
+   "actual": 31656,
+   "budget": 60000,
+   "remaining": 28344,
+   "over": false
+  },
+  "regular": {
+   "actual": 92145,
+   "budget": null,
+   "remaining": null,
+   "over": false
+  }
+ },
+ "budget_total": 786000,
+ "budgeted_actual": 524080,
+ "over": false,
+ "over_categories": [
+  "dining_out"
+ ],
+ "by_payment_method": {
+  "cash": 135054,
+  "suica": 176883,
+  "paypay": 264305,
+  "card-jcb": 271524
+ },
+ "by_source": {
+  "receipt": 634477,
+  "manual": 94643,
+  "import": 10010,
+  "fixed": 108636
+ },
+ "top_shops": [
+  {
+   "store": "mister 浦和東店",
+   "amount": 115673,
+   "rows": 78
+  },
+  {
+   "store": "MOS 浦和東店",
+   "amount": 113555,
+   "rows": 72
+  },
+  {
+   "store": "セイコーマート北23条 高円寺北口店",
+   "amount": 94238,
+   "rows": 166
+  },
+  {
+   "store": "ジム会費",
+   "amount": 69300,
+   "rows": 9
+  },
+  {
+   "store": "会社 飲み会",
+   "amount": 65830,
+   "rows": 14
+  }
+ ],
+ "rows": 687,
+ "flagged": 5,
+ "deleted_duplicates": 3,
+ "rejected": 5,
+ "by_group": {
+  "living": {
+   "members": [
+    "living",
+    "food",
+    "daily_goods",
+    "regular"
+   ],
+   "actual": 216884,
+   "budget": 420000,
+   "remaining": 203116,
+   "over": false
+  }
+ },
+ "yoy": null
+}

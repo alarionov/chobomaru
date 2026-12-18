@@ -1,0 +1,3 @@
+-keep class ai.onnxruntime.** { *; }
+-keep class org.opencv.** { *; }
+-keepclasseswithmembernames class * { native <methods>; }

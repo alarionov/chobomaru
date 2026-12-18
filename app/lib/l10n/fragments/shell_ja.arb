@@ -1,0 +1,23 @@
+{
+  "@@locale": "ja",
+  "shellTabScan": "読み取り",
+  "shellTabBook": "家計簿",
+  "shellTabSummary": "集計",
+  "shellTabChat": "チャット",
+  "shellTabSettings": "設定",
+  "shellOk": "OK",
+  "shellCancel": "キャンセル",
+  "shellBookOldSchema": "家計簿は古いバージョンのものでした。{file} として保存し、新しい家計簿を始めました。",
+  "shellGpuFallback": "グラフィックチップが使えないため、CPUを使っています",
+  "keyboardDone": "完了",
+  "keyboardHide": "キーボードを閉じる",
+  "shellBookMigrated": "家計簿を新しい形式に更新しました。古い家計簿のコピーをこの端末に残してあります。",
+  "shellBookUpdating": "家計簿を更新しています…",
+  "shellBookUpdatingHint": "アプリの更新後に一度だけ行います。終わると家計簿・集計・読み取りが使えます。",
+  "shellBookUpdatingPercent": "{percent}% 完了",
+  "shellBookUpdateFailed": "家計簿を更新できませんでした。家計簿は元のまま残してあります。更新前のコピーは {file} として保存されています。",
+  "shellBookUpdateFailedNoCopy": "家計簿を更新できませんでした。家計簿は元のまま残してあります。",
+  "shellStorageFull": "端末の空き容量が足りないため、保存できませんでした。空き容量を増やしてから、もう一度お試しください。",
+  "shellBookUpdatingStep": "バージョン{from}から{to}に更新しています。",
+  "shellNewerBook": "この家計簿は新しいバージョンのアプリで作られています。アプリを更新してください。データはそのままです。"
+}

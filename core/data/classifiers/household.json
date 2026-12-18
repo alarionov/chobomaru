@@ -1,0 +1,1103 @@
+{
+ "format": "chobo-classifier-v1",
+ "classifier_id": "household-builtin",
+ "version": "2",
+ "category_set": "household-v1",
+ "about": "Built-in household classifier (docs/category-rules-contract.md). Shop-bought sweets/snacks/coffee -> treats (owner convention 2026-12-11). Lexicon patterns: regex over Unicode code points, matched against NFKC text with ASCII A-Z lowercased; first matching entry wins; an entry whose except pattern matches is skipped.",
+ "params": {
+  "evidence_min_pct": 60,
+  "split_min_pct": 20,
+  "split_min_yen": 500
+ },
+ "lexicons": {
+  "shop_types": [
+   {
+    "id": "children_shop",
+    "label": "子供用品店",
+    "patterns": [
+     "西松屋|アカチャンホンポ|トイザらス|ベビーザらス|baby|ベビー"
+    ],
+    "except": []
+   },
+   {
+    "id": "convenience",
+    "label": "コンビニ",
+    "patterns": [
+     "セブン-?イレブン|familymart|ファミリーマート|lawson|ローソン|mini ?stop|ミニストップ|newdays|ニューデイズ|セイコーマート|デイリーヤマザキ|ポプラ|\\bnd"
+    ],
+    "except": [],
+    "ask": {
+     "candidates": [
+      "food",
+      "daily_goods",
+      "treats",
+      "dining_out"
+     ],
+     "suggested": "food"
+    }
+   },
+   {
+    "id": "restaurant_cafe",
+    "label": "飲食店・カフェ",
+    "patterns": [
+     "カフェ|cafe|cafe|caffÉ|café|珈琲|コーヒー|coffee|喫茶|starbucks|スターバックス|doutor|ドトール|タリーズ|コメダ|pronto|食堂|レストラン|restaurant|ラーメン|そば|うどん|udon|寿司|すし|鮨|焼肉|居酒屋|酒場|マクドナルド|mos burger|kfc|吉野家|すき家|ガスト|サイゼリヤ|スシロー|はま寿司|かっぱ寿司|餃子|王将|定食|丼|ピザ|pizz|ベーカリー|bakery|bakery|パン|boulangerie|クレープ|ドーナツ|donut|びっくりドンキー|ブロンコビリー|中華|点心|麻辣|冰室|グリル|ほっともっと|オリジン"
+    ],
+    "except": [],
+    "subtypes": [
+     {
+      "id": "bakery",
+      "label": "パン屋・ドーナツ",
+      "patterns": [
+       "ベーカリー|bakery|bakery|boulangerie|パン|ドーナツ|donut|ドンク|アンデルセン|クレープ"
+      ],
+      "except": []
+     }
+    ]
+   },
+   {
+    "id": "fuel_station",
+    "label": "ガソリンスタンド",
+    "patterns": [
+     "eneos|出光|apollostation|アポロステーション|コスモ石油|cosmo|昭和シェル|シェル石油|モダ石油|enejet|給油所|ss$|\\bss\\b|セルフステーション|石油"
+    ],
+    "except": []
+   },
+   {
+    "id": "parking",
+    "label": "駐車場",
+    "patterns": [
+     "リパーク|コインパーク|タイムズ|times|駐車|駐輪|パーキング|parkgifu|parks ?park"
+    ],
+    "except": []
+   },
+   {
+    "id": "taxi",
+    "label": "タクシー",
+    "patterns": [
+     "タクシー|交通\\(株\\)|無線|taxi"
+    ],
+    "except": []
+   },
+   {
+    "id": "rail_bus_air",
+    "label": "鉄道・バス",
+    "patterns": [
+     "旅客鉄道|jr(東|西|東海|九州|北海道|四国)|鉄道株式会社|交通株式会社|バス(?!ケ)"
+    ],
+    "except": [
+     "ショップ|売店|特産|みやげ"
+    ]
+   },
+   {
+    "id": "toll_road",
+    "label": "有料道路",
+    "patterns": [
+     "道路公社|ドライブウェイ|ビーチライン|高速道路|nexco|有料道路"
+    ],
+    "except": []
+   },
+   {
+    "id": "post_office",
+    "label": "郵便局",
+    "patterns": [
+     "郵便局|日本郵便"
+    ],
+    "except": []
+   },
+   {
+    "id": "bookshop",
+    "label": "書店",
+    "patterns": [
+     "書店|書房|ブックセンター|book|ブックス|有隣堂|紀伊國屋|丸善|ジュンク堂|古書|tsutaya"
+    ],
+    "except": []
+   },
+   {
+    "id": "hundred_yen",
+    "label": "100円ショップ",
+    "patterns": [
+     "ダイソー|daiso|seria|セリア|can★?do|cando|キャンドゥ|ワッツ|3coins|illusie300"
+    ],
+    "except": []
+   },
+   {
+    "id": "home_center",
+    "label": "ホームセンター",
+    "patterns": [
+     "cainz|カインズ|dcm|コーナン|ジュンテンドー|コメリ|ビバホーム|ケーヨー|ハンズ"
+    ],
+    "except": []
+   },
+   {
+    "id": "electronics",
+    "label": "家電量販店",
+    "patterns": [
+     "ヨドバシ|ビックカメラ|bic camera|yamada|ヤマダ電機|labi|ケーズデンキ|エディオン|ジョーシン|ソフマップ|カメラのキタムラ"
+    ],
+    "except": [],
+    "ask": {
+     "candidates": [
+      "daily_goods",
+      "hobbies"
+     ],
+     "suggested": "daily_goods"
+    }
+   },
+   {
+    "id": "stationery",
+    "label": "文具店",
+    "patterns": [
+     "文具|世界堂|askul|アスクル|事務機"
+    ],
+    "except": []
+   },
+   {
+    "id": "clothing",
+    "label": "衣料品店",
+    "patterns": [
+     "ユニクロ|uniqlo|ジーユー|\\bgu\\b|しまむら|西松屋|靴下屋|newbalance|aimerfeel|theory|dries van noten|shoeplaza|シューズ|ron herman|服 "
+    ],
+    "except": []
+   },
+   {
+    "id": "leisure",
+    "label": "レジャー施設",
+    "patterns": [
+     "spaworld|スパワールド|シネマ|シネマズ|theatres|カラオケ|ディズニー|温泉|sauna|サウナ|美術館|ミュージアム|水族館|延暦寺|延曆寺|異人館|ハチふる|仮面ライダーストア|tamashii nations"
+    ],
+    "except": [],
+    "subtypes": [
+     {
+      "id": "hobby_venue",
+      "label": "娯楽施設",
+      "patterns": [
+       "シネマ|theatres|カラオケ|仮面ライダー|tamashii|ハチふる|ゲーム|アニメイト|ポケモン"
+      ],
+      "except": []
+     }
+    ]
+   },
+   {
+    "id": "hotel",
+    "label": "ホテル・旅館",
+    "patterns": [
+     "ホテル|hotel|旅館|inn\\b|hilton|ヒルトン|resort"
+    ],
+    "except": []
+   },
+   {
+    "id": "personal_care",
+    "label": "病院・薬局・整体",
+    "patterns": [
+     "hair|ヘアー?サロン|美容室|理容|接骨院|鍼灸|病院$|クリニック|医院$|歯科|調剤"
+    ],
+    "except": [],
+    "subtypes": [
+     {
+      "id": "beauty_salon",
+      "label": "美容院・理容",
+      "patterns": [
+       "hair|ヘア|美容|理容|サロン|ネイル|エステ|barber"
+      ],
+      "except": []
+     }
+    ]
+   },
+   {
+    "id": "government_fee",
+    "label": "役所・手数料",
+    "patterns": [
+     "警察署|市役所|区役所|町役場|法務局|出納員"
+    ],
+    "except": []
+   },
+   {
+    "id": "drugstore",
+    "label": "ドラッグストア",
+    "patterns": [
+     "ドラッグ|薬局|くすり|クスリ|マツモトキヨシ|welcia|ウエルシア|ツルハ|スギ薬局|サンドラッグ|ココカラファイン|トモズ|tomod's|コクミン|キリン堂|ウェルパーク|ドラッグセイムス|クリエイト|v drug|薬の|アインズ"
+    ],
+    "except": [],
+    "ask": {
+     "candidates": [
+      "daily_goods",
+      "medical",
+      "food",
+      "beauty"
+     ],
+     "suggested": "daily_goods"
+    }
+   },
+   {
+    "id": "supermarket",
+    "label": "スーパー",
+    "patterns": [
+     "スーパー|supermarket|イオン|aeon|seiyu|西友|イトーヨーカドー|ライフ|ヤオコー|オーケー|まいばすけっと|成城石井|いなげや|maruetsu|マルエツ|ロピア|業務スーパー|ベルクス|サンディ|ハナマサ|万代|coop|生協|マックスバリュ|フレスポ|ヨークフーズ|青果|精肉|鮮魚|市場|ピーコック|fuji|マルナカ|apita"
+    ],
+    "except": []
+   },
+   {
+    "id": "department_store",
+    "label": "百貨店・量販店",
+    "patterns": [
+     "百貨店|高島屋|takashimaya|伊勢丹|isetan|大丸|松坂屋|matsuzakaya|そごう|西武|阪急|名鉄|京急|三越|ルミネ|lumine|マルイ|marui|ロフト|loft|無印良品|ドン・?キホーテ"
+    ],
+    "except": [],
+    "ask": {
+     "candidates": [
+      "clothing",
+      "food",
+      "daily_goods",
+      "social",
+      "hobbies"
+     ],
+     "suggested": "clothing"
+    }
+   },
+   {
+    "id": "car_bicycle_shop",
+    "label": "車・自転車",
+    "patterns": [
+     "オートバックス|yellowhat|イエローハット|自転車|サイクル|ナップス"
+    ],
+    "except": []
+   },
+   {
+    "id": "liquor_shop",
+    "label": "酒店",
+    "patterns": [
+     "酒屋|酒や|酒ゃ|酒店|リカー|liquor|やまや|カクヤス"
+    ],
+    "except": []
+   },
+   {
+    "id": "food_shop",
+    "label": "食料品店",
+    "patterns": [
+     "肉の|精肉|水産|まぐろ|青果|八百屋|酒|食品|フーズ|デリ|deli|ベイク|baker|ベーカリー|ドンク|アンデルセン|和食|焼|牛たん|蕎|鶏|野家|マート|mart|ストア|フード"
+    ],
+    "except": []
+   },
+   {
+    "id": "sweets_gift",
+    "label": "菓子・土産",
+    "patterns": [
+     "菓|スイーツ|patisserie|パティスリー|洋菓子|godiva|ゴディバ|チョコ|ショコラ|ヨックモック|不二家|コージーコーナー|シャトレーゼ|chateraise|おかし|たい焼き|おはぎ|みやげ|物産|道の駅|kaldi"
+    ],
+    "except": [],
+    "ask": {
+     "candidates": [
+      "treats",
+      "food",
+      "social"
+     ],
+     "suggested": "treats"
+    }
+   }
+  ],
+  "item_types": [
+   {
+    "id": "non_alcoholic",
+    "label": "ノンアルコール飲料",
+    "patterns": [
+     "ノンアル|ノンアルコール|オールフリー|甘酒"
+    ],
+    "except": []
+   },
+   {
+    "id": "cooking_alcohol",
+    "label": "料理用の酒類",
+    "patterns": [
+     "みりん|料理酒|料理用酒|酒粕|酒かす"
+    ],
+    "except": []
+   },
+   {
+    "id": "alcohol",
+    "label": "酒類",
+    "patterns": [
+     "酒(?!粕|かす)|ビール|発泡|ワイン|チューハイ|酎ハイ|ハイボール|焼酎|ウイスキー|ウィスキー|サワー|日本酒|清酒|純米|吟醸|本醸造|リキュール|梅酒|ほろよい|スーパードライ|一番搾り|プレミアムモルツ|ストロングゼロ|金麦|のどごし|淡麗|本麒麟|クリアアサヒ|黒ラベル|ヱビス|エビス|beer|wine|ランブルスコ|シャンパン|スパークリング|ウォッカ|テキーラ"
+    ],
+    "except": []
+   },
+   {
+    "id": "tobacco",
+    "label": "たばこ",
+    "patterns": [
+     "たばこ|タバコ|煙草|メビウス|セブンスター|マルボロ|marlboro|iqos|アイコス|グロー|プルーム|ploom|ピアニッシモ"
+    ],
+    "except": []
+   },
+   {
+    "id": "medicine",
+    "label": "医薬品",
+    "patterns": [
+     "医薬品|第(1|2|3|一|二|三)類|指定第|目薬|点眼|湿布|ロキソニン|バファリン|イブ(a|クイック|錠)|パブロン|新ルル|ムヒ|正露丸|胃腸薬|かぜ薬|風邪薬|鎮痛|絆創膏|ばんそうこう|処方|調剤|診察|保険点数"
+    ],
+    "except": []
+   },
+   {
+    "id": "baby",
+    "label": "ベビー用品",
+    "patterns": [
+     "おむつ|オムツ|パンパース|メリーズ|ムーニー|グーン|ベビー|粉ミルク|ミルク缶|離乳食|おしりふき|キッズ"
+    ],
+    "except": []
+   },
+   {
+    "id": "coffee",
+    "label": "コーヒー",
+    "patterns": [
+     "コーヒー|珈琲|カフェラテ|ラテ|coffee"
+    ],
+    "except": [
+     "コーヒーフィルター|コーヒーメーカー"
+    ]
+   },
+   {
+    "id": "sweets_snacks",
+    "label": "菓子・スナック",
+    "patterns": [
+     "チョコ|ショコラ|クッキー|ケーキ|プリン|アイス|グミ|キャンディ|飴|ガム|スナック|ポテトチップ|ポテチ|せんべい|煎餅|ドーナツ|和菓子|洋菓子|菓子|スイーツ|キャラメル|ミンティア|フリスク|シュトレン|スコーン|ラムネ|マシュマロ"
+    ],
+    "except": [
+     "菓子パン|ホットケーキミックス|アイスノン|製氷"
+    ]
+   }
+  ]
+ },
+ "rule_sets": [
+  {
+   "id": "user",
+   "kind": "user"
+  },
+  {
+   "id": "builtin",
+   "kind": "rules",
+   "rules": [
+    {
+     "rule_id": "b-item-non_alcoholic",
+     "conditions": {
+      "item_type": "non_alcoholic"
+     },
+     "scope": null,
+     "action": {
+      "category": "food"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "ノンアルコール飲料 → food"
+    },
+    {
+     "rule_id": "b-item-cooking_alcohol",
+     "conditions": {
+      "item_type": "cooking_alcohol"
+     },
+     "scope": null,
+     "action": {
+      "category": "food"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "料理用の酒類 → food"
+    },
+    {
+     "rule_id": "b-item-alcohol",
+     "conditions": {
+      "item_type": "alcohol"
+     },
+     "scope": null,
+     "action": {
+      "category": "treats"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "酒類 → treats"
+    },
+    {
+     "rule_id": "b-item-tobacco",
+     "conditions": {
+      "item_type": "tobacco"
+     },
+     "scope": null,
+     "action": {
+      "category": "treats"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "たばこ → treats"
+    },
+    {
+     "rule_id": "b-item-medicine",
+     "conditions": {
+      "item_type": "medicine"
+     },
+     "scope": null,
+     "action": {
+      "category": "medical"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "医薬品 → medical"
+    },
+    {
+     "rule_id": "b-item-baby",
+     "conditions": {
+      "item_type": "baby"
+     },
+     "scope": null,
+     "action": {
+      "category": "children"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "ベビー用品 → children"
+    },
+    {
+     "rule_id": "b-item-coffee",
+     "conditions": {
+      "item_type": "coffee"
+     },
+     "scope": null,
+     "action": {
+      "category": "treats"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "コーヒー → treats"
+    },
+    {
+     "rule_id": "b-item-sweets_snacks",
+     "conditions": {
+      "item_type": "sweets_snacks"
+     },
+     "scope": null,
+     "action": {
+      "category": "treats"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "菓子・スナック → treats"
+    },
+    {
+     "rule_id": "b-cafe-coffee",
+     "conditions": {
+      "shop_type": "restaurant_cafe",
+      "item_type": "coffee"
+     },
+     "scope": null,
+     "action": {
+      "category": "dining_out"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "飲食店で注文したものは外食費"
+    },
+    {
+     "rule_id": "b-venue-coffee",
+     "conditions": {
+      "shop_type": "hobby_venue",
+      "item_type": "coffee"
+     },
+     "scope": null,
+     "action": {
+      "category": "hobbies"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "映画館・娯楽施設での飲食は趣味娯楽"
+    },
+    {
+     "rule_id": "b-leisure-coffee",
+     "conditions": {
+      "shop_type": "leisure",
+      "item_type": "coffee"
+     },
+     "scope": null,
+     "action": {
+      "category": "leisure"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "レジャー施設での飲食はレジャー"
+    },
+    {
+     "rule_id": "b-hotel-coffee",
+     "conditions": {
+      "shop_type": "hotel",
+      "item_type": "coffee"
+     },
+     "scope": null,
+     "action": {
+      "category": "leisure"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "ホテル・旅館での飲食はレジャー"
+    },
+    {
+     "rule_id": "b-cafe-sweets_snacks",
+     "conditions": {
+      "shop_type": "restaurant_cafe",
+      "item_type": "sweets_snacks"
+     },
+     "scope": null,
+     "action": {
+      "category": "dining_out"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "飲食店で注文したものは外食費"
+    },
+    {
+     "rule_id": "b-venue-sweets_snacks",
+     "conditions": {
+      "shop_type": "hobby_venue",
+      "item_type": "sweets_snacks"
+     },
+     "scope": null,
+     "action": {
+      "category": "hobbies"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "映画館・娯楽施設での飲食は趣味娯楽"
+    },
+    {
+     "rule_id": "b-leisure-sweets_snacks",
+     "conditions": {
+      "shop_type": "leisure",
+      "item_type": "sweets_snacks"
+     },
+     "scope": null,
+     "action": {
+      "category": "leisure"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "レジャー施設での飲食はレジャー"
+    },
+    {
+     "rule_id": "b-hotel-sweets_snacks",
+     "conditions": {
+      "shop_type": "hotel",
+      "item_type": "sweets_snacks"
+     },
+     "scope": null,
+     "action": {
+      "category": "leisure"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "ホテル・旅館での飲食はレジャー"
+    },
+    {
+     "rule_id": "b-bakery-sweets_snacks",
+     "conditions": {
+      "shop_type": "bakery",
+      "item_type": "sweets_snacks"
+     },
+     "scope": null,
+     "action": {
+      "category": "food"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "パン屋の菓子パン・ペストリーは食費"
+    },
+    {
+     "rule_id": "b-sweets-8",
+     "conditions": {
+      "shop_type": "sweets_gift",
+      "tax_rate": 8
+     },
+     "scope": null,
+     "action": {
+      "category": "treats"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "菓子店の飲食料品は嗜好品"
+    },
+    {
+     "rule_id": "b-rate8-supermarket",
+     "conditions": {
+      "shop_type": "supermarket",
+      "tax_rate": 8
+     },
+     "scope": null,
+     "action": {
+      "category": "food"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "スーパーの軽減税率(8%)の品は食費"
+    },
+    {
+     "rule_id": "b-rate10-supermarket",
+     "conditions": {
+      "shop_type": "supermarket",
+      "tax_rate": 10
+     },
+     "scope": null,
+     "action": {
+      "category": "daily_goods"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "スーパーの標準税率(10%)の品は日用雑貨"
+    },
+    {
+     "rule_id": "b-rate8-convenience",
+     "conditions": {
+      "shop_type": "convenience",
+      "tax_rate": 8
+     },
+     "scope": null,
+     "action": {
+      "category": "food"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "コンビニの軽減税率(8%)の品は食費"
+    },
+    {
+     "rule_id": "b-rate10-convenience",
+     "conditions": {
+      "shop_type": "convenience",
+      "tax_rate": 10
+     },
+     "scope": null,
+     "action": {
+      "category": "daily_goods"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "コンビニの標準税率(10%)の品は日用雑貨"
+    },
+    {
+     "rule_id": "b-rate8-food_shop",
+     "conditions": {
+      "shop_type": "food_shop",
+      "tax_rate": 8
+     },
+     "scope": null,
+     "action": {
+      "category": "food"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "食料品店の軽減税率(8%)の品は食費"
+    },
+    {
+     "rule_id": "b-rate10-food_shop",
+     "conditions": {
+      "shop_type": "food_shop",
+      "tax_rate": 10
+     },
+     "scope": null,
+     "action": {
+      "category": "daily_goods"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "食料品店の標準税率(10%)の品は日用雑貨"
+    },
+    {
+     "rule_id": "b-rate8-drugstore",
+     "conditions": {
+      "shop_type": "drugstore",
+      "tax_rate": 8
+     },
+     "scope": null,
+     "action": {
+      "category": "food"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "ドラッグストアの軽減税率(8%)の品は食費"
+    },
+    {
+     "rule_id": "b-rate10-drugstore",
+     "conditions": {
+      "shop_type": "drugstore",
+      "tax_rate": 10
+     },
+     "scope": null,
+     "action": {
+      "category": "daily_goods"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "ドラッグストアの標準税率(10%)の品は日用雑貨"
+    },
+    {
+     "rule_id": "b-rate8-department_store",
+     "conditions": {
+      "shop_type": "department_store",
+      "tax_rate": 8
+     },
+     "scope": null,
+     "action": {
+      "category": "food"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "百貨店・量販店の軽減税率(8%)の品は食費"
+    },
+    {
+     "rule_id": "b-rate10-department_store",
+     "conditions": {
+      "shop_type": "department_store",
+      "tax_rate": 10
+     },
+     "scope": null,
+     "action": {
+      "category": "daily_goods"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "百貨店・量販店の標準税率(10%)の品は日用雑貨"
+    },
+    {
+     "rule_id": "b-rate10-sweets_gift",
+     "conditions": {
+      "shop_type": "sweets_gift",
+      "tax_rate": 10
+     },
+     "scope": null,
+     "action": {
+      "category": "daily_goods"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "菓子店の標準税率(10%)の品は日用雑貨"
+    },
+    {
+     "rule_id": "b-shop-restaurant_cafe",
+     "conditions": {
+      "shop_type": "restaurant_cafe"
+     },
+     "scope": null,
+     "action": {
+      "category": "dining_out"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "飲食店・カフェでの買い物はdining_out"
+    },
+    {
+     "rule_id": "b-shop-fuel_station",
+     "conditions": {
+      "shop_type": "fuel_station"
+     },
+     "scope": null,
+     "action": {
+      "category": "transport"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "ガソリンスタンドでの買い物はtransport"
+    },
+    {
+     "rule_id": "b-shop-parking",
+     "conditions": {
+      "shop_type": "parking"
+     },
+     "scope": null,
+     "action": {
+      "category": "transport"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "駐車場での買い物はtransport"
+    },
+    {
+     "rule_id": "b-shop-taxi",
+     "conditions": {
+      "shop_type": "taxi"
+     },
+     "scope": null,
+     "action": {
+      "category": "transport"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "タクシーでの買い物はtransport"
+    },
+    {
+     "rule_id": "b-shop-rail_bus_air",
+     "conditions": {
+      "shop_type": "rail_bus_air"
+     },
+     "scope": null,
+     "action": {
+      "category": "transport"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "鉄道・バスでの買い物はtransport"
+    },
+    {
+     "rule_id": "b-shop-toll_road",
+     "conditions": {
+      "shop_type": "toll_road"
+     },
+     "scope": null,
+     "action": {
+      "category": "transport"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "有料道路での買い物はtransport"
+    },
+    {
+     "rule_id": "b-shop-post_office",
+     "conditions": {
+      "shop_type": "post_office"
+     },
+     "scope": null,
+     "action": {
+      "category": "other"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "郵便局での買い物はother"
+    },
+    {
+     "rule_id": "b-shop-bookshop",
+     "conditions": {
+      "shop_type": "bookshop"
+     },
+     "scope": null,
+     "action": {
+      "category": "hobbies"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "書店での買い物はhobbies"
+    },
+    {
+     "rule_id": "b-shop-hundred_yen",
+     "conditions": {
+      "shop_type": "hundred_yen"
+     },
+     "scope": null,
+     "action": {
+      "category": "daily_goods"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "100円ショップでの買い物はdaily_goods"
+    },
+    {
+     "rule_id": "b-shop-home_center",
+     "conditions": {
+      "shop_type": "home_center"
+     },
+     "scope": null,
+     "action": {
+      "category": "daily_goods"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "ホームセンターでの買い物はdaily_goods"
+    },
+    {
+     "rule_id": "b-shop-stationery",
+     "conditions": {
+      "shop_type": "stationery"
+     },
+     "scope": null,
+     "action": {
+      "category": "daily_goods"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "文具店での買い物はdaily_goods"
+    },
+    {
+     "rule_id": "b-shop-clothing",
+     "conditions": {
+      "shop_type": "clothing"
+     },
+     "scope": null,
+     "action": {
+      "category": "clothing"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "衣料品店での買い物はclothing"
+    },
+    {
+     "rule_id": "b-shop-leisure",
+     "conditions": {
+      "shop_type": "leisure"
+     },
+     "scope": null,
+     "action": {
+      "category": "leisure"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "レジャー施設での買い物はleisure"
+    },
+    {
+     "rule_id": "b-shop-hotel",
+     "conditions": {
+      "shop_type": "hotel"
+     },
+     "scope": null,
+     "action": {
+      "category": "leisure"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "ホテル・旅館での買い物はleisure"
+    },
+    {
+     "rule_id": "b-shop-personal_care",
+     "conditions": {
+      "shop_type": "personal_care"
+     },
+     "scope": null,
+     "action": {
+      "category": "medical"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "病院・薬局・整体での買い物はmedical"
+    },
+    {
+     "rule_id": "b-shop-government_fee",
+     "conditions": {
+      "shop_type": "government_fee"
+     },
+     "scope": null,
+     "action": {
+      "category": "other"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "役所・手数料での買い物はother"
+    },
+    {
+     "rule_id": "b-shop-supermarket",
+     "conditions": {
+      "shop_type": "supermarket"
+     },
+     "scope": null,
+     "action": {
+      "category": "food"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "スーパーでの買い物はfood"
+    },
+    {
+     "rule_id": "b-shop-car_bicycle_shop",
+     "conditions": {
+      "shop_type": "car_bicycle_shop"
+     },
+     "scope": null,
+     "action": {
+      "category": "transport"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "車・自転車での買い物はtransport"
+    },
+    {
+     "rule_id": "b-shop-food_shop",
+     "conditions": {
+      "shop_type": "food_shop"
+     },
+     "scope": null,
+     "action": {
+      "category": "food"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "食料品店での買い物はfood"
+    },
+    {
+     "rule_id": "b-shop-children_shop",
+     "conditions": {
+      "shop_type": "children_shop"
+     },
+     "scope": null,
+     "action": {
+      "category": "children"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "子供用品店での買い物はchildren"
+    },
+    {
+     "rule_id": "b-shop-liquor_shop",
+     "conditions": {
+      "shop_type": "liquor_shop"
+     },
+     "scope": null,
+     "action": {
+      "category": "treats"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "酒店での買い物はtreats"
+    },
+    {
+     "rule_id": "b-shop-bakery",
+     "conditions": {
+      "shop_type": "bakery"
+     },
+     "scope": null,
+     "action": {
+      "category": "food"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "パン屋・ドーナツでの買い物はfood"
+    },
+    {
+     "rule_id": "b-shop-hobby_venue",
+     "conditions": {
+      "shop_type": "hobby_venue"
+     },
+     "scope": null,
+     "action": {
+      "category": "hobbies"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "娯楽施設での買い物はhobbies"
+    },
+    {
+     "rule_id": "b-shop-beauty_salon",
+     "conditions": {
+      "shop_type": "beauty_salon"
+     },
+     "scope": null,
+     "action": {
+      "category": "beauty"
+     },
+     "origin": "builtin",
+     "created": "2026-12-11",
+     "explanation": "美容院・理容での買い物はbeauty"
+    }
+   ]
+  },
+  {
+   "id": "memory",
+   "kind": "shop_memory"
+  },
+  {
+   "id": "ask",
+   "kind": "ask"
+  }
+ ],
+ "source": {
+  "file": "chobo_jev/data/classifier-household.json",
+  "sha256": "993f410015e3440675d57e454c530dac7d391c9f970c939dbdbf6aff147f4386"
+ }
+}

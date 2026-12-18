@@ -1,0 +1,365 @@
+{
+ "info": {
+  "schema_version": 10,
+  "schema_latest": 10,
+  "schema_opened_from": 0,
+  "sqlite": "3.55.0",
+  "journal_mode": "wal",
+  "book_start": "2026-01-01",
+  "category_set": "household-v1",
+  "rows_live": 7,
+  "rows_held": 0,
+  "intake": 7,
+  "payment_methods": [
+   {
+    "id": "cash",
+    "label": "現金",
+    "class": "cash"
+   },
+   {
+    "id": "card",
+    "label": "クレジットカード",
+    "class": "credit_card"
+   }
+  ],
+  "undo_depth": 8
+ },
+ "setup_policy": "duplicates: count is the default (the setup sends no key)",
+ "same_photo_twice": [
+  {
+   "event_id": "rcpt-20261205T143200000-aaaa0001",
+   "outcome": "added",
+   "duplicate_of": null,
+   "decisions_needed": [],
+   "classification": {
+    "shop_type": null,
+    "shop_key": "テスト商店本町店",
+    "items": [
+     {
+      "index": 0,
+      "item_type": null,
+      "category": null,
+      "set": "ask",
+      "rule": null
+     },
+     {
+      "index": 1,
+      "item_type": null,
+      "category": null,
+      "set": "ask",
+      "rule": null
+     },
+     {
+      "index": 2,
+      "item_type": null,
+      "category": null,
+      "set": "ask",
+      "rule": null
+     }
+    ],
+    "amounts": {
+     "?": 1080
+    },
+    "decided": 0,
+    "item_total": 1080,
+    "dominant": null,
+    "label": "ask",
+    "label_rule": null,
+    "shop_level": {
+     "category": null,
+     "set": "ask",
+     "rule": null
+    },
+    "split": null,
+    "ask": {
+     "candidates": null,
+     "suggested": null
+    }
+   }
+  },
+  {
+   "event_id": "rcpt-20261205T150000000-aaaa0001",
+   "outcome": "added",
+   "duplicate_of": null,
+   "decisions_needed": [],
+   "classification": {
+    "shop_type": null,
+    "shop_key": "テスト商店本町店",
+    "items": [
+     {
+      "index": 0,
+      "item_type": null,
+      "category": "food",
+      "set": "memory",
+      "rule": "memory:rcpt-20261205T143200000-aaaa0001"
+     },
+     {
+      "index": 1,
+      "item_type": null,
+      "category": "food",
+      "set": "memory",
+      "rule": "memory:rcpt-20261205T143200000-aaaa0001"
+     },
+     {
+      "index": 2,
+      "item_type": null,
+      "category": "food",
+      "set": "memory",
+      "rule": "memory:rcpt-20261205T143200000-aaaa0001"
+     }
+    ],
+    "amounts": {
+     "food": 1080
+    },
+    "decided": 1080,
+    "item_total": 1080,
+    "dominant": "food",
+    "label": "food",
+    "label_rule": {
+     "set": "memory",
+     "rule": "memory:rcpt-20261205T143200000-aaaa0001"
+    },
+    "shop_level": {
+     "category": "food",
+     "set": "memory",
+     "rule": "memory:rcpt-20261205T143200000-aaaa0001"
+    },
+    "split": null,
+    "ask": null
+   }
+  }
+ ],
+ "manual_twice": [
+  {
+   "event_id": "manual-1",
+   "outcome": "added",
+   "duplicate_of": null,
+   "decisions_needed": []
+  },
+  {
+   "event_id": "manual-2",
+   "outcome": "added",
+   "duplicate_of": null,
+   "decisions_needed": []
+  }
+ ],
+ "same_receipt_other_photo": {
+  "event_id": "rcpt-20261205T160000000-bbbb0002",
+  "outcome": "added",
+  "duplicate_of": null,
+  "decisions_needed": [],
+  "classification": {
+   "shop_type": null,
+   "shop_key": "テスト商店本町店",
+   "items": [
+    {
+     "index": 0,
+     "item_type": null,
+     "category": "food",
+     "set": "memory",
+     "rule": "memory:rcpt-20261205T150000000-aaaa0001"
+    },
+    {
+     "index": 1,
+     "item_type": null,
+     "category": "food",
+     "set": "memory",
+     "rule": "memory:rcpt-20261205T150000000-aaaa0001"
+    },
+    {
+     "index": 2,
+     "item_type": null,
+     "category": "food",
+     "set": "memory",
+     "rule": "memory:rcpt-20261205T150000000-aaaa0001"
+    }
+   ],
+   "amounts": {
+    "food": 1080
+   },
+   "decided": 1080,
+   "item_total": 1080,
+   "dominant": "food",
+   "label": "food",
+   "label_rule": {
+    "set": "memory",
+    "rule": "memory:rcpt-20261205T150000000-aaaa0001"
+   },
+   "shop_level": {
+    "category": "food",
+    "set": "memory",
+    "rule": "memory:rcpt-20261205T150000000-aaaa0001"
+   },
+   "split": null,
+   "ask": null
+  }
+ },
+ "same_content": [
+  {
+   "event_id": "rcpt-20261207T090000000-cccc0003",
+   "outcome": "added",
+   "duplicate_of": null,
+   "decisions_needed": [],
+   "classification": {
+    "shop_type": "restaurant_cafe",
+    "shop_key": "喫茶ひなた",
+    "items": [
+     {
+      "index": 0,
+      "item_type": "coffee",
+      "category": "dining_out",
+      "set": "builtin",
+      "rule": "b-cafe-coffee"
+     }
+    ],
+    "amounts": {
+     "dining_out": 450
+    },
+    "decided": 450,
+    "item_total": 450,
+    "dominant": "dining_out",
+    "label": "dining_out",
+    "label_rule": {
+     "set": "builtin",
+     "rule": "b-cafe-coffee"
+    },
+    "shop_level": {
+     "category": "dining_out",
+     "set": "builtin",
+     "rule": "b-shop-restaurant_cafe"
+    },
+    "split": null,
+    "ask": null
+   }
+  },
+  {
+   "event_id": "rcpt-20261207T120000000-dddd0004",
+   "outcome": "added",
+   "duplicate_of": null,
+   "decisions_needed": [],
+   "classification": {
+    "shop_type": "restaurant_cafe",
+    "shop_key": "喫茶ひなた",
+    "items": [
+     {
+      "index": 0,
+      "item_type": "coffee",
+      "category": "dining_out",
+      "set": "builtin",
+      "rule": "b-cafe-coffee"
+     }
+    ],
+    "amounts": {
+     "dining_out": 450
+    },
+    "decided": 450,
+    "item_total": 450,
+    "dominant": "dining_out",
+    "label": "dining_out",
+    "label_rule": {
+     "set": "builtin",
+     "rule": "b-cafe-coffee"
+    },
+    "shop_level": {
+     "category": "dining_out",
+     "set": "builtin",
+     "rule": "b-shop-restaurant_cafe"
+    },
+    "split": null,
+    "ask": null
+   }
+  }
+ ],
+ "period": {
+  "kind": "month",
+  "start": "2026-12-01",
+  "end": "2026-12-31",
+  "total": 5420,
+  "refunds": 0,
+  "claim_total": 0,
+  "pending": {
+   "rows": 0,
+   "amount": 0
+  },
+  "by_category": {
+   "food": {
+    "actual": 4520,
+    "budget": null,
+    "remaining": null,
+    "over": false
+   },
+   "dining_out": {
+    "actual": 900,
+    "budget": null,
+    "remaining": null,
+    "over": false
+   }
+  },
+  "budget_total": 0,
+  "budgeted_actual": 0,
+  "over": false,
+  "over_categories": [],
+  "by_payment_method": {
+   "cash": 5420
+  },
+  "by_source": {
+   "receipt": 4140,
+   "manual": 1280,
+   "import": 0,
+   "fixed": 0
+  },
+  "top_shops": [
+   {
+    "store": "テスト商店 本町店",
+    "amount": 3240,
+    "rows": 3
+   },
+   {
+    "store": "八百屋",
+    "amount": 1280,
+    "rows": 2
+   },
+   {
+    "store": "喫茶 ひなた",
+    "amount": 900,
+    "rows": 2
+   }
+  ],
+  "rows": 7,
+  "flagged": 0,
+  "deleted_duplicates": 0,
+  "rejected": 0,
+  "by_group": {},
+  "other_currencies": [],
+  "fixed": {
+   "items": [],
+   "total_budget": 0,
+   "total_actual": 0
+  },
+  "foreign": [],
+  "budget_all": 0,
+  "actual_all": 5420,
+  "variable_budget": 0,
+  "variable_actual": 5420,
+  "variable_remaining": -5420,
+  "variable_by_category": {
+   "food": {
+    "actual": 4520,
+    "budget": null,
+    "remaining": null,
+    "over": false
+   },
+   "dining_out": {
+    "actual": 900,
+    "budget": null,
+    "remaining": null,
+    "over": false
+   }
+  },
+  "yoy": null
+ },
+ "_build_id": {
+  "name": "pass15g",
+  "source_hash": "d41fa45e9b4a7af7"
+ }
+}
