@@ -4,24 +4,36 @@ A household account book for iPhone that reads receipts on the device. You take 
 phone reads it with on-device OCR and an on-device language model, and the result goes into your household book.
 Receipts, photos and the book stay on the phone: the app sends none of them anywhere.
 
+- App Store: https://apps.apple.com/app/id6846636865
+- Website: https://chobomaru.kmgn.ai
+
 ## What is here
 
-- `app/`: the Flutter app (iOS). This is the source App Store build 6 was made from. Machine-specific paths in comments,
-  docs and test helpers were made generic for publication; app code is unchanged.
-- `core/`: the C++ core the app links (receipt logic, the book store, export container, model runtime glue).
+- `app/`: the Flutter app (iOS). This is the source the App Store version 1.0 (build 6) was made from, plus build
+  scripts for a public checkout (`app/tool/ios/`) and test changes that let the test suite run without the private
+  build scripts. Machine-specific paths in comments, docs and test helpers were made generic for publication; app
+  code is unchanged.
+- `core/`: the C++ core the app links (receipt logic, the book store, export container, model runtime glue), with
+  `core/scripts/` to fetch its pinned third-party sources and to run its tests.
+
+How to build and run it (tests, the core, the app in the iOS Simulator, your own iPhone): `app/README.md`.
 
 ## What is not here
 
-- Model weights: the language model, its receipt-reading adapter and the PP-OCR models are not in this repository
-  and are not redistributed. They are obtained separately under their own licences (see `THIRD_PARTY_NOTICES.md`).
-- Prebuilt frameworks and third-party C/C++ sources (ONNX Runtime, llama.cpp, SQLite, Monocypher, nlohmann/json);
-  `core/THIRD_PARTY.md` pins their versions and hashes.
-- Build scripts and build instructions: cleaned versions are still to follow, so the repository does not build
-  as-is yet. Some tests that check those scripts will fail until they are published.
+- Model files: the language model (Gemma 4 E2B, quantised GGUF), the receipt-reading add-on (a LoRA adapter) and
+  the PP-OCR models are not in this repository and are not redistributed. `app/README.md` says where the public
+  ones come from and what works without them; the add-on is not published.
+- Prebuilt frameworks and third-party C/C++ sources (ONNX Runtime, llama.cpp, SQLite, Monocypher, nlohmann/json,
+  doctest). Scripts fetch them at pinned versions and check their hashes (`core/THIRD_PARTY.md`).
+- The App Store configuration: signing, the store bundle id's provisioning, the subscription product and the
+  Apple-hosted asset packs belong to the publisher's App Store Connect account. A build from this repository uses its
+  own bundle id and signing team; it can test the subscription screens only with the local StoreKit configuration.
+- The private build, upload and simulator-journey scripts and the working notes. Some tests check those scripts;
+  they skip on a public checkout and say why.
 
 ## Licence
 
-Apache License 2.0, see `LICENSE` and `NOTICE`. Third-party components: `THIRD_PARTY_NOTICES.md`.
+Apache License 2.0, see `LICENSE` and `NOTICE`. Third-party components and data: `THIRD_PARTY_NOTICES.md`.
 
 ## Contact
 

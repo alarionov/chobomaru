@@ -12,8 +12,9 @@ under its own licence:
 
 | Component | What the app uses | Licence | Notes |
 |---|---|---|---|
-| Language model | Gemma 4 E2B instruction-tuned (`google/gemma-4-E2B-it`), as a quantised GGUF file (`gemma-4-E2B-it-Q4_K_M.gguf`) | Provided by Google under its own licence terms, published on the model's page | Downloaded separately; not in this repository. The in-app notice is `app/assets/licenses/gemma-notice.txt`. The app also loads a LoRA adapter for reading receipts; it is not in this repository either. |
-| PP-OCR models (PaddleOCR) | PP-OCRv6_small_det, PP-OCRv6_small_rec, PP-LCNet_x1_0_doc_ori, PP-LCNet_x0_25_textline_ori, converted to ONNX | Apache License 2.0 (Copyright (c) PaddlePaddle Authors) | Not in this repository. Notice: `app/assets/licenses/ppocr-notice.txt` + `apache-2.0.txt`. |
+| Language model | Gemma 4 E2B instruction-tuned (`google/gemma-4-E2B-it`), as a quantised GGUF file (`gemma-4-E2B-it-Q4_K_M.gguf`) | Apache License 2.0 (as stated on the model card); Gemma is provided by Google | Downloaded separately; not in this repository. The quantised file is a modified form of the original weights. The in-app notice is `app/assets/licenses/gemma-notice.txt`. |
+| Receipt-reading add-on | A LoRA adapter for Gemma 4 E2B (`addon-v3b-clean-1`), trained by the publisher on synthetic receipts and, in part, on receipts of the JaWildText dataset (below) | Not published | Not in this repository and not redistributed by it. The App Store version downloads it as an asset pack. |
+| PP-OCR models (PaddleOCR) | PP-OCRv6_small_det, PP-OCRv6_small_rec, PP-LCNet_x1_0_doc_ori, PP-LCNet_x0_25_textline_ori: PaddlePaddle's own ONNX exports (Hugging Face repositories `PaddlePaddle/<name>_onnx`, pinned in `app/tool/ios/fetch-ocr-models.sh`) | Apache License 2.0 (Copyright (c) PaddlePaddle Authors) | Not in this repository, except the recogniser's character list `app/assets/ocr/PP-OCRv6_small_rec.chars.txt` (taken from the model's configuration). Notice: `app/assets/licenses/ppocr-notice.txt` + `apache-2.0.txt`. |
 | ONNX Runtime | 1.28.0, static `onnxruntime.xcframework` from the NuGet package Microsoft.ML.OnnxRuntime (`app/ios-ocr/fetch-ort.sh`) | MIT (Copyright (c) Microsoft Corporation) | The framework is fetched, not committed. Its C/C++ API headers are in `app/ios-ocr/ChoboOcrKit/Sources/CChoboOrt/ort/` (MIT, unchanged headers). Licence: `app/assets/licenses/onnxruntime-mit.txt`. ONNX Runtime ships its own third-party notices with the package. |
 | llama.cpp and ggml | tag b13132 (commit 756aea708a097e27c1aa437c4f1a2059c592ab8a) | MIT (Copyright (c) 2023-2026 The ggml authors) | Linked into the core. Licence: `app/assets/licenses/llama-cpp-mit.txt`. Pinned in `core/THIRD_PARTY.md`. |
 | nlohmann/json | 3.12.0 (and llama.cpp's patched copy of 3.12.0) | MIT (Copyright (c) 2013-2025 Niels Lohmann) | Licence: `app/assets/licenses/nlohmann-json-mit.txt`. |
@@ -22,6 +23,12 @@ under its own licence:
 | Flutter SDK and engine | Flutter (the app is a Flutter app) | BSD-3-Clause (Copyright 2014 The Flutter Authors) | Not in this repository. The Flutter licence page in the app lists the engine's own third-party licences. |
 
 Versions and sha256 hashes of the core's third-party sources are in `core/THIRD_PARTY.md`.
+
+## Datasets used to train the add-on (not in this repository)
+
+| Dataset | Publisher | Licence | Use |
+|---|---|---|---|
+| JaWildText (receipt subset), Hugging Face `llm-jp/jawildtext` | llm-jp | Apache License 2.0 | Part of the training data of the receipt-reading add-on. No image, annotation or text from it is in this repository or in the app. The dataset's authors ask that work using it cite their paper (see the dataset card). |
 
 ## Data in this repository
 

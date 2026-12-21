@@ -9,9 +9,11 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 
+import '../support/held_back.dart';
+
 const storeId = 'ai.kmgn.chobomaru';
 const keptTestApp = 'dev.chobo.poc.bc026d';
-const overlay = 'ios-ocr-src/ios';
+final overlay = iosSource;
 
 /// Resolves an xcconfig chain like Xcode: later assignments win; `#include?` of a missing file is skipped;
 /// `$(NAME)` expands innermost first (so `$(A_$(B))` works); unset names come from [env], else ''.
@@ -119,7 +121,7 @@ void main() {
     expect(s, contains('--dart-define=CHOBO_STORE=true'));
     expect(s, contains('CFBundleIdentifier'));
     expect(s.toLowerCase().contains('poc'), isFalse, reason: 'no test id anywhere in the store script');
-  });
+  }, skip: heldBack(['tools/ios/build-store.sh']));
 
   test('install-device.sh: store by default, never removes or replaces the kept test app', () {
     final s = File('tools/ios/install-device.sh').readAsStringSync();
@@ -143,5 +145,5 @@ void main() {
     expect(storeBranch.substring(0, elseAt).contains(r'> "$BID_FILE"'), isFalse);
     // the built id is checked before installing
     expect(code.indexOf('CFBundleIdentifier'), lessThan(code.indexOf('devicectl device install app')));
-  });
+  }, skip: heldBack(['tools/ios/install-device.sh']));
 }

@@ -2,6 +2,7 @@
 
 Sources are NOT in this repository. They live in `<work dir>/third_party/` and the build finds them
 through the CMake cache variable `CHOBO_THIRD_PARTY_DIR` (the presets set it). Fetched 2026-12-11.
+`core/scripts/fetch-third-party.sh <dir>` fetches the pinned versions below into such a folder and checks their hashes.
 
 | Name | Version / commit | Licence | Where | sha256 |
 |---|---|---|---|---|

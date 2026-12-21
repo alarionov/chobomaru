@@ -50,7 +50,7 @@ flutter_export_environment.sh
 .env
 .env.*
 
-# Held back until cleaned of machine-specific paths (see PUBLISH-TODO.md)
+# Kept private: build, upload and simulator scripts with machine paths, working notes, the chat hold-out set
 /app/tools/
 /app/tool/core_import_ceiling/
 /app/tool/core_pass15/

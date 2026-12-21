@@ -12,6 +12,8 @@ import 'dart:io';
 import 'package:chobomaru/app/subscription/subscription_store.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+import '../support/held_back.dart';
+
 Iterable<File> dartFiles(String dir) =>
     Directory(dir).listSync(recursive: true).whereType<File>().where((f) => f.path.endsWith('.dart') && !f.path.contains('app_localizations'));
 
@@ -99,7 +101,7 @@ void main() {
         if (f.readAsStringSync().contains("'chobo/store'") || f.readAsStringSync().contains('"chobo/store"')) rel(f)
     ];
     expect(users, [endsWith('lib/app/subscription/channel_store.dart')]);
-    final swift = Directory('ios-ocr-src/ios/Runner').listSync().whereType<File>().where((f) => f.path.endsWith('.swift'));
+    final swift = Directory('$iosSource/Runner').listSync().whereType<File>().where((f) => f.path.endsWith('.swift'));
     expect([for (final f in swift) if (f.readAsStringSync().contains('"chobo/store"')) f.uri.pathSegments.last], ['StoreChannel.swift']);
   });
 
@@ -124,20 +126,20 @@ void main() {
 
   test('one product id, the same in Dart, Swift and the StoreKit configuration', () {
     expect(kSubscriptionProductId, 'ai.kmgn.chobomaru.monthly');
-    expect(File('ios-ocr-src/ios/Runner/StoreChannel.swift').readAsStringSync(), contains('"$kSubscriptionProductId"'));
-    final cfg = jsonDecode(File('ios-ocr-src/ios/Runner/Chobomaru.storekit').readAsStringSync()) as Map;
+    expect(File('$iosSource/Runner/StoreChannel.swift').readAsStringSync(), contains('"$kSubscriptionProductId"'));
+    final cfg = jsonDecode(File('$iosSource/Runner/Chobomaru.storekit').readAsStringSync()) as Map;
     final group = (cfg['subscriptionGroups'] as List).single as Map;
     expect(group['name'], 'Chobomaru');
     final sub = (group['subscriptions'] as List).single as Map;
     expect((sub['productID'], sub['recurringSubscriptionPeriod']), (kSubscriptionProductId, 'P1M'));
-    final pbx = File('ios-ocr-src/ios/Runner.xcodeproj/project.pbxproj').readAsStringSync();
+    final pbx = File('$iosSource/Runner.xcodeproj/project.pbxproj').readAsStringSync();
     expect(pbx, contains('StoreChannel.swift in Sources'));
     expect(pbx, contains('/* Chobomaru.storekit */'));
     expect(pbx, isNot(contains('Chobomaru.storekit in Resources')), reason: 'the scheme uses it; it is not shipped');
   });
 
   test('only verified transactions count (the Swift side)', () {
-    final swift = File('ios-ocr-src/ios/Runner/StoreChannel.swift').readAsStringSync();
+    final swift = File('$iosSource/Runner/StoreChannel.swift').readAsStringSync();
     expect(swift, contains('case .verified(let t)'));
     expect(swift, contains('"unverified"'));
     expect(swift, isNot(contains('URLSession')), reason: 'no network code of ours');

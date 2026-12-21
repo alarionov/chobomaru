@@ -14,6 +14,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../screens/onboarding_test.dart' as onboarding;
+import '../support/golden.dart' show japaneseFont;
 import '../support/shell_fakes.dart';
 
 String _code(String path) => File(path).readAsLinesSync().map((l) => l.replaceFirst(RegExp(r'//.*$'), '')).join('\n');
@@ -113,9 +114,13 @@ void main() {
   });
 
   testWidgets('the shipped launch picture is what Brand renders to (re-run the render tool after a change)', (t) async {
-    final font = [r'C:\Windows\Fonts\NotoSansJP-VF.ttf', '/mnt/c/Windows/Fonts/NotoSansJP-VF.ttf'].map(File.new).where((f) => f.existsSync()).firstOrNull;
+    if (!Platform.isWindows) {
+      markTestSkipped('the launch picture was rendered on Windows: pixel output differs on this host');
+      return;
+    }
+    final font = japaneseFont();
     if (font == null) {
-      markTestSkipped('Noto Sans JP not on this machine: cannot re-render the names');
+      markTestSkipped('Noto Sans JP not on this machine (CHOBO_JP_FONT): cannot re-render the names');
       return;
     }
     await t.runAsync(() async {

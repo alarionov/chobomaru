@@ -16,7 +16,7 @@ import 'package:flutter/rendering.dart' show RenderParagraph;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
-import '../support/golden.dart' show loadGoldenFonts;
+import '../support/golden.dart' show loadGoldenFonts, needsJapaneseFont;
 
 /// A fake core: item_suspects marks the items named in [marked]; the sources are the lines whose text is the
 /// name / whose digits are the amount.
@@ -122,6 +122,7 @@ void main() {
       for (final scale in const [1.0, 2.0]) {
         for (final c in _cases) {
           testWidgets('${size.width.toInt()}x${size.height.toInt()} $lang text x$scale, ${c.name}: banner and record on the first screen', (t) async {
+            if (needsJapaneseFont case final why?) return markTestSkipped(why);
             t.view.physicalSize = size * 3;
             t.view.devicePixelRatio = 3;
             t.platformDispatcher.textScaleFactorTestValue = scale;

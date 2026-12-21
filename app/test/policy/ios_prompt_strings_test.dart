@@ -1,6 +1,7 @@
 // The iOS permission prompts and the home-screen label never carry the old product name "Chobo" (coordinator,
 // 2026-12-13: the prompts name no product at all; the label is ちょうぼまる from Brand). Checked in both iOS
-// sources: ios/ (this tree) and ios-ocr-src/ios/ (the overlay the Mac build assembles from).
+// sources: ios/ (this tree) and ios-ocr-src/ios/ (the overlay the Mac build assembles from; not in the public
+// repository, whose ios/ is the build tree itself).
 import 'dart:io';
 
 import 'package:chobomaru/ui/brand.dart';
@@ -61,7 +62,7 @@ void main() {
         }
       }
     }
-    expect(plists, 2, reason: 'ios/ and the ios-ocr-src overlay');
+    expect(plists, Directory('ios-ocr-src/ios').existsSync() ? 2 : 1, reason: 'ios/ and the ios-ocr-src overlay (when present)');
     final everywhere = [
       for (final root in ['ios', 'ios-ocr-src/ios'])
         if (Directory(root).existsSync())

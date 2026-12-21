@@ -1,7 +1,7 @@
 // Golden screenshots for review (not committed goldens): renders a widget in light/dark × ja/en at
 // phone size and writes PNGs to CHOBO_GOLDEN_OUT (default build/goldens). Real glyphs come from a font on the build machine
-// (Windows: Noto Sans JP); the font file is never copied into the repo. Without it the shots use Ahem
-// boxes but the tests still pass.
+// (Noto Sans JP: CHOBO_JP_FONT=<path to NotoSansJP-VF.ttf>, else Windows' own copy under %WINDIR%\Fonts); the font
+// file is never copied into the repo. Without it the shots use Ahem boxes but the tests still pass.
 import 'dart:io';
 import 'dart:typed_data';
 import 'dart:ui' as ui;
@@ -11,7 +11,21 @@ import 'package:flutter/services.dart' show FontLoader;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
-const _fontCandidates = [r'C:\Windows\Fonts\NotoSansJP-VF.ttf', '/mnt/c/Windows/Fonts/NotoSansJP-VF.ttf'];
+/// Noto Sans JP on this machine: CHOBO_JP_FONT, else the Windows font folder (WINDIR); null when neither has it.
+File? japaneseFont() {
+  final env = Platform.environment;
+  final candidates = [
+    if ((env['CHOBO_JP_FONT'] ?? '').isNotEmpty) env['CHOBO_JP_FONT']!,
+    if ((env['WINDIR'] ?? '').isNotEmpty) [env['WINDIR']!, 'Fonts', 'NotoSansJP-VF.ttf'].join(Platform.pathSeparator),
+  ];
+  return candidates.map(File.new).where((f) => f.existsSync()).firstOrNull;
+}
+
+/// Why a test that measures real Japanese text widths is skipped on this machine (null: the font is here).
+String? get needsJapaneseFont => japaneseFont() == null
+    ? 'needs Noto Sans JP for real text widths: set CHOBO_JP_FONT=<path to NotoSansJP-VF.ttf> (with the test font the layout differs)'
+    : null;
+
 bool _fontsLoaded = false;
 
 /// MaterialIcons-Regular.otf from the Flutter SDK in use: FLUTTER_ROOT if set, else the SDK the test runner
@@ -34,15 +48,13 @@ List<String> _materialIconCandidates() {
 Future<void> loadGoldenFonts() async {
   if (_fontsLoaded) return;
   _fontsLoaded = true;
-  for (final p in _fontCandidates) {
-    final f = File(p);
-    if (!f.existsSync()) continue;
-    final bytes = f.readAsBytesSync();
+  final font = japaneseFont();
+  if (font != null) {
+    final bytes = font.readAsBytesSync();
     for (final family in ['Roboto', 'NotoSansJP', '.SF UI Text', '.SF Pro Text', 'Hiragino Sans']) {
       final loader = FontLoader(family)..addFont(Future.value(ByteData.sublistView(bytes)));
       await loader.load();
     }
-    break;
   }
   // Material icons (otherwise icons render as boxes)
   for (final p in _materialIconCandidates()) {

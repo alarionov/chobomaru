@@ -10,7 +10,9 @@ import 'package:chobomaru/app/model_delivery.dart' show ModelDeliveryKind, deliv
 import 'package:chobomaru/app/model_files.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-const overlay = 'ios-ocr-src/ios';
+import '../support/held_back.dart';
+
+final overlay = iosSource;
 
 String pbx() => File('$overlay/Runner.xcodeproj/project.pbxproj').readAsStringSync();
 
@@ -60,7 +62,7 @@ void main() {
 
     test('screenshot builds (model pushed to Documents) say CHOBO_BUNDLED_MODEL=false', () {
       expect(File('tools/store-screens-sim.sh').readAsStringSync(), contains('--dart-define=CHOBO_BUNDLED_MODEL=false'));
-    });
+    }, skip: heldBack(['tools/store-screens-sim.sh']));
   });
 
   group('Runner phase "Bundle model"', () {
@@ -108,8 +110,8 @@ void main() {
     });
   });
 
-  group('tools/ios/build-store.sh', () {
-    final s = File('tools/ios/build-store.sh').readAsStringSync();
+  group('tools/ios/build-store.sh', skip: heldBack(['tools/ios/build-store.sh']), () {
+    final s = readIfPresent('tools/ios/build-store.sh');
     test('requires both files; never fetches or searches for them', () {
       expect(s, contains('for v in CHOBO_MODEL_GGUF CHOBO_MODEL_ADAPTER; do'));
       expect(s, contains(r'is not set (the path of the file to ship)" >&2; exit 2;'));
@@ -176,7 +178,8 @@ void main() {
           if (m != null) expect(m[1], '18.0', reason: fw.path);
         }
       }
-      final check = File('docs/release-checklist.md').readAsStringSync();
+      final check = readIfPresent('docs/release-checklist.md');
+      if (check.isEmpty) return; // the release checklist is a private working note (not in the public repository)
       expect(check, contains('IPHONEOS_DEPLOYMENT_TARGET = 18.0'));
       expect(check, contains('TARGETED_DEVICE_FAMILY = 1'));
       expect(check, contains('tools/ios/build-store.sh'));
@@ -208,6 +211,6 @@ void main() {
       expect(push.contains('noisy'), isFalse);
       expect(File('tools/ios/build-store.sh').readAsStringSync(), contains('models/adapters/v3b-clean-1-lora-f16.gguf'));
       expect(File('lib/app/model_files.dart').readAsStringSync(), contains('v3b-clean-1-lora-f16.gguf'));
-    });
+    }, skip: heldBack(['tools/push-model.sh', 'tools/ios/build-store.sh']));
   });
 }

@@ -1,0 +1,145 @@
+# References in the public tree to paths that are not in it, reviewed one by one (2026-12-22).
+# Format: <referenced path>  # <why it is not here>. test/policy/public_checkout_test.dart fails on any other missing
+# reference, on an entry that is no longer needed, and on an entry without a reason. The readmes, the notices and the
+# public build scripts may not use this list.
+app/core                                                         # the private development tree's layout, named in a document
+bindings/python                                                  # the core's Python bindings and differential tests (private development tree)
+bindings/python/src                                              # the core's Python bindings and differential tests (private development tree)
+bindings/python/tests                                            # the core's Python bindings and differential tests (private development tree)
+bindings/python/tests/conftest.py                                # the core's Python bindings and differential tests (private development tree)
+bindings/python/tests/test_allocate_diff.py                      # the core's Python bindings and differential tests (private development tree)
+bindings/python/tests/test_chat_contract.py                      # the core's Python bindings and differential tests (private development tree)
+bindings/python/tests/test_combined_fuzz.py                      # the core's Python bindings and differential tests (private development tree)
+bindings/python/tests/test_container_binding.py                  # the core's Python bindings and differential tests (private development tree)
+bindings/python/tests/test_date_guard_diff.py                    # the core's Python bindings and differential tests (private development tree)
+bindings/python/tests/test_duplicates_diff.py                    # the core's Python bindings and differential tests (private development tree)
+bindings/python/tests/test_household_diff.py                     # the core's Python bindings and differential tests (private development tree)
+bindings/python/tests/test_item_suspects_diff.py                 # the core's Python bindings and differential tests (private development tree)
+bindings/python/tests/test_migration_lockstep.py                 # the core's Python bindings and differential tests (private development tree)
+bindings/python/tests/test_query_diff.py                         # the core's Python bindings and differential tests (private development tree)
+bindings/python/tests/test_registration_diff.py                  # the core's Python bindings and differential tests (private development tree)
+bindings/python/tests/test_unicode_layer.py                      # the core's Python bindings and differential tests (private development tree)
+core/spec/model                                                  # the private development tree's layout, named in a document
+core/src/crypto/container                                        # a file stem named in prose: the .h/.cpp files exist
+core/tests/cases/llm/holdout-ledger.jsonl                        # the chat hold-out set (kept private on purpose)
+core/tests/cases/llm/holdout/household_holdout_v1.jsonl          # the chat hold-out set (kept private on purpose)
+core/tools                                                       # core development tool (held back: machine-specific)
+core/tools/llm/chat_cases.py                                     # core development tool (held back: machine-specific)
+core/tools/llm/chat_checks.py                                    # core development tool (held back: machine-specific)
+core/tools/llm/make_chat_cases.py                                # core development tool (held back: machine-specific)
+core/tools/llm/make_registration_cases.py                        # core development tool (held back: machine-specific)
+core/tools/llm/run_chat_suite.py                                 # core development tool (held back: machine-specific)
+core/tools/llm/tests                                             # core development tool (held back: machine-specific)
+core/tools/llm/tests/test_chat_checks.py                         # core development tool (held back: machine-specific)
+core/tools/source_hash.py                                        # core development tool (held back: machine-specific)
+core/tools/spec/gen_nfc_table.py                                 # core development tool (held back: machine-specific)
+docs/C_API.md                                                    # ONNX Runtime's own repository (named in its unchanged headers)
+docs/ONNX_Runtime_Perf_Tuning.md                                 # ONNX Runtime's own repository (named in its unchanged headers)
+docs/bundled-model-design.md                                     # a private working note or project document
+docs/category-rules-contract.md                                  # a private working note or project document
+docs/design-model-asset-packs.md                                 # a private working note or project document
+docs/household-year-fixture.md                                   # a private working note or project document
+docs/owner-asset-packs.md                                        # a private working note or project document
+docs/pack-channel-contract.md                                    # a private working note or project document
+docs/release-checklist.md                                        # a private working note or project document
+docs/test-harness-plan.md                                        # a private working note or project document
+integration_test/upgrade_make_sim_test.dart                      # a test kept in the private tree or generated by a held-back script
+integration_test/v8b_book_make_sim_test.dart                     # a test kept in the private tree or generated by a held-back script
+ios-ocr-src/ios                                                  # the private ios-ocr-src overlay (the public ios/ and ios-ocr/ hold the build sources)
+ios-ocr-src/ios-ocr/ChoboOcrKit/Sources/ChoboOcrKit/PpOcr.swift  # the private ios-ocr-src overlay (the public ios/ and ios-ocr/ hold the build sources)
+ios-ocr-src/ios/ChoboDownloader/BackgroundDownloadHandler.swift  # the private ios-ocr-src overlay (the public ios/ and ios-ocr/ hold the build sources)
+ios-ocr-src/ios/Runner                                           # the private ios-ocr-src overlay (the public ios/ and ios-ocr/ hold the build sources)
+ios-ocr-src/ios/Runner/Info.plist                                # the private ios-ocr-src overlay (the public ios/ and ios-ocr/ hold the build sources)
+ios-ocr-src/ios/Runner/PackChannel.swift                         # the private ios-ocr-src overlay (the public ios/ and ios-ocr/ hold the build sources)
+ios-ocr-src/ios/Runner/StoreChannel.swift                        # the private ios-ocr-src overlay (the public ios/ and ios-ocr/ hold the build sources)
+ios-ocr-src/ios/native/app_exports.txt                           # the private ios-ocr-src overlay (the public ios/ and ios-ocr/ hold the build sources)
+ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-          # a name prefix in code or prose: the files exist with suffixes
+ios/Runner/Assets.xcassets/LaunchMark.imageset/LaunchMark        # a name prefix in code or prose: the files exist with suffixes
+lib/armeabi-v7a                                                  # a path inside an Android package, not a repository path
+lib/l10n/app_                                                    # a name prefix in code or prose: the files exist with suffixes
+lib/l10n/app_localizations                                       # a name prefix in code or prose: the files exist with suffixes
+lib/l10n/fragments/packs_                                        # a name prefix in code or prose: the files exist with suffixes
+lib/screens/x.dart                                               # an example path in a test
+lib/x86                                                          # a path inside an Android package, not a repository path
+src/chobo_poc_v9_shots                                           # a private Mac work folder, named in a test comment
+src/chobomaru-m8                                                 # a private Mac work folder, named in a test comment
+src/crypto/container                                             # a file stem named in prose: the .h/.cpp files exist
+src/llm/runtime                                                  # a file stem named in prose: the .h/.cpp files exist
+src/monocypher.c                                                 # Monocypher's own sources (fetched third-party source)
+src/spike-assetpacks/mockserve.py                                # a private Mac work folder, named in a test comment
+src/store/classifier                                             # a file stem named in prose: the .h/.cpp files exist
+src/store/sheet                                                  # a file stem named in prose: the .h/.cpp files exist
+src/util/sha256                                                  # a file stem named in prose: the .h/.cpp files exist
+test/app/newer_book_test                                         # a name prefix in code or prose: the files exist with suffixes
+test/fixtures/book_                                              # a name prefix in code or prose: the files exist with suffixes
+test/fixtures/ocr_                                               # a name prefix in code or prose: the files exist with suffixes
+test/policy/image_provenance_test.dart                           # a test kept in the private tree or generated by a held-back script
+test/tools/store_demo_data_test.dart                             # a test kept in the private tree or generated by a held-back script
+tests/test.c                                                     # Monocypher's own sources (fetched third-party source)
+tests/test_geom.py                                               # a test kept in the private tree or generated by a held-back script
+tool/core_import_ceiling/check.sh                                # held-back core check tool (machine-specific paths)
+tool/core_pass15                                                 # held-back core check tool (machine-specific paths)
+tool/core_pass15/record.py                                       # held-back core check tool (machine-specific paths)
+tool/core_pass15/record.sh                                       # held-back core check tool (machine-specific paths)
+tools/android/run-tests.sh                                       # core development tool (held back: machine-specific)
+tools/backup-flag-sim.sh                                         # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/check-all.registry                                         # core development tool (held back: machine-specific)
+tools/ci_build/gen_def.py                                        # ONNX Runtime's own repository (named in its unchanged headers)
+tools/copy-core-libs.sh                                          # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/eval_core_backend.py                                       # core development tool (held back: machine-specific)
+tools/geom_ref.py                                                # relative to ios-ocr/ChoboOcrGeom/ (that file exists)
+tools/golden                                                     # core development tool (held back: machine-specific)
+tools/ios                                                        # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/ios/build-store.sh                                         # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/ios/install-device.sh                                      # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/ios/pack-extension.rb                                      # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/ios/packs                                                  # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/ios/packs-m5-sim.sh                                        # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/ios/packs-m8-sim.sh                                        # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/ios/packs-sim.sh                                           # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/ios/rc-packs-paywall-sim.sh                                # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/ios/rc-packs-sim.sh                                        # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/ios/store-screens-packs-sim.sh                             # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/ios/upload-testflight.sh                                   # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/llm/run_chat_cases.py                                      # core development tool (held back: machine-specific)
+tools/orient-sim.sh                                              # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/orient_synth_receipts.py                                   # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/pass3-chat-sim.sh                                          # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/pass3-sim-stages.sh                                        # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/pass3-sim.sh                                               # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/picker-noprompt-sim.sh                                     # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/push-model.sh                                              # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/rc1-sim.sh                                                 # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/rc2-sim.sh                                                 # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/rc3-sim.sh                                                 # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/rescore_logic.py                                           # core development tool (held back: machine-specific)
+tools/s11pw-sim.sh                                               # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/s2book-sim.sh                                              # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/s3format-sim.sh                                            # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/s4scan-sim.sh                                              # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/s5chat-sim.sh                                              # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/s6model-sim.sh                                             # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/s7io-sim.sh                                                # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/s8upgrade-sim.sh                                           # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/s9summary-sim.sh                                           # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/server/server-common.cpp                                   # llama.cpp's own repository (fetched third-party source)
+tools/spec/extract_checks_spec.py                                # core development tool (held back: machine-specific)
+tools/spec/extract_classifier_spec.py                            # core development tool (held back: machine-specific)
+tools/spec/extract_dates_spec.py                                 # core development tool (held back: machine-specific)
+tools/spec/extract_llm_spec.py                                   # core development tool (held back: machine-specific)
+tools/spec/gen_nfc_table.py                                      # core development tool (held back: machine-specific)
+tools/spec/gen_ucd.py                                            # core development tool (held back: machine-specific)
+tools/store-screens-sim.sh                                       # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/store_synth_receipts.py                                    # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/storekit-sim.sh                                            # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/testmodel/make_tiny_gemma4_gguf.py                         # core development tool (held back: machine-specific)
+tools/testmodel/make_tiny_gguf.py                                # core development tool (held back: machine-specific)
+tools/testmodel/make_tiny_swa_gguf.py                            # core development tool (held back: machine-specific)
+tools/testmodel/render_reference.py                              # core development tool (held back: machine-specific)
+tools/upgrade-sim.sh                                             # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/v6-sim.sh                                                  # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/v7-private-set-check.sh                                    # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/v7-sim.sh                                                  # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/v7_synth_receipts.py                                       # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/v8-sim.sh                                                  # private build, upload or simulator-journey script (held back: machine paths, signing, private data)
+tools/v9-release-checks.sh                                       # private build, upload or simulator-journey script (held back: machine paths, signing, private data)

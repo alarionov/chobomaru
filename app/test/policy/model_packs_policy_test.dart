@@ -12,6 +12,8 @@ import 'package:chobomaru/app/model_files.dart';
 import 'package:chobomaru/screens/subscribe/subscribe_screen.dart' show kPacksBuild;
 import 'package:flutter_test/flutter_test.dart';
 
+import '../support/held_back.dart';
+
 Iterable<(String, String)> _dart(String dir) sync* {
   for (final f in Directory(dir).listSync(recursive: true).whereType<File>().where((f) => f.path.endsWith('.dart'))) {
     yield (f.path.replaceAll(r'\', '/'), f.readAsStringSync());
@@ -62,7 +64,7 @@ void main() {
     });
 
     test('the Swift side has no URLSession and uses the Network framework for NWPathMonitor only (no connection)', () {
-      final s = _code(File('ios-ocr-src/ios/Runner/PackChannel.swift').readAsStringSync());
+      final s = _code(File('$iosSource/Runner/PackChannel.swift').readAsStringSync());
       expect(s, isNot(contains('URLSession')));
       final nw = RegExp(r'\bNW[A-Z][A-Za-z]*').allMatches(s).map((m) => m[0]).toSet();
       expect(nw, {'NWPathMonitor'}, reason: 'path reading only: no NWConnection, NWListener, NWBrowser');
@@ -78,13 +80,16 @@ void main() {
       expect(hits, ['lib/app/packs/pack_platform.dart']);
     });
 
-    test('the Dart and Swift ids and file paths are equal, and so are the manifests (on demand)', () {
-      final swift = File('ios-ocr-src/ios/Runner/PackChannel.swift').readAsStringSync();
+    test('the Dart and Swift ids and file paths are equal', () {
+      final swift = File('$iosSource/Runner/PackChannel.swift').readAsStringSync();
       String let(String name) => RegExp('static let $name = "([^"]+)"').firstMatch(swift)![1]!;
       expect(let('modelPackID'), kModelPackId);
       expect(let('modelPackPath'), kModelPackPath);
       expect(let('adapterPackID'), kAdapterPackId);
       expect(let('adapterPackPath'), kAdapterPackPath);
+    });
+
+    test('the asset-pack manifests name the same ids and paths (on demand)', () {
       for (final (id, path) in [(kModelPackId, kModelPackPath), (kAdapterPackId, kAdapterPackPath)]) {
         final m = jsonDecode(File('tools/ios/packs/$id.json').readAsStringSync()) as Map<String, Object?>;
         expect(m['assetPackID'], id);
@@ -93,7 +98,7 @@ void main() {
         ]);
         expect((m['downloadPolicy'] as Map).keys, ['onDemand']);
       }
-    });
+    }, skip: heldBack(['tools/ios/packs']));
 
     test('every contract method is called by name in pack_platform.dart', () {
       final src = File('lib/app/packs/pack_platform.dart').readAsStringSync();
@@ -146,8 +151,9 @@ void main() {
       final files = [
         for (final f in Directory('lib').listSync(recursive: true).whereType<File>())
           if ((f.path.endsWith('.dart') || f.path.endsWith('.arb'))) f,
-        File('docs/pack-channel-contract.md'),
-        File('docs/owner-asset-packs.md'),
+        // the packs working notes, where present (private tree)
+        for (final p in ['docs/pack-channel-contract.md', 'docs/owner-asset-packs.md'])
+          if (File(p).existsSync()) File(p),
       ];
       final hits = [
         for (final f in files)

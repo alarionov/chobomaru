@@ -7,6 +7,8 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 
+import '../support/held_back.dart';
+
 void main() {
   const banned = ['chobo/storetest', 'SKTestSession', 'StoreJourneysTests', 'StoreKitTest'];
 
@@ -21,8 +23,7 @@ void main() {
   });
 
   test('the Runner app target sources never use StoreKit testing', () {
-    final runner = Directory('ios-ocr-src/ios/Runner');
-    if (!runner.existsSync()) return markTestSkipped('no ios-ocr-src/ios/Runner in this tree');
+    final runner = Directory('$iosSource/Runner');
     final hits = [
       for (final f in runner.listSync(recursive: true).whereType<File>())
         if (RegExp(r'\.(swift|m|mm|h)$').hasMatch(f.path))

@@ -97,6 +97,7 @@ void main() {
     for (final MapEntry(key: name, value: build) in screens.entries) {
       for (final lang in ['ja', 'en']) {
         testWidgets('$name ($lang) at text x$scale on 375x667: no overflow', (t) async {
+          if (needsJapaneseFont case final why?) return markTestSkipped(why);
           final errs = await layoutErrors(t, () => build(Locale(lang)), scale: scale);
           expect(errs, isEmpty, reason: '$name/$lang x$scale: ${errs.toSet().join(' | ')}');
         });

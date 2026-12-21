@@ -283,9 +283,15 @@ TEST_CASE("container: a 100 MB file streams in bounded memory") {
     REQUIRE(dec(ct, out, pw).rc == CHOBO_OK);
     struct rusage u1;
     getrusage(RUSAGE_SELF, &u1);
-    // peak RSS (KiB on Linux) grew by the Argon2 work area and a few chunk buffers, never by the file
-    MESSAGE("peak RSS before " << u0.ru_maxrss / 1024 << " MiB, after " << u1.ru_maxrss / 1024 << " MiB");
-    CHECK(u1.ru_maxrss - u0.ru_maxrss < 80 * 1024);
+    // peak RSS grew by the Argon2 work area and a few chunk buffers, never by the file. ru_maxrss is in KiB on
+    // Linux and in bytes on macOS.
+#ifdef __APPLE__
+    const long long kib0 = u0.ru_maxrss / 1024, kib1 = u1.ru_maxrss / 1024;
+#else
+    const long long kib0 = u0.ru_maxrss, kib1 = u1.ru_maxrss;
+#endif
+    MESSAGE("peak RSS before " << kib0 / 1024 << " MiB, after " << kib1 / 1024 << " MiB");
+    CHECK(kib1 - kib0 < 80 * 1024);
     CHECK(fs::file_size(out) == fs::file_size(in));
     std::ifstream a(in, std::ios::binary), b(out, std::ios::binary);
     std::vector<char> x(1 << 20), y(1 << 20);
