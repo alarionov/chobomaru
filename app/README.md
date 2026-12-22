@@ -108,8 +108,17 @@ The app looks for `Documents/models/gemma-4-E2B-it-Q4_K_M.gguf`, and optionally 
   bytes, sha256 in `lib/app/model_files.dart`). You can make a Q4_K_M GGUF from the upstream weights with llama.cpp
   b13132 (`convert_hf_to_gguf.py`, then `llama-quantize ... Q4_K_M`); a dev build loads any GGUF placed under that
   name, but the in-app "Import from Files" accepts only the pinned file.
-- Add-on: the App Store version also loads a small LoRA adapter trained for reading receipts. It is not published.
-  Without it the base model reads the receipts, less well.
+- The pinned file is published as
+  [alarionov/chobomaru-gemma-4-e2b-it-q4km-gguf](https://huggingface.co/alarionov/chobomaru-gemma-4-e2b-it-q4km-gguf) (an unchanged copy of
+  Unsloth's Q4_K_M GGUF). The smaller reduced-vocabulary model prepared for app version 1.0.1 is
+  [alarionov/chobomaru-gemma-4-e2b-it-w5-gguf](https://huggingface.co/alarionov/chobomaru-gemma-4-e2b-it-w5-gguf); this source tree (version 1.0)
+  does not pin it.
+- Add-on: the App Store version also loads a small LoRA adapter trained for reading receipts, published as
+  [alarionov/chobomaru-receipt-lora](https://huggingface.co/alarionov/chobomaru-receipt-lora) (`v3b-clean-1-lora-f16.gguf`; place it as
+  `adapter.gguf`). Without it the base model reads the receipts, less well.
+- OCR models: unchanged copies of the PP-OCR files the app uses are also at
+  [alarionov/chobomaru-ppocr-onnx](https://huggingface.co/alarionov/chobomaru-ppocr-onnx); `tool/ios/fetch-ocr-models.sh` fetches them from
+  PaddlePaddle's own repositories.
 - Simulator: `run-simulator.sh --model` places the file. iPhone (dev build): the app shares its Documents folder
   with Finder (Finder > your iPhone > Files); copy a folder `models` holding the file there. This route was not
   tested for this README.

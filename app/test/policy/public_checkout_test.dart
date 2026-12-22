@@ -8,7 +8,7 @@
 // material, Apple team ids, names a maintainer supplies as hashes at run time ([_internalHashes]), model weights and
 // signing files, the chat hold-out and gate files, real-receipt material, references to repository files that do
 // not exist (outside the reviewed list public_refs_allowlist.txt), and external links in the readmes other than
-// the App Store page and the website.
+// the App Store page, the website and the published model files.
 import 'dart:convert';
 import 'dart:io';
 
@@ -127,7 +127,15 @@ final generatedRef = RegExp(r'(^|/)(out|build|\.dart_tool|DerivedData|Frameworks
 
 /// The readmes and notices: strict (no allowlisted missing references, the only external links are [allowedLinks]).
 const readmes = ['README.md', 'app/README.md', 'THIRD_PARTY_NOTICES.md', 'NOTICE'];
-const allowedLinks = {'https://apps.apple.com/app/id6846636865', 'https://chobomaru.kmgn.ai'};
+const allowedLinks = {
+  'https://apps.apple.com/jp/app/id6846636865',
+  'https://chobomaru.kmgn.ai',
+  // the published model files (Hugging Face)
+  'https://huggingface.co/alarionov/chobomaru-gemma-4-e2b-it-q4km-gguf',
+  'https://huggingface.co/alarionov/chobomaru-gemma-4-e2b-it-w5-gguf',
+  'https://huggingface.co/alarionov/chobomaru-receipt-lora',
+  'https://huggingface.co/alarionov/chobomaru-ppocr-onnx',
+};
 
 /// `referenced path -> files naming it` for repository paths that do not exist in the published tree.
 Map<String, Set<String>> missingRefs() {
@@ -265,7 +273,7 @@ void main() {
       expect([for (final e in allowed.entries) if (e.value.isEmpty) e.key], isEmpty, reason: 'every allowlist entry says why');
     });
 
-    test('the readmes link only to the App Store page and the website, and the top readme has both', () {
+    test('the readmes link only to the App Store page, the website and the published model files, and the top readme has them all', () {
       final url = RegExp(r'''https?://[^\s)\]>"'`]+''');
       final bad = <String>[];
       for (final f in readmes) {

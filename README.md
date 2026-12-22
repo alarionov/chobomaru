@@ -21,8 +21,8 @@ How to build and run it (tests, the core, the app in the iOS Simulator, your own
 ## What is not here
 
 - Model files: the language model (Gemma 4 E2B, quantised GGUF), the receipt-reading add-on (a LoRA adapter) and
-  the PP-OCR models are not in this repository and are not redistributed. `app/README.md` says where the public
-  ones come from and what works without them; the add-on is not published.
+  the PP-OCR models are not in this repository. They are published on Hugging Face (see "Model files" below);
+  `app/README.md` says where each file goes and what works without them.
 - Prebuilt frameworks and third-party C/C++ sources (ONNX Runtime, llama.cpp, SQLite, Monocypher, nlohmann/json,
   doctest). Scripts fetch them at pinned versions and check their hashes (`core/THIRD_PARTY.md`).
 - The App Store configuration: signing, the store bundle id's provisioning, the subscription product and the
@@ -30,6 +30,19 @@ How to build and run it (tests, the core, the app in the iOS Simulator, your own
   own bundle id and signing team; it can test the subscription screens only with the local StoreKit configuration.
 - The private build, upload and simulator-journey scripts and the working notes. Some tests check those scripts;
   they skip on a public checkout and say why.
+
+
+## Model files
+
+The model files the app uses are published on Hugging Face, each with its licence and attribution notices:
+
+- [chobomaru-gemma-4-e2b-it-q4km-gguf](https://huggingface.co/alarionov/chobomaru-gemma-4-e2b-it-q4km-gguf): the language model of app version
+  1.0, an unchanged copy of Unsloth's Q4_K_M GGUF of Gemma 4 E2B-it.
+- [chobomaru-gemma-4-e2b-it-w5-gguf](https://huggingface.co/alarionov/chobomaru-gemma-4-e2b-it-w5-gguf): the smaller, reduced-vocabulary
+  version of that model, prepared for app version 1.0.1.
+- [chobomaru-receipt-lora](https://huggingface.co/alarionov/chobomaru-receipt-lora): the receipt-reading add-on (a LoRA adapter).
+- [chobomaru-ppocr-onnx](https://huggingface.co/alarionov/chobomaru-ppocr-onnx): the PP-OCR models (unchanged copies of PaddlePaddle's ONNX
+  exports).
 
 ## Licence
 
