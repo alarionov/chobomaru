@@ -4,7 +4,7 @@ A household account book for iPhone that reads receipts on the device. You take 
 phone reads it with on-device OCR and an on-device language model, and the result goes into your household book.
 Receipts, photos and the book stay on the phone: the app sends none of them anywhere.
 
-- App Store: https://apps.apple.com/app/id6846636865
+- App Store: https://apps.apple.com/jp/app/id6846636865
 - Website: https://chobomaru.kmgn.ai
 
 ## What is here

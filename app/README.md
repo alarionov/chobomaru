@@ -1,6 +1,6 @@
 # Chobomaru Kakeibo: the iOS app
 
-The Flutter app of Chobomaru Kakeibo (App Store: https://apps.apple.com/app/id6846636865, website:
+The Flutter app of Chobomaru Kakeibo (App Store: https://apps.apple.com/jp/app/id6846636865, website:
 https://chobomaru.kmgn.ai). It reads a receipt photo in two steps, both on the phone: OCR (PP-OCR on ONNX Runtime,
 with Apple Vision as the second reader) and then the language model (Gemma 4 E2B in llama.cpp, inside the C++ core in
 `../core`). The result goes into the household book (SQLite, in the core).
